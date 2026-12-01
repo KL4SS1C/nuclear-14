@@ -190,6 +190,14 @@ public abstract partial class SharedGunSystem : EntitySystem
 
         if (TryComp<BuckleComponent>(entity, out var buckle) && buckle.BuckledTo is { } seat)
         {
+            if (TryComp<Content.Shared._NW.HMG.RMC.NWHMGMountComponent>(seat, out var hmg) &&
+                hmg.User == entity && hmg.IsWeaponSecured && !hmg.Broken && Transform(seat).Anchored &&
+                hmg.MountedEntity is { } hmgGun && TryComp(hmgGun, out gunComp))
+            {
+                gunEntity = hmgGun;
+                return true;
+            }
+
             var mount = TryComp<Content.Shared._NW.Vehicles.NWVehicleCabinSeatComponent>(seat, out var cabinSeat)
                 ? cabinSeat.Exterior ?? seat : seat;
             if (TryComp<Content.Shared._NW.Vehicles.NWVehicleComponent>(mount, out var vehicle) &&
@@ -413,6 +421,10 @@ public abstract partial class SharedGunSystem : EntitySystem
         var fromCoordinates = HasComp<Content.Shared._NW.Vehicles.NWVehicleComponent>(gunUid)
             ? Transform(gunUid).Coordinates : Transform(user).Coordinates;
 
+        if (TryComp<Content.Shared._NW.HMG.RMC.NWHMGWeaponComponent>(gunUid, out var mountedHmg) &&
+            mountedHmg.MountedTo is { } hmgMount)
+            fromCoordinates = EntityManager.System<Content.Shared._NW.HMG.RMC.NWHMGWeaponSystem>().GetMuzzleCoordinates(gunUid);
+
         if (TryComp<Content.Shared._NW.Vehicles.NWVehicleTurretComponent>(gunUid, out var turret))
         {
             // Authoritative barrel bearing, not the requested mouse position. Keep origin inside
@@ -578,6 +590,10 @@ public abstract partial class SharedGunSystem : EntitySystem
         projectile.Weapon = gunUid;
         projectile.ExtraIgnoredEntity = HasComp<Content.Shared._NW.Vehicles.NWVehicleComponent>(gunUid)
             ? gunUid : GetShotExtraIgnoredEntity(user);
+
+        if (TryComp<Content.Shared._NW.HMG.RMC.NWHMGWeaponComponent>(gunUid, out var hmgWeapon) &&
+            hmgWeapon.MountedTo is { } hmgMount)
+            projectile.ExtraIgnoredEntity = GetEntity(hmgMount);
 
         _xform.SetWorldRotationNoLerp(uid, direction.ToWorldAngle() + projectile.Angle);
     }
