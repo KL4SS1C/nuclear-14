@@ -1,0 +1,953 @@
+- type: entity
+  id: NWvehicleSPPMilitaryVan
+  name: Kheshig-1 LMP
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan.rsi
+    noRot: false
+    drawdepth: Mobs
+    layers:
+    - state: sppvan_base
+    - state: wheels_0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: NWVehicle
+    seatCount: 10
+    gunnerSeat: -1
+    cargoCapacity: 2
+    maxSpeed: 9
+    thrustAcceleration: 5
+    reverseAcceleration: 2
+    fuelUsePerSecond: 0.2
+    hasOverlights: true
+  - type: NWGroundVehicle
+    maxIntegrity: 450
+    maxReverseSpeed: 3
+    wreckPrototype: NWvehicleSPPMilitaryVanWreck
+    runOverRadius: 0.9
+  - type: NWVehicleCabin
+    interiorPath: /Maps/_NW/Vehicles/SPP/spp_van_interior.yml
+    entryPoints:
+    - 0.35,0.25
+    - 2.5,0.9
+    - 2.5,-0.2
+  - type: SolutionContainerManager
+    solutions:
+      groundVehicleFuel:
+        maxVol: 400
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 400
+  - type: PointLight
+    enabled: false
+    radius: 10
+    energy: 2
+    color: '#fff0d0'
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+  parent: NWvehicleGroundBase
+  description: An SPP military vehicle with a keyed ignition, walkable cabin and serviceable chassis.
+- type: entity
+  id: NWvehicleSPPMilitaryVanWreck
+  name: wrecked Kheshig-1 LMP chassis
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: sppvan_base
+    - state: wheels_1
+    - state: damaged_frame
+  parent: NWvehicleWreckBase
+- type: entity
+  id: NWvehicleSPPMilitaryVanArmedTurretVisual
+  name: turret visual
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan.rsi
+    drawdepth: OverMobs
+    noRot: false
+    layers:
+    - state: van_turret_0
+    - state: t60p3m_0
+  - type: NWSPPTurretVisual
+    family: van
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPMilitaryVanArmed
+  name: Kheshig-1 LMP (armed)
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan.rsi
+    noRot: false
+    drawdepth: Mobs
+    layers:
+    - state: sppvant_base
+    - state: wheels_0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: NWVehicle
+    seatCount: 10
+    gunnerSeat: 1
+    cargoCapacity: 2
+    maxSpeed: 9
+    thrustAcceleration: 5
+    reverseAcceleration: 2
+    fuelUsePerSecond: 0.2
+    hasOverlights: true
+  - type: NWGroundVehicle
+    maxIntegrity: 450
+    maxReverseSpeed: 3
+    wreckPrototype: NWvehicleSPPMilitaryVanArmedWreck
+    runOverRadius: 0.9
+  - type: NWVehicleCabin
+    interiorPath: /Maps/_NW/Vehicles/SPP/spp_van_armed_interior.yml
+    entryPoints:
+    - 0.35,0.25
+    - 2.5,0.9
+    - 2.5,-0.2
+  - type: SolutionContainerManager
+    solutions:
+      groundVehicleFuel:
+        maxVol: 400
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 400
+  - type: PointLight
+    enabled: false
+    radius: 10
+    energy: 2
+    color: '#fff0d0'
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+  - type: Gun
+    minAngle: 1
+    maxAngle: 10
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 4
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    soundGunshot:
+      collection: N14AutoRifleGunshot
+  - type: ChamberMagazineAmmoProvider
+    soundRack:
+      path: /Audio/Weapons/Guns/Cock/sf_rifle_cock.ogg
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: Magazine308M60Box
+        insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - Magazine308M60Box
+      gun_chamber:
+        name: Chamber
+        startingItem: N14Cartridge308Rifle
+        priority: 1
+        whitelist:
+          tags:
+          - N14Cartridge308Rifle
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot {}
+      gun_chamber: !type:ContainerSlot {}
+  - type: NWVehicleTurret
+    degreesPerSecond: 120
+    visual: NWvehicleSPPMilitaryVanArmedTurretVisual
+    tankBarrelOffset: false
+  parent: NWvehicleGroundBase
+  description: An SPP military vehicle with a keyed ignition, walkable cabin and serviceable chassis.
+- type: entity
+  id: NWvehicleSPPMilitaryVanArmedWreck
+  name: wrecked Kheshig-1 LMP (armed) chassis
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: sppvant_base
+    - state: wheels_1
+    - state: damaged_frame
+  parent: NWvehicleWreckBase
+- type: entity
+  id: NWvehicleSPPMilitaryVanMedical
+  name: Kheshig-1 medical transport
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan.rsi
+    noRot: false
+    drawdepth: Mobs
+    layers:
+    - state: sppvan_medical
+    - state: wheels_0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: NWVehicle
+    seatCount: 5
+    gunnerSeat: -1
+    cargoCapacity: 2
+    maxSpeed: 9
+    thrustAcceleration: 5
+    reverseAcceleration: 2
+    fuelUsePerSecond: 0.2
+    hasOverlights: true
+  - type: NWGroundVehicle
+    maxIntegrity: 450
+    maxReverseSpeed: 3
+    wreckPrototype: NWvehicleSPPMilitaryVanMedicalWreck
+    runOverRadius: 0.9
+  - type: NWVehicleCabin
+    interiorPath: /Maps/_NW/Vehicles/SPP/spp_van_medical_interior.yml
+    entryPoints:
+    - 0.35,0.25
+    - 2.5,0.9
+    - 2.5,-0.2
+  - type: SolutionContainerManager
+    solutions:
+      groundVehicleFuel:
+        maxVol: 400
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 400
+  - type: PointLight
+    enabled: false
+    radius: 10
+    energy: 2
+    color: '#fff0d0'
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+  parent: NWvehicleGroundBase
+  description: An SPP military vehicle with a keyed ignition, walkable cabin and serviceable chassis.
+- type: entity
+  id: NWvehicleSPPMilitaryVanMedicalWreck
+  name: wrecked Kheshig-1 medical transport chassis
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: sppvan_medical
+    - state: wheels_1
+    - state: damaged_frame
+  parent: NWvehicleWreckBase
+- type: entity
+  id: NWvehicleSPPMilitaryVanPrisoner
+  name: Kheshig-1 prisoner transport
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan.rsi
+    noRot: false
+    drawdepth: Mobs
+    layers:
+    - state: sppvan_prisoner
+    - state: wheels_0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: NWVehicle
+    seatCount: 10
+    gunnerSeat: -1
+    cargoCapacity: 2
+    maxSpeed: 9
+    thrustAcceleration: 5
+    reverseAcceleration: 2
+    fuelUsePerSecond: 0.2
+    hasOverlights: true
+  - type: NWGroundVehicle
+    maxIntegrity: 450
+    maxReverseSpeed: 3
+    wreckPrototype: NWvehicleSPPMilitaryVanPrisonerWreck
+    runOverRadius: 0.9
+  - type: NWVehicleCabin
+    interiorPath: /Maps/_NW/Vehicles/SPP/spp_van_prisoner_interior.yml
+    entryPoints:
+    - 0.35,0.25
+    - 2.5,0.9
+    - 2.5,-0.2
+  - type: SolutionContainerManager
+    solutions:
+      groundVehicleFuel:
+        maxVol: 400
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 400
+  - type: PointLight
+    enabled: false
+    radius: 10
+    energy: 2
+    color: '#fff0d0'
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+  parent: NWvehicleGroundBase
+  description: An SPP military vehicle with a keyed ignition, walkable cabin and serviceable chassis.
+- type: entity
+  id: NWvehicleSPPMilitaryVanPrisonerWreck
+  name: wrecked Kheshig-1 prisoner transport chassis
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: sppvan_prisoner
+    - state: wheels_1
+    - state: damaged_frame
+  parent: NWvehicleWreckBase
+- type: entity
+  id: NWvehicleSPPMilitaryVanLogistics
+  name: Kheshig-1 logistics transport
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan_logistics.rsi
+    noRot: false
+    drawdepth: Mobs
+    layers:
+    - state: sppvan_base
+    - state: wheels_0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: NWVehicle
+    seatCount: 2
+    gunnerSeat: -1
+    cargoCapacity: 2
+    maxSpeed: 9
+    thrustAcceleration: 5
+    reverseAcceleration: 2
+    fuelUsePerSecond: 0.2
+    hasOverlights: true
+  - type: NWGroundVehicle
+    maxIntegrity: 450
+    maxReverseSpeed: 3
+    wreckPrototype: NWvehicleSPPMilitaryVanLogisticsWreck
+    runOverRadius: 0.9
+  - type: NWVehicleCabin
+    interiorPath: /Maps/_NW/Vehicles/SPP/spp_van_logistics_interior.yml
+    entryPoints:
+    - 0.35,0.25
+    - 2.5,0.9
+    - 2.5,-0.2
+  - type: SolutionContainerManager
+    solutions:
+      groundVehicleFuel:
+        maxVol: 400
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 400
+  - type: PointLight
+    enabled: false
+    radius: 10
+    energy: 2
+    color: '#fff0d0'
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+  parent: NWvehicleGroundBase
+  description: An SPP military vehicle with a keyed ignition, walkable cabin and serviceable chassis.
+- type: entity
+  id: NWvehicleSPPMilitaryVanLogisticsWreck
+  name: wrecked Kheshig-1 logistics transport chassis
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.86,-1.47,0.86,1.47
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppvan_logistics.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: sppvan_base
+    - state: wheels_1
+    - state: damaged_frame
+  parent: NWvehicleWreckBase
+- type: entity
+  id: NWvehicleSPPAPCTurretVisual
+  name: turret visual
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppapc.rsi
+    drawdepth: OverMobs
+    noRot: false
+    layers:
+    - state: apc_turret_0
+    - state: apc_minigun_0
+  - type: NWSPPTurretVisual
+    family: apc
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPAPC
+  name: SPP armored personnel carrier
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppapc.rsi
+    noRot: false
+    drawdepth: Mobs
+    layers:
+    - state: sppapc_base
+    - state: wheels_0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -1.1,-1.8,1.1,1.8
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: NWVehicle
+    seatCount: 13
+    gunnerSeat: 1
+    cargoCapacity: 2
+    maxSpeed: 9
+    thrustAcceleration: 5
+    reverseAcceleration: 2
+    fuelUsePerSecond: 0.2
+    hasOverlights: true
+  - type: NWGroundVehicle
+    maxIntegrity: 700
+    maxReverseSpeed: 3
+    wreckPrototype: NWvehicleSPPAPCWreck
+    runOverRadius: 1.2
+  - type: NWVehicleCabin
+    interiorPath: /Maps/_NW/Vehicles/SPP/spp_apc_interior.yml
+    entryPoints:
+    - 4.45,-1.2
+    - 4.45,1.7
+  - type: SolutionContainerManager
+    solutions:
+      groundVehicleFuel:
+        maxVol: 600
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 600
+  - type: PointLight
+    enabled: false
+    radius: 10
+    energy: 2
+    color: '#fff0d0'
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 700
+      behaviors:
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+  - type: Gun
+    minAngle: 1
+    maxAngle: 10
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 4
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    soundGunshot:
+      collection: N14AutoRifleGunshot
+  - type: ChamberMagazineAmmoProvider
+    soundRack:
+      path: /Audio/Weapons/Guns/Cock/sf_rifle_cock.ogg
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: Magazine308M60Box
+        insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - Magazine308M60Box
+      gun_chamber:
+        name: Chamber
+        startingItem: N14Cartridge308Rifle
+        priority: 1
+        whitelist:
+          tags:
+          - N14Cartridge308Rifle
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot {}
+      gun_chamber: !type:ContainerSlot {}
+  - type: NWVehicleTurret
+    degreesPerSecond: 120
+    visual: NWvehicleSPPAPCTurretVisual
+    tankBarrelOffset: false
+  parent: NWvehicleGroundBase
+  description: An SPP military vehicle with a keyed ignition, walkable cabin and serviceable chassis.
+- type: entity
+  id: NWvehicleSPPAPCWreck
+  name: wrecked SPP armored personnel carrier chassis
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -1.1,-1.8,1.1,1.8
+        density: 200
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/sppapc.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: sppapc_base
+    - state: wheels_1
+    - state: damaged_frame
+  parent: NWvehicleWreckBase
+- type: entity
+  id: NWvehicleSPPTankTurretVisual
+  name: turret visual
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/spptank.rsi
+    drawdepth: OverMobs
+    noRot: false
+    layers:
+    - state: tank_turret_0
+    - state: p17702_0
+  - type: NWSPPTurretVisual
+    family: tank
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPTank
+  name: Cheetah 2A light tank
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/spptank.rsi
+    noRot: false
+    drawdepth: Mobs
+    layers:
+    - state: tank_base
+    - state: wheels_0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -1.2,-1.6,1.2,1.6
+        density: 900
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: NWVehicle
+    seatCount: 2
+    gunnerSeat: 1
+    cargoCapacity: 2
+    maxSpeed: 7
+    thrustAcceleration: 3
+    reverseAcceleration: 2
+    fuelUsePerSecond: 0.35
+    hasOverlights: true
+  - type: NWGroundVehicle
+    maxIntegrity: 1000
+    maxReverseSpeed: 3
+    wreckPrototype: NWvehicleSPPTankWreck
+    runOverRadius: 1.2
+  - type: NWVehicleCabin
+    interiorPath: /Maps/_NW/Vehicles/SPP/spp_tank_interior.yml
+    entryPoints:
+    - 0.5,0.5
+  - type: SolutionContainerManager
+    solutions:
+      groundVehicleFuel:
+        maxVol: 600
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 600
+  - type: PointLight
+    enabled: false
+    radius: 10
+    energy: 2
+    color: '#fff0d0'
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 1000
+      behaviors:
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+  - type: Gun
+    minAngle: 0
+    maxAngle: 1
+    angleIncrease: 0.2
+    angleDecay: 3
+    fireRate: 0.05
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/_NW/Vehicles/tank_cannon.ogg
+    projectileSpeed: 30
+  - type: ChamberMagazineAmmoProvider
+    soundRack:
+      path: /Audio/Weapons/Guns/Cock/sf_rifle_cock.ogg
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: NWvehicleTankAmmoBox
+        insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - NWvehicleTankAmmoBox
+      gun_chamber:
+        name: Chamber
+        startingItem: NWvehicleTankShell
+        priority: 1
+        whitelist:
+          tags:
+          - NWvehicleTankShell
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot {}
+      gun_chamber: !type:ContainerSlot {}
+  - type: NWVehicleTurret
+    degreesPerSecond: 60
+    visual: NWvehicleSPPTankTurretVisual
+    tankBarrelOffset: false
+  parent: NWvehicleGroundBase
+  description: An SPP military vehicle with a keyed ignition, walkable cabin and serviceable chassis.
+- type: entity
+  id: NWvehicleSPPTankWreck
+  name: wrecked Cheetah 2A light tank chassis
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -1.2,-1.6,1.2,1.6
+        density: 900
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/spptank.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: tank_base
+    - state: wheels_1
+    - state: damaged_frame
+  parent: NWvehicleWreckBase
+- type: entity
+  id: NWvehicleSPPTankCommandTurretVisual
+  name: turret visual
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/spptank.rsi
+    drawdepth: OverMobs
+    noRot: false
+    layers:
+    - state: tank_turret_0
+    - state: p17702_0
+  - type: NWSPPTurretVisual
+    family: tank
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPTankCommand
+  name: Cheetah 2A command tank
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/spptank.rsi
+    noRot: false
+    drawdepth: Mobs
+    layers:
+    - state: tank_base
+    - state: wheels_0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -1.2,-1.6,1.2,1.6
+        density: 900
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: NWVehicle
+    seatCount: 3
+    gunnerSeat: 1
+    cargoCapacity: 2
+    maxSpeed: 7
+    thrustAcceleration: 3
+    reverseAcceleration: 2
+    fuelUsePerSecond: 0.35
+    hasOverlights: true
+  - type: NWGroundVehicle
+    maxIntegrity: 1000
+    maxReverseSpeed: 3
+    wreckPrototype: NWvehicleSPPTankCommandWreck
+    runOverRadius: 1.2
+  - type: NWVehicleCabin
+    interiorPath: /Maps/_NW/Vehicles/SPP/spp_tank_command_interior.yml
+    entryPoints:
+    - 0.5,0.5
+  - type: SolutionContainerManager
+    solutions:
+      groundVehicleFuel:
+        maxVol: 600
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 600
+  - type: PointLight
+    enabled: false
+    radius: 10
+    energy: 2
+    color: '#fff0d0'
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 1000
+      behaviors:
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+  - type: Gun
+    minAngle: 0
+    maxAngle: 1
+    angleIncrease: 0.2
+    angleDecay: 3
+    fireRate: 0.05
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/_NW/Vehicles/tank_cannon.ogg
+    projectileSpeed: 30
+  - type: ChamberMagazineAmmoProvider
+    soundRack:
+      path: /Audio/Weapons/Guns/Cock/sf_rifle_cock.ogg
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: NWvehicleTankAmmoBox
+        insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - NWvehicleTankAmmoBox
+      gun_chamber:
+        name: Chamber
+        startingItem: NWvehicleTankShell
+        priority: 1
+        whitelist:
+          tags:
+          - NWvehicleTankShell
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot {}
+      gun_chamber: !type:ContainerSlot {}
+  - type: NWVehicleTurret
+    degreesPerSecond: 60
+    visual: NWvehicleSPPTankCommandTurretVisual
+    tankBarrelOffset: false
+  parent: NWvehicleGroundBase
+  description: An SPP military vehicle with a keyed ignition, walkable cabin and serviceable chassis.
+- type: entity
+  id: NWvehicleSPPTankCommandWreck
+  name: wrecked Cheetah 2A command tank chassis
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -1.2,-1.6,1.2,1.6
+        density: 900
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/spptank.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: tank_base
+    - state: wheels_1
+    - state: damaged_frame
+  parent: NWvehicleWreckBase

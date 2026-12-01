@@ -1,0 +1,508 @@
+- type: entity
+  id: NWvehicleSPPCabinRMCSeatVehiclePassenger
+  name: passenger seat
+  components: []
+  parent: NWvehicleTankCabinRMCSeatTankDriver
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCSeatArmoredDriver
+  name: passenger seat
+  components: []
+  parent: NWvehicleTankCabinRMCSeatTankDriver
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleExitArea
+  name: exit hatch
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/spptank.rsi
+    state: hatch
+    drawdepth: LowFloors
+  - type: Clickable
+  - type: InteractionOutline
+  - type: NWVehicleCabinExit
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPVanChassis
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppvan_chassis.rsi
+    drawdepth: FloorTiles
+    state: sppvan_chassis
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPVanExteriorDoorUnique
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppvan.rsi
+    drawdepth: Walls
+    state: exterior_door_unique
+    color: '#FFFFFF70'
+  - type: Clickable
+  - type: InteractionOutline
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPVanInteriorDoor
+  name: vehicle interior panel
+  components:
+  - type: Transform
+    anchored: true
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppvan.rsi
+    drawdepth: Objects
+    layers:
+    - state: interior_door
+    color: '#FFFFFF70'
+  - type: Physics
+    bodyType: Static
+    canCollide: false
+  - type: Clickable
+  - type: InteractionOutline
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPVanViewportSimple
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppvan.rsi
+    drawdepth: Objects
+    state: viewport_simple
+  - type: Occluder
+    enabled: false
+  - type: Clickable
+  - type: InteractionOutline
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  - type: NWVehicleCabinViewport
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPVanViewportSimpleFront
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppvan.rsi
+    drawdepth: Objects
+    state: viewport_simple_front
+  - type: Occluder
+    enabled: false
+  - type: Clickable
+  - type: InteractionOutline
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  - type: NWVehicleCabinViewport
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCWallInvisibleBulletBlocker
+  name: vehicle interior panel
+  components: []
+  parent: NWvehicleCabinRMCWallInvisibleBulletBlocker
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCWallInvisibleBulletLightBlocker
+  name: vehicle interior panel
+  components: []
+  parent: NWvehicleCabinRMCWallInvisibleBulletLightBlocker
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinAU14VehicleRadioSet
+  name: disconnected field telephone
+  components: []
+  parent: NWvehicleTankCabinRMCRotaryPhoneWallmount
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCSeatArmoredWeaponsOperator
+  name: passenger seat
+  components: []
+  parent: NWvehicleTankCabinRMCSeatTankDriver
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleInteriorExtinguisher
+  name: fire extinguisher cabinet
+  components: []
+  parent: NWvehicleTankCabinVehicleInteriorExtinguisher
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleInteriorNanomed
+  name: medical cabinet
+  components: []
+  parent: NWvehicleTankCabinVehicleInteriorNanomed
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPVanAmmoLoader
+  name: ammunition feed
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppvan.rsi
+    state: weapons_loader
+    drawdepth: Objects
+  - type: NWVehicleCabinFixture
+  parent: NWvehicleTankCabinVehicleTankAmmoLoader
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPVanChassisArmed
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppvan_chassis.rsi
+    drawdepth: FloorTiles
+    state: sppvant_chassis
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinCMChairComfyTeal
+  name: passenger seat
+  components: []
+  parent: NWvehicleTankCabinRMCSeatTankDriver
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinCMOperatingTable
+  name: medical cot
+  components: []
+  parent: NWvehicleCabinAmbulanceCot
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinCMPortableSurgicalBed
+  name: medical cot
+  components: []
+  parent: NWvehicleCabinAmbulanceCot
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCBarricadeHandrail
+  name: interior railing
+  components: []
+  parent: Railing
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleInteriorArmorChairOld
+  name: passenger seat
+  components: []
+  parent: NWvehicleTankCabinRMCSeatTankDriver
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleInteriorBloodVendor
+  name: medical cabinet
+  components: []
+  parent: NWvehicleTankCabinVehicleInteriorNanomed
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleInteriorExtinguisherFull
+  name: fire extinguisher cabinet
+  components: []
+  parent: NWvehicleTankCabinVehicleInteriorExtinguisher
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleInteriorMedVendor
+  name: medical cabinet
+  components: []
+  parent: NWvehicleTankCabinVehicleInteriorNanomed
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleInteriorWallPhone
+  name: disconnected field telephone
+  components: []
+  parent: NWvehicleTankCabinRMCRotaryPhoneWallmount
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPVanChassisLogistics
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppvan_chassis.rsi
+    drawdepth: FloorTiles
+    state: sppvan_logistics_chassis
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinCMWindoor
+  name: prisoner compartment door
+  components: []
+  parent: Windoor
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPTankSmallLockerAlt
+  name: vehicle storage locker
+  components:
+  - type: NWVehicleCabinFixture
+  parent: N14ClosetGrey1
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCGunRackType71Filled
+  name: equipment locker
+  components: []
+  parent: N14ClosetGrey1
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCOverwatchConsoleSPPTOCRotating
+  name: inactive tactical console
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppapc.rsi
+    state: Weaponconsole0
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCOverwatchConsoleGovforTOCMapRotating
+  name: inactive tactical console
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppapc.rsi
+    state: Weaponconsole0
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCOverwatchConsoleGovforTOCShuttle
+  name: inactive tactical console
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppapc.rsi
+    state: Weaponconsole0
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCSeatArmored
+  name: passenger seat
+  components: []
+  parent: NWvehicleTankCabinRMCSeatTankDriver
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCTableTOCEast
+  name: vehicle table
+  components: []
+  parent: Table
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCTableTOCWest
+  name: vehicle table
+  components: []
+  parent: Table
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleInteriorExtinguisherClosed
+  name: fire extinguisher cabinet
+  components: []
+  parent: NWvehicleTankCabinVehicleInteriorExtinguisher
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleInvisibleWallNoVision
+  name: vehicle interior panel
+  components: []
+  parent: NWvehicleCabinRMCWallInvisibleBulletBlocker
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPAPCAmmoLoader
+  name: ammunition feed
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppapc.rsi
+    state: weapons_loader
+    drawdepth: Objects
+  - type: NWVehicleCabinFixture
+  parent: NWvehicleTankCabinVehicleTankAmmoLoader
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPAPCChassis
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppapc_chassis.rsi
+    drawdepth: FloorTiles
+    state: sppapc_chassis
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPAPCDoorBack
+  name: vehicle interior panel
+  components:
+  - type: Transform
+    anchored: false
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppapc.rsi
+    drawdepth: Objects
+    layers:
+    - state: door_back
+    color: '#FFFFFF70'
+  - type: Physics
+    bodyType: Static
+    canCollide: false
+  - type: Clickable
+  - type: InteractionOutline
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPAPCDoorFront
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/sppapc.rsi
+    drawdepth: Overdoors
+    state: door_front
+    color: '#FFFFFF70'
+  - type: Physics
+    bodyType: Static
+    canCollide: true
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.49,-0.49,0.49,0.49
+        density: 20000
+        hard: true
+        mask:
+        - FullTileMask
+        layer:
+        - WallLayer
+  - type: Occluder
+    enabled: false
+  - type: Clickable
+  - type: InteractionOutline
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPTankSmallLocker
+  name: vehicle storage locker
+  components:
+  - type: NWVehicleCabinFixture
+  parent: N14ClosetGrey1
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleViewportUnanchored
+  name: viewport
+  components: []
+  parent: NWvehicleCabinVehicleSPPVanViewportSimple
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinCMFireExtinguisherPortable
+  name: fire extinguisher cabinet
+  components: []
+  parent: NWvehicleTankCabinVehicleInteriorExtinguisher
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCRotaryPhoneWallmount
+  name: disconnected field telephone
+  components: []
+  parent: NWvehicleTankCabinRMCRotaryPhoneWallmount
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCSeatTankDriver
+  name: passenger seat
+  components: []
+  parent: NWvehicleTankCabinRMCSeatTankDriver
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCSeatTankGunner
+  name: passenger seat
+  components: []
+  parent: NWvehicleTankCabinRMCSeatTankDriver
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPTankAmmoLoader
+  name: ammunition feed
+  components:
+  - type: Sprite
+    drawdepth: Objects
+    sprite: _NW/Vehicles/SPP/Interiors/spptank.rsi
+    state: weapons_loader
+  - type: NWVehicleCabinFixture
+  parent: NWvehicleTankCabinVehicleTankAmmoLoader
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPTankAmmoStorage
+  name: vehicle storage locker
+  components:
+  - type: NWVehicleCabinFixture
+  parent: N14ClosetGrey1
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPTankChassis
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/spptank_chassis.rsi
+    drawdepth: FloorTiles
+    state: spptank_chassis
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinRMCSeatTankCommander
+  name: passenger seat
+  components: []
+  parent: NWvehicleTankCabinRMCSeatTankDriver
+  categories:
+  - HideSpawnMenu
+- type: entity
+  id: NWvehicleSPPCabinVehicleSPPTankChassisAlt
+  name: vehicle interior panel
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/SPP/Interiors/spptank_chassis.rsi
+    drawdepth: FloorTiles
+    state: spptank_chassis1
+  - type: InteractionTransparency
+  - type: NWVehicleCabinFixture
+  categories:
+  - HideSpawnMenu
