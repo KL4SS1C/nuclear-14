@@ -4,8 +4,8 @@ meta:
   engineVersion: 286.0.0
   forkId: ""
   forkVersion: ""
-  time: 11/18/2026 17:50:20
-  entityCount: 2535
+  time: 12/01/2026 18:32:06
+  entityCount: 2722
 maps:
 - 1
 grids:
@@ -338,11 +338,896 @@ entities:
       pos: 32.5,-25.5
 - proto: CableApcExtension
   entities:
+  - uid: 98
+    components:
+    - type: Transform
+      parent: 1
+      pos: 28.5,-20.5
   - uid: 772
     components:
     - type: Transform
       parent: 1
       pos: 35.5,-3.5
+  - uid: 787
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-2.5
+  - uid: 788
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-3.5
+  - uid: 793
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-4.5
+  - uid: 794
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-5.5
+  - uid: 795
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-6.5
+  - uid: 796
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-7.5
+  - uid: 797
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-8.5
+  - uid: 798
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-10.5
+  - uid: 799
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-11.5
+  - uid: 800
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-12.5
+  - uid: 801
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-13.5
+  - uid: 802
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-9.5
+  - uid: 803
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-14.5
+  - uid: 804
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-15.5
+  - uid: 805
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-16.5
+  - uid: 806
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-17.5
+  - uid: 807
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-18.5
+  - uid: 808
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-19.5
+  - uid: 809
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-20.5
+  - uid: 810
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-21.5
+  - uid: 811
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-22.5
+  - uid: 812
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-23.5
+  - uid: 813
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-24.5
+  - uid: 814
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-25.5
+  - uid: 815
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-26.5
+  - uid: 816
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-27.5
+  - uid: 817
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-28.5
+  - uid: 818
+    components:
+    - type: Transform
+      parent: 1
+      pos: 26.5,-28.5
+  - uid: 819
+    components:
+    - type: Transform
+      parent: 1
+      pos: 28.5,-28.5
+  - uid: 820
+    components:
+    - type: Transform
+      parent: 1
+      pos: 29.5,-28.5
+  - uid: 821
+    components:
+    - type: Transform
+      parent: 1
+      pos: 30.5,-28.5
+  - uid: 822
+    components:
+    - type: Transform
+      parent: 1
+      pos: 27.5,-28.5
+  - uid: 823
+    components:
+    - type: Transform
+      parent: 1
+      pos: 32.5,-28.5
+  - uid: 824
+    components:
+    - type: Transform
+      parent: 1
+      pos: 33.5,-28.5
+  - uid: 825
+    components:
+    - type: Transform
+      parent: 1
+      pos: 34.5,-28.5
+  - uid: 826
+    components:
+    - type: Transform
+      parent: 1
+      pos: 31.5,-28.5
+  - uid: 827
+    components:
+    - type: Transform
+      parent: 1
+      pos: 35.5,-28.5
+  - uid: 828
+    components:
+    - type: Transform
+      parent: 1
+      pos: 37.5,-28.5
+  - uid: 829
+    components:
+    - type: Transform
+      parent: 1
+      pos: 36.5,-28.5
+  - uid: 830
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-28.5
+  - uid: 831
+    components:
+    - type: Transform
+      parent: 1
+      pos: 39.5,-28.5
+  - uid: 832
+    components:
+    - type: Transform
+      parent: 1
+      pos: 41.5,-28.5
+  - uid: 833
+    components:
+    - type: Transform
+      parent: 1
+      pos: 42.5,-28.5
+  - uid: 834
+    components:
+    - type: Transform
+      parent: 1
+      pos: 43.5,-28.5
+  - uid: 835
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-28.5
+  - uid: 836
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-28.5
+  - uid: 837
+    components:
+    - type: Transform
+      parent: 1
+      pos: 40.5,-28.5
+  - uid: 838
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-28.5
+  - uid: 839
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-27.5
+  - uid: 840
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-27.5
+  - uid: 841
+    components:
+    - type: Transform
+      parent: 1
+      pos: 46.5,-27.5
+  - uid: 842
+    components:
+    - type: Transform
+      parent: 1
+      pos: 31.5,-28.5
+  - uid: 843
+    components:
+    - type: Transform
+      parent: 1
+      pos: 30.5,-28.5
+  - uid: 844
+    components:
+    - type: Transform
+      parent: 1
+      pos: 29.5,-28.5
+  - uid: 845
+    components:
+    - type: Transform
+      parent: 1
+      pos: 28.5,-28.5
+  - uid: 846
+    components:
+    - type: Transform
+      parent: 1
+      pos: 27.5,-28.5
+  - uid: 847
+    components:
+    - type: Transform
+      parent: 1
+      pos: 26.5,-28.5
+  - uid: 848
+    components:
+    - type: Transform
+      parent: 1
+      pos: 25.5,-28.5
+  - uid: 849
+    components:
+    - type: Transform
+      parent: 1
+      pos: 24.5,-28.5
+  - uid: 850
+    components:
+    - type: Transform
+      parent: 1
+      pos: 23.5,-28.5
+  - uid: 851
+    components:
+    - type: Transform
+      parent: 1
+      pos: 22.5,-28.5
+  - uid: 852
+    components:
+    - type: Transform
+      parent: 1
+      pos: 21.5,-28.5
+  - uid: 853
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-28.5
+  - uid: 854
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-28.5
+  - uid: 855
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-28.5
+  - uid: 856
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-27.5
+  - uid: 857
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-27.5
+  - uid: 858
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-27.5
+  - uid: 859
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-27.5
+  - uid: 860
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-26.5
+  - uid: 861
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-25.5
+  - uid: 862
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-24.5
+  - uid: 863
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-23.5
+  - uid: 864
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-22.5
+  - uid: 865
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-21.5
+  - uid: 866
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-20.5
+  - uid: 867
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-19.5
+  - uid: 868
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-18.5
+  - uid: 869
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-17.5
+  - uid: 870
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-16.5
+  - uid: 871
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-15.5
+  - uid: 872
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-14.5
+  - uid: 873
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-13.5
+  - uid: 874
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-12.5
+  - uid: 875
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-11.5
+  - uid: 876
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-10.5
+  - uid: 877
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-9.5
+  - uid: 878
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-7.5
+  - uid: 879
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-6.5
+  - uid: 880
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-5.5
+  - uid: 881
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-4.5
+  - uid: 882
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-3.5
+  - uid: 883
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-8.5
+  - uid: 884
+    components:
+    - type: Transform
+      parent: 1
+      pos: 18.5,-3.5
+  - uid: 885
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-3.5
+  - uid: 886
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-3.5
+  - uid: 887
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-2.5
+  - uid: 888
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-2.5
+  - uid: 889
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-2.5
+  - uid: 890
+    components:
+    - type: Transform
+      parent: 1
+      pos: 21.5,-2.5
+  - uid: 891
+    components:
+    - type: Transform
+      parent: 1
+      pos: 22.5,-2.5
+  - uid: 892
+    components:
+    - type: Transform
+      parent: 1
+      pos: 23.5,-2.5
+  - uid: 893
+    components:
+    - type: Transform
+      parent: 1
+      pos: 24.5,-2.5
+  - uid: 894
+    components:
+    - type: Transform
+      parent: 1
+      pos: 25.5,-2.5
+  - uid: 895
+    components:
+    - type: Transform
+      parent: 1
+      pos: 26.5,-2.5
+  - uid: 896
+    components:
+    - type: Transform
+      parent: 1
+      pos: 27.5,-2.5
+  - uid: 897
+    components:
+    - type: Transform
+      parent: 1
+      pos: 28.5,-2.5
+  - uid: 898
+    components:
+    - type: Transform
+      parent: 1
+      pos: 29.5,-2.5
+  - uid: 899
+    components:
+    - type: Transform
+      parent: 1
+      pos: 30.5,-2.5
+  - uid: 900
+    components:
+    - type: Transform
+      parent: 1
+      pos: 31.5,-2.5
+  - uid: 901
+    components:
+    - type: Transform
+      parent: 1
+      pos: 32.5,-2.5
+  - uid: 902
+    components:
+    - type: Transform
+      parent: 1
+      pos: 33.5,-2.5
+  - uid: 903
+    components:
+    - type: Transform
+      parent: 1
+      pos: 34.5,-2.5
+  - uid: 904
+    components:
+    - type: Transform
+      parent: 1
+      pos: 35.5,-2.5
+  - uid: 905
+    components:
+    - type: Transform
+      parent: 1
+      pos: 36.5,-2.5
+  - uid: 906
+    components:
+    - type: Transform
+      parent: 1
+      pos: 37.5,-2.5
+  - uid: 907
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-2.5
+  - uid: 908
+    components:
+    - type: Transform
+      parent: 1
+      pos: 39.5,-2.5
+  - uid: 909
+    components:
+    - type: Transform
+      parent: 1
+      pos: 40.5,-2.5
+  - uid: 914
+    components:
+    - type: Transform
+      parent: 1
+      pos: 32.5,-3.5
+  - uid: 915
+    components:
+    - type: Transform
+      parent: 1
+      pos: 28.5,-3.5
+  - uid: 916
+    components:
+    - type: Transform
+      parent: 1
+      pos: 37.5,-8.5
+  - uid: 917
+    components:
+    - type: Transform
+      parent: 1
+      pos: 33.5,-23.5
+  - uid: 918
+    components:
+    - type: Transform
+      parent: 1
+      pos: 27.5,-8.5
+  - uid: 919
+    components:
+    - type: Transform
+      parent: 1
+      pos: 27.5,-20.5
+  - uid: 920
+    components:
+    - type: Transform
+      parent: 1
+      pos: 29.5,-23.5
+  - uid: 921
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-5.5
+  - uid: 922
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-5.5
+  - uid: 923
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-8.5
+  - uid: 924
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-8.5
+  - uid: 925
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-14.5
+  - uid: 926
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-14.5
+  - uid: 927
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-12.5
+  - uid: 928
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-12.5
+  - uid: 929
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-12.5
+  - uid: 930
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-20.5
+  - uid: 931
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-20.5
+  - uid: 932
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-24.5
+  - uid: 933
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-18.5
+  - uid: 934
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-18.5
+  - uid: 935
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-24.5
+  - uid: 936
+    components:
+    - type: Transform
+      parent: 1
+      pos: 19.5,-26.5
+  - uid: 937
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-26.5
+  - uid: 938
+    components:
+    - type: Transform
+      parent: 1
+      pos: 27.5,-27.5
+  - uid: 939
+    components:
+    - type: Transform
+      parent: 1
+      pos: 27.5,-26.5
+  - uid: 940
+    components:
+    - type: Transform
+      parent: 1
+      pos: 29.5,-24.5
+  - uid: 941
+    components:
+    - type: Transform
+      parent: 1
+      pos: 29.5,-25.5
+  - uid: 942
+    components:
+    - type: Transform
+      parent: 1
+      pos: 28.5,-25.5
+  - uid: 943
+    components:
+    - type: Transform
+      parent: 1
+      pos: 28.5,-27.5
+  - uid: 944
+    components:
+    - type: Transform
+      parent: 1
+      pos: 28.5,-28.5
+  - uid: 945
+    components:
+    - type: Transform
+      parent: 1
+      pos: 33.5,-25.5
+  - uid: 946
+    components:
+    - type: Transform
+      parent: 1
+      pos: 34.5,-25.5
+  - uid: 947
+    components:
+    - type: Transform
+      parent: 1
+      pos: 34.5,-27.5
+  - uid: 948
+    components:
+    - type: Transform
+      parent: 1
+      pos: 34.5,-28.5
+  - uid: 949
+    components:
+    - type: Transform
+      parent: 1
+      pos: 35.5,-28.5
+  - uid: 950
+    components:
+    - type: Transform
+      parent: 1
+      pos: 35.5,-27.5
+  - uid: 951
+    components:
+    - type: Transform
+      parent: 1
+      pos: 35.5,-26.5
+  - uid: 952
+    components:
+    - type: Transform
+      parent: 1
+      pos: 33.5,-24.5
+  - uid: 953
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-26.5
+  - uid: 954
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-23.5
+  - uid: 955
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-24.5
+  - uid: 956
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-23.5
+  - uid: 957
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-17.5
+  - uid: 958
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-26.5
+  - uid: 959
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-20.5
+  - uid: 960
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-14.5
+  - uid: 961
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-14.5
+  - uid: 962
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-8.5
+  - uid: 963
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-12.5
+  - uid: 964
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-12.5
+  - uid: 965
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-8.5
+  - uid: 966
+    components:
+    - type: Transform
+      parent: 1
+      pos: 45.5,-6.5
+  - uid: 967
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-6.5
+  - uid: 968
+    components:
+    - type: Transform
+      parent: 1
+      pos: 27.5,-8.5
+  - uid: 969
+    components:
+    - type: Transform
+      parent: 1
+      pos: 28.5,-8.5
+  - uid: 970
+    components:
+    - type: Transform
+      parent: 1
+      pos: 36.5,-8.5
   - uid: 1564
     components:
     - type: Transform
@@ -1251,7 +2136,7 @@ entities:
       parent: 1
       pos: 41.5,-14.5
     - type: Drain
-      accumulator: 0.7107719
+      accumulator: 0.3284719
     - type: Fixtures
       fixtures: {}
   - uid: 70
@@ -1260,7 +2145,7 @@ entities:
       parent: 1
       pos: 40.5,-8.5
     - type: Drain
-      accumulator: 0.017472152
+      accumulator: 0.84060866
     - type: Fixtures
       fixtures: {}
   - uid: 93
@@ -1269,7 +2154,7 @@ entities:
       parent: 1
       pos: 40.5,-27.5
     - type: Drain
-      accumulator: 0.42238018
+      accumulator: 0.34685174
     - type: Fixtures
       fixtures: {}
   - uid: 94
@@ -1278,7 +2163,7 @@ entities:
       parent: 1
       pos: 41.5,-20.5
     - type: Drain
-      accumulator: 0.45744133
+      accumulator: 0.320872
     - type: Fixtures
       fixtures: {}
   - uid: 13404
@@ -1288,7 +2173,7 @@ entities:
       rot: 3.141592653589793 rad
       pos: 25.5,-27.5
     - type: Drain
-      accumulator: 0.120052904
+      accumulator: 0.5380977
     - type: Fixtures
       fixtures: {}
   - uid: 13405
@@ -1298,7 +2183,7 @@ entities:
       rot: 3.141592653589793 rad
       pos: 25.5,-8.5
     - type: Drain
-      accumulator: 0.68491703
+      accumulator: 0.4243489
     - type: Fixtures
       fixtures: {}
   - uid: 13409
@@ -1308,7 +2193,7 @@ entities:
       rot: 3.141592653589793 rad
       pos: 25.5,-14.5
     - type: Drain
-      accumulator: 0.31018952
+      accumulator: 0.51794547
     - type: Fixtures
       fixtures: {}
   - uid: 13412
@@ -1318,7 +2203,7 @@ entities:
       rot: 3.141592653589793 rad
       pos: 25.5,-20.5
     - type: Drain
-      accumulator: 0.39970365
+      accumulator: 0.8895607
     - type: Fixtures
       fixtures: {}
 - proto: MarkerWeatherblocker
@@ -8164,6 +9049,13 @@ entities:
     - type: Transform
       parent: 1
       pos: 20.5,-8.5
+- proto: N14APCBreaker
+  entities:
+  - uid: 792
+    components:
+    - type: Transform
+      parent: 1
+      pos: 35.5,-2.5
 - proto: N14BarricadeMetal
   entities:
   - uid: 51
@@ -8691,6 +9583,8 @@ entities:
     - type: Transform
       parent: 1
       pos: 29.5,-17.5
+    - type: ApcPowerReceiver
+      needsPower: False
 - proto: N14CrateBreakPlainFilledBeer
   entities:
   - uid: 40722
@@ -8698,6 +9592,13 @@ entities:
     - type: Transform
       parent: 1
       pos: 27.694,-14.1197
+- proto: N14CrateBreakPlainFilledFuelTank
+  entities:
+  - uid: 910
+    components:
+    - type: Transform
+      parent: 1
+      pos: 35.5,-4.5
 - proto: N14CrateBreakPlainFilledWatterBottle
   entities:
   - uid: 40745
@@ -8980,6 +9881,13 @@ entities:
     - type: Transform
       parent: 1
       pos: 31.265,-15.3321
+- proto: N14FuelTankHandyRusty
+  entities:
+  - uid: 911
+    components:
+    - type: Transform
+      parent: 1
+      pos: 35.474857,-4.0750504
 - proto: N14InstrumentGuitar
   entities:
   - uid: 61929
@@ -9162,6 +10070,12 @@ entities:
     - type: Transform
       parent: 1
       pos: 39.5,-7.5
+  - uid: 791
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 36.5,-8.5
   - uid: 46079
     components:
     - type: Transform
@@ -9279,24 +10193,12 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 28.5,-8.5
-  - uid: 46199
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 34.5,-8.5
   - uid: 46203
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 28.5,-20.5
-  - uid: 46206
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 34.5,-14.5
   - uid: 46207
     components:
     - type: Transform
@@ -10648,7 +11550,8 @@ entities:
     components:
     - type: Transform
       parent: 1
-      pos: 38.5,-13.5
+      rot: -1.5707963267948966 rad
+      pos: 46.5,-5.5
   - uid: 75
     components:
     - type: Transform
@@ -10700,11 +11603,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 38.5,-11.5
-  - uid: 98
-    components:
-    - type: Transform
-      parent: 1
-      pos: 38.5,-14.5
   - uid: 99
     components:
     - type: Transform
@@ -12305,6 +13203,28 @@ entities:
     - type: Transform
       parent: 1
       pos: 49.5,-36.5
+  - uid: 789
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 46.5,-18.5
+  - uid: 790
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 36.5,-2.5
+  - uid: 912
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-14.5
+  - uid: 913
+    components:
+    - type: Transform
+      parent: 1
+      pos: 38.5,-13.5
   - uid: 50824
     components:
     - type: Transform
@@ -12329,12 +13249,6 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 28.5,-26.5
-  - uid: 50864
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 36.5,-2.5
   - uid: 50867
     components:
     - type: Transform
@@ -13115,12 +14029,6 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 46.5,-19.5
-  - uid: 51049
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 46.5,-18.5
   - uid: 51050
     components:
     - type: Transform
@@ -13187,12 +14095,6 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 46.5,-6.5
-  - uid: 51063
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 46.5,-5.5
   - uid: 51064
     components:
     - type: Transform
@@ -14160,6 +15062,48 @@ entities:
     - type: Transform
       parent: 1
       pos: 46.5,-16.5
+- proto: NWSpawnPointEnclaveRemnant
+  entities:
+  - uid: 971
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-25.5
+  - uid: 972
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-19.5
+  - uid: 973
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-13.5
+  - uid: 974
+    components:
+    - type: Transform
+      parent: 1
+      pos: 20.5,-7.5
+  - uid: 975
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-7.5
+  - uid: 976
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-13.5
+  - uid: 977
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-19.5
+  - uid: 978
+    components:
+    - type: Transform
+      parent: 1
+      pos: 44.5,-25.5
 - proto: NWTransitElevatorSignalButton
   entities:
   - uid: 162

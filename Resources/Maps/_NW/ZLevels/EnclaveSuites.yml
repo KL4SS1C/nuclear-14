@@ -4,8 +4,8 @@ meta:
   engineVersion: 286.0.0
   forkId: ""
   forkVersion: ""
-  time: 11/18/2026 17:50:20
-  entityCount: 2403
+  time: 12/01/2026 18:32:06
+  entityCount: 2422
 maps:
 - 1
 grids:
@@ -2071,6 +2071,113 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 20.5,-10.5
+- proto: CurtainsPurple
+  entities:
+  - uid: 868
+    components:
+    - type: Transform
+      parent: 1
+      pos: 21.5,-2.5
+  - uid: 869
+    components:
+    - type: Transform
+      parent: 1
+      pos: 22.5,-2.5
+  - uid: 870
+    components:
+    - type: Transform
+      parent: 1
+      pos: 23.5,-2.5
+  - uid: 871
+    components:
+    - type: Transform
+      parent: 1
+      pos: 27.5,-2.5
+  - uid: 872
+    components:
+    - type: Transform
+      parent: 1
+      pos: 29.5,-2.5
+  - uid: 873
+    components:
+    - type: Transform
+      parent: 1
+      pos: 30.5,-2.5
+  - uid: 874
+    components:
+    - type: Transform
+      parent: 1
+      pos: 32.5,-2.5
+  - uid: 875
+    components:
+    - type: Transform
+      parent: 1
+      pos: 33.5,-2.5
+  - uid: 876
+    components:
+    - type: Transform
+      parent: 1
+      pos: 35.5,-2.5
+  - uid: 877
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 18.5,-25.5
+  - uid: 878
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 18.5,-24.5
+  - uid: 879
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 18.5,-23.5
+  - uid: 880
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 18.5,-20.5
+  - uid: 881
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 18.5,-19.5
+  - uid: 882
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 46.5,-26.5
+  - uid: 883
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 46.5,-25.5
+  - uid: 884
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 46.5,-24.5
+  - uid: 885
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 46.5,-20.5
+  - uid: 886
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 46.5,-19.5
 - proto: DecorFloorCardboard
   entities:
   - uid: 51320
@@ -2322,7 +2429,7 @@ entities:
     - type: Physics
       bodyType: Dynamic
     - type: Drain
-      accumulator: 0.5748869
+      accumulator: 0.84927326
     - type: Fixtures
       fixtures: {}
   - uid: 13407
@@ -2335,7 +2442,7 @@ entities:
     - type: Physics
       bodyType: Dynamic
     - type: Drain
-      accumulator: 0.771902
+      accumulator: 0.4311521
     - type: Fixtures
       fixtures: {}
   - uid: 13411
@@ -2348,25 +2455,9 @@ entities:
     - type: Physics
       bodyType: Dynamic
     - type: Drain
-      accumulator: 0.8134885
+      accumulator: 0.5240792
     - type: Fixtures
       fixtures: {}
-- proto: Magazine308M60Box
-  entities:
-  - uid: 14002
-    components:
-    - type: Transform
-      parent: 1
-      pos: 31.198,-22.0555
-    - type: BallisticAmmoProvider
-      unspawnedCount: 50
-  - uid: 14003
-    components:
-    - type: Transform
-      parent: 1
-      pos: 31.2197,-21.6386
-    - type: BallisticAmmoProvider
-      unspawnedCount: 50
 - proto: Magazine556Rifle
   entities:
   - uid: 14011
@@ -9777,13 +9868,6 @@ entities:
       pos: 38.5,-12.5
     - type: Apc
       hasAccess: True
-- proto: N14BarricadeMetalGreen
-  entities:
-  - uid: 39015
-    components:
-    - type: Transform
-      parent: 1
-      pos: 31.5,-22.5
 - proto: N14BarricadeSandbagSingle
   entities:
   - uid: 39264
@@ -12974,14 +13058,6 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 25.5,-3.5
-- proto: N14WeaponM60GPMG
-  entities:
-  - uid: 60245
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 31.6582,-22.0772
 - proto: N14WeaponPistol10mm
   entities:
   - uid: 60247
@@ -13229,24 +13305,54 @@ entities:
     components:
     - type: Transform
       parent: 1
-      pos: 34.901093,-17.67396
+      pos: 34.32236,-18.087843
   - uid: 63332
     components:
     - type: Transform
       parent: 1
-      pos: 35.1623,-17.7162
+      pos: 34.489693,-18.124027
 - proto: NWClothingOuterEnclaveReconArmor
   entities:
   - uid: 60637
     components:
     - type: Transform
       parent: 1
-      pos: 34.8705,-18.1519
+      pos: 34.783653,-18.182825
   - uid: 60638
     components:
     - type: Transform
       parent: 1
-      pos: 35.0514,-18.1458
+      pos: 35.13188,-18.26424
+- proto: NWHMGML66DMagazineLarge
+  entities:
+  - uid: 889
+    components:
+    - type: Transform
+      parent: 1
+      pos: 31.214676,-22.226276
+    - type: BallisticAmmoProvider
+      unspawnedCount: 50
+  - uid: 890
+    components:
+    - type: Transform
+      parent: 1
+      pos: 31.214676,-21.963667
+    - type: BallisticAmmoProvider
+      unspawnedCount: 50
+- proto: NWHMGML66DNestSandbag
+  entities:
+  - uid: 888
+    components:
+    - type: Transform
+      parent: 1
+      pos: 31.5,-22.5
+- proto: NWSpawnPointEnclaveRemnant
+  entities:
+  - uid: 887
+    components:
+    - type: Transform
+      parent: 1
+      pos: 32.5,-21.5
 - proto: NWTransitElevatorSignalButton
   entities:
   - uid: 47804
