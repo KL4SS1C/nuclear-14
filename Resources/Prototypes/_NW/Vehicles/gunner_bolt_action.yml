@@ -8,5 +8,7 @@
     itemIconStyle: NoItem
     checkCanInteract: false
     useDelay: 1
-    icon: _NW/Vehicles/Actions/cycle.png
+    icon:
+      sprite: _NW/Vehicles/key.rsi
+      state: key
     event: !type:NWVehicleReadyGunActionEvent {}

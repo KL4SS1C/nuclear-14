@@ -1,9 +1,0 @@
-nw-hmg-clear-ground = You need clear, solid ground in front of you.
-nw-hmg-stand-behind = Stand behind the machine gun to operate it.
-nw-hmg-cycle-mode = Change fire mode
-nw-hmg-deploy = Deploy
-nw-hmg-leave = Leave machine gun
-nw-hmg-operate = Operate machine gun
-nw-hmg-secure = Secure weapon
-nw-hmg-unsecure = Unsecure weapon
-nw-hmg-magazine = Magazine

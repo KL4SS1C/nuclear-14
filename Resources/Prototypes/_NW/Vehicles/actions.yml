@@ -10,8 +10,8 @@
     checkCanInteract: false
     useDelay: 1
     icon:
-      sprite: _NW/Vehicles/Actions/jeep.rsi
-      state: engine_on
+      sprite: _NW/Vehicles/key.rsi
+      state: key
     event: !type:NWVehicleStartActionEvent {}
 - type: entity
   id: ActionNWVehicleStop
@@ -25,8 +25,8 @@
     checkCanInteract: false
     useDelay: 1
     icon:
-      sprite: _NW/Vehicles/Actions/jeep.rsi
-      state: engine_off
+      sprite: _NW/Vehicles/key.rsi
+      state: key
     event: !type:NWVehicleStopActionEvent {}
 - type: entity
   id: ActionNWVehicleCabinView
@@ -39,7 +39,9 @@
     itemIconStyle: NoItem
     checkCanInteract: false
     useDelay: 1
-    icon: _NW/Vehicles/Actions/eyeopen.png
+    icon:
+      sprite: _NW/Vehicles/key.rsi
+      state: key
     event: !type:NWVehicleCabinViewActionEvent {}
 - type: entity
   id: ActionNWVehicleCabinGear
@@ -52,7 +54,9 @@
     itemIconStyle: NoItem
     checkCanInteract: false
     useDelay: 1
-    icon: _NW/Vehicles/Actions/gear.png
+    icon:
+      sprite: _NW/Vehicles/key.rsi
+      state: key
     event: !type:NWVehicleCabinGearActionEvent {}
 - type: entity
   id: ActionNWVehicleCabinLights
@@ -66,8 +70,8 @@
     checkCanInteract: false
     useDelay: 1
     icon:
-      sprite: _NW/Vehicles/Actions/jeep.rsi
-      state: headlights_low
+      sprite: _NW/Vehicles/key.rsi
+      state: key
     event: !type:NWVehicleCabinLightsActionEvent {}
 - type: entity
   id: ActionNWVehicleIgnition
@@ -80,6 +84,6 @@
     checkCanInteract: false
     useDelay: 1
     icon:
-      sprite: _NW/Vehicles/Actions/key.rsi
+      sprite: _NW/Vehicles/key.rsi
       state: key
     event: !type:NWVehicleIgnitionActionEvent {}

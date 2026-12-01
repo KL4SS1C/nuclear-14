@@ -464,12 +464,8 @@ public abstract partial class SharedScopeSystem : EntitySystem
         }
 
         // Must be held in active hand (unless it's an attachment inside a container)
-        var operatingHmg = TryComp<Content.Shared._NW.HMG.RMC.NWHMGWeaponComponent>(scope.Owner, out var hmg) &&
-            hmg.MountedTo is { } mountNet &&
-            TryComp<Content.Shared._NW.HMG.RMC.NWHMGMountComponent>(GetEntity(mountNet), out var mount) &&
-            mount.User == user && mount.MountedEntity == scope.Owner && mount.IsWeaponSecured && !mount.Broken;
-        if (!operatingHmg && (!_hands.TryGetActiveItem(user, out var heldItem) ||
-            (!scope.Comp.Attachment && heldItem != scope.Owner)))
+        if (!_hands.TryGetActiveItem(user, out var heldItem) ||
+            (!scope.Comp.Attachment && heldItem != scope.Owner))
         {
             var msgError = Loc.GetString("n14-action-popup-scoping-user-must-hold", ("scope", ent));
             _popup.PopupClient(msgError, user, user);

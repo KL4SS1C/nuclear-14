@@ -432,13 +432,6 @@ public sealed partial class GunSystem : SharedGunSystem
             return;
         }
 
-        if (HasComp<Content.Shared._NW.HMG.RMC.NWHMGWeaponComponent>(gunUid))
-        {
-            coordinates = EntityManager.System<Content.Shared._NW.HMG.RMC.NWHMGWeaponSystem>().GetMuzzleCoordinates(gunUid);
-            // A mounted gun's flash must never follow the operator's hand or body.
-            tracked = null;
-        }
-
         var ent = Spawn(message.Prototype, coordinates);
         _xform.SetWorldRotationNoLerp(ent, message.Angle);
 
