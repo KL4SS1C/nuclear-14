@@ -25,6 +25,7 @@ public sealed partial class NWTransitSystem : EntitySystem
     public override void Initialize()
     {
         base.Initialize();
+        InitializeElevators();
         SubscribeLocalEvent<NWTransitLinkComponent, ActivateInWorldEvent>(OnActivate);
         SubscribeLocalEvent<NWTransitLinkComponent, NWClimbLinkEvent>(OnClimb);
     }
@@ -77,7 +78,14 @@ public sealed partial class NWTransitSystem : EntitySystem
         if (args.Handled)
             return;
         args.Handled = true;
-        if (!CanTravel(ent.Owner, args.User) || Partner(ent, args.User) is not { } target)
+        if (!CanTravel(ent.Owner, args.User))
+            return;
+        if (IsElevatorStop(ent.Owner))
+        {
+            ShowFloors(ent.Owner, args.User);
+            return;
+        }
+        if (Partner(ent, args.User) is not { } target)
             return;
         if (ent.Comp.Delay <= 0)
         {
