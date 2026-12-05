@@ -1,0 +1,25 @@
+- type: loadout
+  id: NWWeaponRifleM1GarandNewGlory
+  category: Weapons
+  cost: 6
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutGunsBig
+    - !type:CharacterJobRequirement
+      jobs:
+       - EnclaveRemnant
+  items:
+    - NWWeaponRifleM1GarandNewGlory
+
+- type: loadout
+  id: NWWeaponPistolEnclaveRemnants10mm
+  category: Weapons
+  cost: 3
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutGuns
+    - !type:CharacterJobRequirement
+      jobs:
+      - EnclaveRemnant
+  items:
+    - NWWeaponPistolEnclaveRemnants10mm

@@ -1,0 +1,154 @@
+# Neck
+# Neckwear intended for Wastelanders or factions that aren't an official faction yet.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Cloaks / Mantles / Scarves / Other
+
+# Cloaks
+- type: loadout
+  id: NWLoadoutOuterCloakWesternPoncho
+  category: Cloaks
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    -  M14ClothingNeckCloakWesternPoncho
+
+# Mantles
+
+# Scarves
+
+- type: loadout
+  id: NWLoadoutNeckDesertScarf
+  category: ScarvesNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - ClothingNeckDesertMask
+
+- type: loadout
+  id: NWLoadoutNeckRedScarf
+  category: ScarvesNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - ClothingNeckRedScarf
+
+- type: loadout
+  id: NWLoadoutNeckBlueScarf
+  category: ScarvesNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - ClothingNeckBlueScarf
+
+- type: loadout
+  id: NWLoadoutNeckGreenScarf
+  category: ScarvesNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - ClothingNeckGreenScarf
+
+- type: loadout
+  id: NWLoadoutNeckOrangeScarf
+  category: ScarvesNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - ClothingNeckOrangeScarf
+
+- type: loadout
+  id: NWLoadoutNeckBrownScarf
+  category: ScarvesNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - ClothingNeckBrownScarf
+
+- type: loadout
+  id: NWLoadoutNeckPatriotScarf
+  category: ScarvesNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - ClothingNeckPatriotScarf
+# Other

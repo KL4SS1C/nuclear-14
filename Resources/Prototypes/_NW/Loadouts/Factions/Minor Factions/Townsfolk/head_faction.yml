@@ -1,0 +1,37 @@
+# Head
+# All items in this section are restricted to the Townsfolk.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other
+
+# Hats
+- type: loadout
+  id: NWLoadoutHeadDeputy
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - TownDeputy
+  items:
+    - N14ClothingHeadHatDeputy
+
+- type: loadout
+  id: NWLoadoutHeadSheriff
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - TownSheriff
+        - TownMayor
+  items:
+    - N14ClothingHeadHatSheriff
+# Helmets
+
+# Eyes
+
+# Other

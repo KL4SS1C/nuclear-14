@@ -1,0 +1,32 @@
+# Hands
+# All items in this section are restricted to the New California Republic.
+# Items may provide additional protection or serve a cosmetic purpose.
+# For now there's no any subcategories for the hands slot, but in the future there might be some.
+
+- type: loadout
+  id: NWLoadoutHandsNCR
+  category: Hands
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCadet
+        - NCRSoldier
+        - NCRPrivateFirstClass
+        - NCRWS
+        - NCREngineer
+        - NCRMedic
+        - NCRNCO
+        - NCRFirstSergeant
+        - NCRHeavyTrooper
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRCommander
+        - NCRMajor
+        - NCRDoctor
+        - NCRRO
+  items:
+    - N14ClothingHandsGlovesNCR

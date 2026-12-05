@@ -1,0 +1,33 @@
+# Neck
+# All items in this section are restricted to the Townsfolk.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Cloaks / Mantles / Scarves / Other
+
+# Cloaks
+
+# Mantles
+
+- type: loadout
+  id: NWLoadoutNeckTownGuardMantle
+  category: FactionMinorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingNeckTownGuardMantle
+
+# Scarves
+
+# Other

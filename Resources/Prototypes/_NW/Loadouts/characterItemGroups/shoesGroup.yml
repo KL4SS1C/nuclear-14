@@ -2,20 +2,24 @@
   id: NWLoadoutShoes
   items:
     - type: loadout
-      id: N14LoadoutShoesBlack
+      id: NWClothingSuperMutantZootBoot
     - type: loadout
-      id: N14LoadoutShoesBrown
+      id: NWLoadoutSuperMutantLeatherBoots
     - type: loadout
-      id: N14LoadoutShoesRags
+      id: NWLoadoutSuperMutantGladiatorBoots
     - type: loadout
-      id: N14LoadoutBootsCowboy
+      id: NWLoadoutSuperMutantScavengedBoots
     - type: loadout
-      id: N14LoadoutBootsBlack
+      id: NWLoadoutShoesPeltBoots
     - type: loadout
-      id: N14ClothingBootsCombat
+      id: NWLoadoutShoesJamrock
     - type: loadout
-      id: N14ClothingShoesdrylander
+      id: NWLoadoutShoesLeatherBoots
     - type: loadout
-      id: N14ClothingShoesTribal
+      id: NWLoadoutMilitaryCowboyBoots
     - type: loadout
-      id: n14LoadoutShoesBootsRyuzo
+      id: NWLoadoutMilitarySteelTippedBoots
+    - type: loadout
+      id: NWLoadoutShoesTribal
+    - type: loadout
+      id: NWLoadoutShoesRaider 

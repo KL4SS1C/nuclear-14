@@ -1,0 +1,9 @@
+- type: characterItemGroup
+  id: NWLoadoutBelts
+  items: 
+    - type: loadout
+      id: NWLoadoutSquireWebbingBlack
+    - type: loadout
+      id: NWLoadoutSquireWebbingBrown
+
+

@@ -1,0 +1,7 @@
+- type: characterItemGroup
+  id: NWLoadoutEyes
+  items:
+    - type: loadout
+      id: NWLoadoutEyesPilotGoggles
+    - type: loadout
+      id: NWLoadoutEyesGoggles

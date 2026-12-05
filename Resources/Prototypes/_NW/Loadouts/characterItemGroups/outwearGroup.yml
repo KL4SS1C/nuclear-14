@@ -2,38 +2,68 @@
   id: NWLoadoutOuter
   items:
     - type: loadout
-      id: MisfitsLoadoutOuterMarkedMenCombatTribalArmor
+      id: NWLoadoutOuterMarkedMenCombatTribalArmor
     - type: loadout
-      id: MisfitsLoadoutOuterMarkedMenCombatPatrolArmor
+      id: NWLoadoutOuterMarkedMenCombatPatrolArmor
     - type: loadout
-      id: MisfitsLoadoutOuterMarkedMenCombatTribalArmor
+      id: NWLoadoutOuterMarkedMenCombatTribalArmor
     - type: loadout
-      id: MisfitsLoadoutOuterHighwayPatrolJacket
+      id: NWLoadoutOuterHighwayPatrolJacket
     - type: loadout
-      id: MisfitsLoadoutOuterMarlowGangOvercoat
+      id: NWLoadoutOuterMarlowGangOvercoat
     - type: loadout
-      id: MisfitsLoadoutOuterGunfightersOvercoat
+      id: NWLoadoutOuterGunfightersOvercoat
     - type: loadout
-      id: MisfitsLoadoutOuterVegabondsVest
+      id: NWLoadoutOuterVegabondsVest
     - type: loadout
-      id: MisfitsLoadoutOuterCombatTalon
+      id: NWLoadoutOuterCombatTalon
     - type: loadout 
-      id: MisfitsLoadoutOuterCombatTalonDuster
+      id: NWLoadoutOuterCombatTalonDuster
     - type: loadout
-      id: MisfitsLoadoutOuterDeadHorsesArmor
+      id: NWLoadoutOuterDeadHorsesArmor
     - type: loadout
-      id: MisfitsLoadoutOuterDeadHorsesLightArmor
+      id: NWLoadoutOuterDeadHorsesLightArmor
     - type: loadout
-      id: MisfitsLoadoutOuterSorrowsArmor
+      id: NWLoadoutOuterSorrowsArmor
     - type: loadout
-      id: MisfitsLoadoutOuterRustwalkersArmor
+      id: NWLoadoutOuterRustwalkersArmor
     - type: loadout
-      id: MisfitsLoadoutOuterRustwalkersLightArmor
+      id: NWLoadoutOuterRustwalkersLightArmor
     - type: loadout
-      id: MisfitsLoadoutOuterWesternWayfarerArmor
+      id: NWLoadoutOuterWesternWayfarerArmor
     - type: loadout
-      id: MisfitsLoadoutOuterWesternWayfarerHeavyArmor
+      id: NWLoadoutOuterWesternWayfarerHeavyArmor
     - type: loadout
-      id: MisfitsLoadoutOuterWardenPlate
+      id: NWLoadoutOuterWardenPlate
     - type: loadout
-      id: MisfitsLoadoutOuterWhiteLegsArmor
+      id: NWLoadoutOuterWhiteLegsArmor
+    - type: loadout
+      id: NWLoadoutSuperMutantGladiatorArmor
+    - type: loadout
+      id: NWLoadoutSuperMutantRangerArmor
+    - type: loadout
+      id: NWLoadoutSuperMutantCustomizedCombatArmor
+    - type: loadout
+      id: NWLoadoutSuperMutantTrooperArmor
+    - type: loadout
+      id: NWLoadoutSuperMutantOutfitC
+    - type: loadout
+      id: NWLoadoutSuperMutantScavengedArmor
+    - type: loadout
+      id: NWLoadoutLegionPrincipes
+    - type: loadout
+      id: NWLoadoutOuterKhansVest
+    - type: loadout
+      id: NWLoadoutOuterKhansJacket
+    - type: loadout
+      id: NWLoadoutOuterKhansBattlecoatBlack
+    - type: loadout
+      id: NWLoadoutOuterCoatJacketBiker
+    - type: loadout
+      id: NWLoadoutOuterArmorKit
+    - type: loadout
+      id: NWLoadoutOuterArmorKitPunk
+    - type: loadout
+      id: NWLoadoutOuterArmorKitShoulder
+    - type: loadout
+      id: NWLoadoutBoS509ElderT51BC

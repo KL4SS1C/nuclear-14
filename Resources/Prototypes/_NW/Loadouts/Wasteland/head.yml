@@ -1,9 +1,11 @@
-# These items should be used for the head slot, and eyes slot. They can provide additional protection or cosmetic appeal. It's mainly aimed towards Wastelanders or factions that aren't an official faction yet.
-# Hats / Helmets / Eyes / Other 
+# Head
+# Headwear and eye equipment intended for Wastelanders or factions that aren't an official faction yet.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other
 
 # Hats
 - type: loadout
-  id: MisfitsLoadoutHeadHeadMarlowHat
+  id: NWLoadoutHeadHeadMarlowHat
   category: Hats
   cost: 0
   exclusive: true
@@ -18,7 +20,7 @@
     - MisfitsClothingHeadMarlowHat
 
 - type: loadout
-  id: MisfitsLoadoutHeadHeadSchlimmHat
+  id: NWLoadoutHeadHeadSchlimmHat
   category: Hats
   cost: 0
   exclusive: true
@@ -32,9 +34,130 @@
   items:
     - MisfitsClothingHeadSchlimmHat
 
+- type: loadout
+  id: NWLoadoutHeadWoodBoonie
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatWoodBoonie
+
+- type: loadout
+  id: NWLoadoutHeadWinterBoonie
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatWinterBoonie
+
+- type: loadout
+  id: NWLoadoutHeadDesertBoonie
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatDesertBoonie
+
+- type: loadout
+  id: NWLoadoutHeadArmyBeret
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatArmyBeret
+
+- type: loadout
+  id: NWLoadoutHeadArmyBeretAirborne
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatArmyBeretAirborne
+
+- type: loadout
+  id: NWLoadoutHeadArmyBeretSpecial
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatArmyBeretSpecial
+
+
 # Helmets
 - type: loadout
-  id: MisfitsLoadoutHeadHeadAHPhelmet
+  id: NWLoadoutHeadHeadAHPhelmet
   category: Helmets
   cost: 0
   exclusive: true
@@ -49,4 +172,78 @@
     - MisfitsClothingHeadAHPhelmet
 # Eyes
 
+- type: loadout
+  id: NWLoadoutEyesPilotGoggles
+  category: Eyes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingEyesGlassesPilot
+
+- type: loadout
+  id: NWLoadoutEyesGoggles
+  category: Eyes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingEyesGlassesGoggles
+
 # Other
+
+- type: loadout
+  id: NWLoadoutHeadAntlerSkull
+  category: OtherHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+  items:
+    - MisfitsClothingHeadAntlerSkull
+
+- type: loadout
+  id: NWLoadoutHeadRedBandana
+  category: OtherHead
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - MisfitsClothingHeadRedBandana

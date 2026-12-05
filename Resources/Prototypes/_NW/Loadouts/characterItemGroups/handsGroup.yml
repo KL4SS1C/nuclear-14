@@ -2,10 +2,28 @@
   id: NWLoadoutHands
   items:
     - type: loadout
-      id: N14LoadoutHandsGlovesCloth
+      id: NWClothingSuperMutantTribalGloves
     - type: loadout
-      id: N14LoadoutHandsGlovesLeather
+      id: NWLoadoutSuperMutantScavengedGloves
     - type: loadout
-      id: N14LoadoutHandsGlovesFur
+      id: NWLoadoutSuperMutantBlackGloves
     - type: loadout
-      id: N14LoadoutHandsGlovesBlackLeather
+      id: NWLoadoutHandsGlovesDriver
+    - type: loadout
+      id: NWLoadoutHandsBlackBiker
+    - type: loadout
+      id: NWLoadoutHandsBrownBiker
+    - type: loadout
+      id: NWLoadoutHandsMountie
+    - type: loadout
+      id: NWLoadoutHandsCombat
+    - type: loadout
+      id: NWLoadoutHandsNitrile
+    - type: loadout
+      id: NWLoadoutHandsNitrilePurple
+    - type: loadout
+      id: NWLoadoutHandsPatrol
+    - type: loadout
+      id: NWLoadoutHandsNCR
+    - type: loadout
+      id: NWLoadoutHandsTribal

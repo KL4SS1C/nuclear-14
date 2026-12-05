@@ -2,23 +2,41 @@
   id: NWLoadoutUniform
   items:
     - type: loadout
-      id: MisfitsLoadoutUniformADPUniform
+      id: NWLoadoutUniformADPUniform
     - type: loadout
-      id: MisfitsLoadoutUniformMarlowdudsUniform
+      id: NWLoadoutUniformMarlowdudsUniform
     - type: loadout
-      id: MisfitsLoadoutUniformIkedudsUniform
+      id: NWLoadoutUniformIkedudsUniform
     - type: loadout
-      id: MisfitsLoadoutUniformHelendudsUniform
+      id: NWLoadoutUniformHelendudsUniform
     - type: loadout
-      id: MisfitsLoadoutUniformMasondudsUniform
+      id: NWLoadoutUniformMasondudsUniform
     - type: loadout
-      id: MisfitsLoadoutUniformDeadHorsesUniform
+      id: NWLoadoutUniformDeadHorsesUniform
     - type: loadout
-      id: MisfitsLoadoutUniformSchlimmUniform
+      id: NWLoadoutUniformSchlimmUniform
     - type: loadout
-      id: MisfitsLoadoutUniformSorrowsUniform
+      id: NWLoadoutUniformSorrowsUniform
     - type: loadout
-      id: MisfitsLoadoutUniformRustwalkersUniform
+      id: NWLoadoutUniformRustwalkersUniform
     - type: loadout
-      id: MisfitsLoadoutUniformWhiteLegsUniform
+      id: NWLoadoutUniformWhiteLegsUniform
+    - type: loadout
+      id: NWLoadoutSuperMutantGladiatorLoincloth
+    - type: loadout
+      id: NWClothingSuperMutantZootSuit
+    - type: loadout
+      id: NWLoadoutSuperMutantVaultSuit
+    - type: loadout
+      id: NWLoadoutSuperMutantTribalLoincloth
+    - type: loadout
+      id: NWLoadoutUniformKhansUniform
+    - type: loadout
+      id: NWLoadoutUniformKhansUniformShorts
+    - type: loadout
+      id: NWLoadoutUniform80sPants
+    - type: loadout
+      id: NWLoadoutUniformEnclaveUniformBlue
+    - type: loadout
+      id: NWLoadoutUniformEnclaveUniformGrey
    

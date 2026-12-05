@@ -2,8 +2,90 @@
   id: NWLoadoutHead
   items:
     - type: loadout
-      id: MisfitsLoadoutHeadHeadAHPhelmet
+      id: NWLoadoutHeadHeadAHPhelmet
     - type: loadout
-      id: MisfitsLoadoutHeadHeadSchlimmHat
+      id: NWLoadoutHeadHeadSchlimmHat
     - type: loadout
-      id: MisfitsLoadoutHeadHeadMarlowHat
+      id: NWLoadoutHeadHeadMarlowHat
+    - type: loadout
+      id: NWClothingSuperMutantSkullHelmetTribal
+    - type: loadout
+      id: NWClothingSuperMutantZootHat
+    - type: loadout
+      id: NWLoadoutSuperMutantRangerHatAlt
+    - type: loadout
+      id: NWLoadoutSuperMutantGladiatorHelmet
+    - type: loadout
+      id: NWLoadoutSuperMutantScavengedHelmet
+    - type: loadout
+      id: NWLoadoutHeadKhanHelmet
+    - type: loadout
+      id: NWLoadoutHeadKhanFurHelmet
+    - type: loadout
+      id: NWLoadoutHeadKhanFullHelmet
+    - type: loadout
+      id: NWLoadoutHeadWoodBoonie
+    - type: loadout
+      id: NWLoadoutHeadWinterBoonie
+    - type: loadout
+      id: NWLoadoutHeadDesertBoonie
+    - type: loadout
+      id: NWLoadoutHeadArmyBeret
+    - type: loadout
+      id: NWLoadoutHeadArmyBeretAirborne
+    - type: loadout
+      id: NWLoadoutHeadArmyBeretSpecial
+    - type: loadout
+      id: NWLoadoutHeadAntlerSkull
+    - type: loadout
+      id: NWLoadoutHeadRedBandana
+    - type: loadout
+      id: NWLoadoutHeadNCRSidecap
+    - type: loadout
+      id: NWLoadoutHeadNCRBeretOfficer
+    - type: loadout
+      id: NWLoadoutHeadNCRBeretMedic
+    - type: loadout
+      id: NWLoadoutHeadNCRBeretQM
+    - type: loadout
+      id: NWLoadoutHeadNCRSlouch
+    - type: loadout
+      id: NWLoadoutHeadArmyBeretRanger
+    - type: loadout
+      id: NWLoadoutHeadNCRBeretRecon
+    - type: loadout
+      id: NWLoadoutHeadRanger
+    - type: loadout
+      id: NWLoadoutHeadRangerB
+    - type: loadout
+      id: NWLoadoutHeadBrotherhoodCap
+    - type: loadout
+      id: NWLoadoutHeadBrotherhoodBeret
+    - type: loadout
+      id: NWLoadoutHeadBrotherhoodFieldCap
+    - type: loadout
+      id: NWLoadoutHeadEnclaveIntel
+    - type: loadout
+      id: NWLoadoutHeadEnclavePeacekeeperCap
+    - type: loadout
+      id: NWLoadoutHeadEnclaveOfficer
+    - type: loadout
+      id: NWLoadoutHeadEnclaveScientist
+    - type: loadout
+      id: NWLoadoutHeadDeputy
+    - type: loadout
+      id: NWLoadoutHeadSheriff
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetBlue
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetWhite
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetRed
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetBlack
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetYellow
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetOlive
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetBeige

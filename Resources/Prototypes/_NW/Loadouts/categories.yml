@@ -1,4 +1,5 @@
 # See the following file for existing categories: Resources\Prototypes\Loadouts\categories.yml
+# Resources/Prototypes/Loadouts/Categories/categories.yml
 # Resources\Locale\en-US\_Misfits\character-editor.ftl
 
 # Categories
@@ -14,6 +15,19 @@
   - FactionMajorHead
   - FactionMinorHead
   - SupermutantHead
+
+- type: loadoutCategory
+  id: Items
+  root: true
+  subCategories:
+  - OtherItems
+  - Consumables
+  - Chems
+  - Instruments
+  - Smoking
+  - Spraypaints
+  - Belts
+  - Pins
 
 - type: loadoutCategory
   id: Weapons
@@ -98,7 +112,31 @@
 - type: loadoutCategory
   id: SupermutantHead
 
+## Items
 
+- type: loadoutCategory
+  id: OtherItems
+
+- type: loadoutCategory
+  id: Consumables
+
+- type: loadoutCategory
+  id: Chems
+
+- type: loadoutCategory
+  id: Instruments
+
+- type: loadoutCategory
+  id: Smoking
+
+- type: loadoutCategory
+  id: Spraypaints
+
+- type: loadoutCategory
+  id: Belts
+
+- type: loadoutCategory
+  id: Pins
 
 ## Weapons
 

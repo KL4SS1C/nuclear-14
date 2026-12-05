@@ -1,0 +1,26 @@
+# Outer
+# All items in this section are restricted to the Caesar's Legion.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats  / Other 
+
+# Armor
+- type: loadout
+  id: NWLoadoutLegionPrincipes
+  category: FactionMajorOuter
+  cost: 16
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement
+      jobs:
+        - CaesarLegionVeteranDecanus
+    - !type:CharacterPlaytimeRequirement
+      tracker: CaesarLegionVeteranDecanus
+      min: 90000 # 25 hours
+  items:
+    - MisfitsLegionPrincepsArmor
+
+# Coats
+
+# Other

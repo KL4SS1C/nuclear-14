@@ -1,12 +1,14 @@
-# These items should be used for the uniform slot. They can provide additional protection or cosmetic appeal. It's mainly aimed towards Wastelanders or factions that aren't an official faction yet.
-# Dresses / Jumpsuits / Suits / Other 
+# Uniform
+# Clothing intended for Wastelanders or factions that aren't an official faction yet.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Dresses / Jumpsuits / Suits / Other
 
 # Dresses
 
 # Jumpsuits
 
 - type: loadout
-  id: MisfitsLoadoutUniformADPUniform
+  id: NWLoadoutUniformADPUniform
   category: Jumpsuits
   cost: 0
   exclusive: true
@@ -21,7 +23,7 @@
     - M14ClothingUniformADPUniform
 
 - type: loadout
-  id: MisfitsLoadoutUniformMarlowdudsUniform
+  id: NWLoadoutUniformMarlowdudsUniform
   category: Jumpsuits
   cost: 0
   exclusive: true
@@ -36,7 +38,7 @@
     - M14ClothingUniformMarlowdudsUniform
 
 - type: loadout
-  id: MisfitsLoadoutUniformIkedudsUniform
+  id: NWLoadoutUniformIkedudsUniform
   category: Jumpsuits
   cost: 0
   exclusive: true
@@ -51,7 +53,7 @@
     - M14ClothingUniformIkedudsUniform
 
 - type: loadout
-  id: MisfitsLoadoutUniformHelendudsUniform
+  id: NWLoadoutUniformHelendudsUniform
   category: Jumpsuits
   cost: 0
   exclusive: true
@@ -66,7 +68,7 @@
     - M14ClothingUniformHelendudsUniform
 
 - type: loadout
-  id: MisfitsLoadoutUniformMasondudsUniform
+  id: NWLoadoutUniformMasondudsUniform
   category: Jumpsuits
   cost: 0
   exclusive: true
@@ -81,7 +83,7 @@
     - M14ClothingUniformMasondudsUniform
 
 - type: loadout
-  id: MisfitsLoadoutUniformSchlimmUniform
+  id: NWLoadoutUniformSchlimmUniform
   category: Jumpsuits
   cost: 0
   exclusive: true
@@ -96,7 +98,7 @@
     - M14ClothingUniformSchlimmUniform
 
 - type: loadout
-  id: MisfitsLoadoutUniformDeadHorsesUniform # If Dead Horses ever becomes a faction, then this should be moved to faction loadouts.
+  id: NWLoadoutUniformDeadHorsesUniform # If Dead Horses ever becomes a faction, then this should be moved to faction loadouts.
   category: Jumpsuits
   cost: 0
   exclusive: true
@@ -111,7 +113,7 @@
     - M14ClothingUniformDeadHorsesUniform
 
 - type: loadout
-  id: MisfitsLoadoutUniformSorrowsUniform # If Sorrows ever becomes a faction, then this should be moved to faction loadouts.
+  id: NWLoadoutUniformSorrowsUniform # If Sorrows ever becomes a faction, then this should be moved to faction loadouts.
   category: Jumpsuits
   cost: 0
   exclusive: true
@@ -126,7 +128,7 @@
     - M14ClothingUniformSorrowsUniform
 
 - type: loadout
-  id: MisfitsLoadoutUniformRustwalkersUniform
+  id: NWLoadoutUniformRustwalkersUniform
   category: Jumpsuits
   cost: 0
   exclusive: true
@@ -141,7 +143,7 @@
     - M14ClothingUniformRustwalkersUniform
 
 - type: loadout
-  id: MisfitsLoadoutUniformWhiteLegsUniform # If White Legs ever becomes a faction, then this should be moved to faction loadouts.
+  id: NWLoadoutUniformWhiteLegsUniform # If White Legs ever becomes a faction, then this should be moved to faction loadouts.
   category: Jumpsuits
   cost: 0
   exclusive: true

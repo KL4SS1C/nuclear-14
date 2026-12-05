@@ -1,0 +1,31 @@
+# Uniform
+# All items in this section are restricted to the Great Khans
+# Items may provide additional protection or serve a cosmetic purpose.
+
+- type: loadout
+  id: NWLoadoutUniformKhansUniform
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - GreatKhans
+  items:
+    - M14ClothingUniformKhansUniform
+
+- type: loadout
+  id: NWLoadoutUniformKhansUniformShorts
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - GreatKhans
+  items:
+    - M14ClothingUniformKhansUniformShorts

@@ -1,1419 +1,1419 @@
-# #Misfits Add - Cosmetic-only wearable items for the loadout pool.
-# These items provide no stat benefits — purely for visual customization/drip.
-
-# === Neck: Colored Scarves ===
-
-- type: loadout
-  id: MisfitsLoadoutNeckDesertScarf
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - ClothingNeckDesertMask
-
-- type: loadout
-  id: MisfitsLoadoutNeckRedScarf
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - ClothingNeckRedScarf
-
-- type: loadout
-  id: MisfitsLoadoutNeckBlueScarf
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - ClothingNeckBlueScarf
-
-- type: loadout
-  id: MisfitsLoadoutNeckGreenScarf
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - ClothingNeckGreenScarf
-
-- type: loadout
-  id: MisfitsLoadoutNeckOrangeScarf
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - ClothingNeckOrangeScarf
-
-- type: loadout
-  id: MisfitsLoadoutNeckBrownScarf
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - ClothingNeckBrownScarf
-
-- type: loadout
-  id: MisfitsLoadoutNeckPatriotScarf
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - ClothingNeckPatriotScarf
-
-# === Neck: Army Rain Mantle ===
-
-- type: loadout
-  id: MisfitsLoadoutNeckTownGuardMantle
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingNeckTownGuardMantle
-
-# === Eyes: Pilot Goggles ===
-
-- type: loadout
-  id: MisfitsLoadoutEyesPilotGoggles
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutEyes
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingEyesGlassesPilot
-
-# === Hands: Driver Gloves (general, no time gate) ===
-
-- type: loadout
-  id: MisfitsLoadoutHandsGlovesDriver
-  category: Hands
-  cost: 0
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHands
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-        - VaultDweller   # Vault gets their own gated version (N14LoadoutHandsGlovesDriver)
-        - VaultSecurity
-        - VaultEngineer
-        - Overseer
-  items:
-    - N14ClothingHandsGlovesDriver
-
-# === Hands: Additional general cosmetic gloves ===
-# No armor coefficients — purely visual variety.
-
-- type: loadout
-  id: MisfitsLoadoutHandsBlackBiker
-  category: Hands
-  cost: 0
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHands
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHandsGlovesBlackBiker
-
-- type: loadout
-  id: MisfitsLoadoutHandsBrownBiker
-  category: Hands
-  cost: 0
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHands
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHandsGlovesBrownBiker
-
-- type: loadout
-  id: MisfitsLoadoutHandsMountie
-  category: Hands
-  cost: 0
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHands
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHandsGlovesMountie
-
-- type: loadout
-  id: MisfitsLoadoutHandsCombat
-  category: Hands
-  cost: 1
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHands
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-        - VaultDweller
-        - VaultEngineer
-        - Overseer
-  items:
-    - N14ClothingHandsGlovesCombat
-# There are already Nitirle gloves in the loadout literally no point for another to exist
-#- type: loadout
-#  id: MisfitsLoadoutHandsNitrile
-#  category: Accessories
-#  cost: 1
-#  requirements:
-#    - !type:CharacterItemGroupRequirement
-#      group: N14LoadoutHands
-#    - !type:CharacterJobRequirement
-#      inverted: true
-#      jobs:
-#        - BoSMidSerf
-#        - CaesarLegionSlave
-#        - NCRPrisoner
-#  items:
-#   - N14ClothingHandsGlovesNitrile
-
-#- type: loadout
-# id: MisfitsLoadoutHandsNitrilePurple
-#  category: Accessories
-#  cost: 1
-#  requirements:
-#    - !type:CharacterItemGroupRequirement
-#      group: N14LoadoutHands
-#    - !type:CharacterJobRequirement
-#      inverted: true
-#      jobs:
-#        - BoSMidSerf
-#        - CaesarLegionSlave
-#        - NCRPrisoner
-# items:
-#    - N14ClothingHandsGlovesNitrilePurple
-
-- type: loadout
-  id: MisfitsLoadoutHandsPatrol
-  category: Hands
-  cost: 0
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHands
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHandsGlovesPatrol
-
-# === Hands: Faction-restricted gloves ===
-
-- type: loadout
-  id: MisfitsLoadoutHandsNCR
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHands
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRCadet
-        - NCRSoldier
-        - NCRPrivateFirstClass
-        - NCRWS
-        - NCREngineer
-        - NCRMedic
-        - NCRNCO
-        - NCRFirstSergeant
-        - NCRHeavyTrooper
-        - NCRExecutiveOfficer
-        - NCRPlatoonLeader
-        - NCRVertibirdPilot
-        - NCRCommander
-        - NCRMajor
-        - NCRDoctor
-        - NCRRO
-  items:
-    - N14ClothingHandsGlovesNCR
-
-- type: loadout
-  id: MisfitsLoadoutHandsTribal
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHands
-    - !type:CharacterJobRequirement
-      jobs:
-        - Tribal
-        - TribalFarmer
-        - TribalShaman
-        - TribalElder
-  items:
-    - N14ClothingHandsGlovesTribal
-
-# === Eyes: General cosmetic eyewear ===
-
-- type: loadout
-  id: MisfitsLoadoutEyesGoggles
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutEyes
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingEyesGlassesGoggles
-
-# === Head: General hats — no armor, open to all non-prisoner/serf/slave ===
-
-- type: loadout
-  id: MisfitsLoadoutHeadWoodBoonie
-  category: Head
-  cost: 0
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHeadHatWoodBoonie
-
-- type: loadout
-  id: MisfitsLoadoutHeadWinterBoonie
-  category: Head
-  cost: 0
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHeadHatWinterBoonie
-
-- type: loadout
-  id: MisfitsLoadoutHeadDesertBoonie
-  category: Head
-  cost: 0
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHeadHatDesertBoonie
-
-- type: loadout
-  id: MisfitsLoadoutHeadArmyBeret
-  category: Head
-  cost: 0
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHeadHatArmyBeret
-
-- type: loadout
-  id: MisfitsLoadoutHeadArmyBeretAirborne
-  category: Head
-  cost: 0
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHeadHatArmyBeretAirborne
-
-- type: loadout
-  id: MisfitsLoadoutHeadArmyBeretSpecial
-  category: Head
-  cost: 0
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingHeadHatArmyBeretSpecial
-
-- type: loadout
-  id: MisfitsLoadoutHeadAntlerSkull
-  category: Head
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
-    - !type:CharacterJobRequirement # Forge-Change
-      inverted: true
-      jobs:
-      - BoSMidSerf
-      - CaesarLegionSlave
-      - NCRPrisoner
-    - !type:CharacterDepartmentRequirement
-       inverted: true
-       departments:
-       - Vault
-  items:
-    - MisfitsClothingHeadAntlerSkull
-
-- type: loadout
-  id: MisfitsLoadoutHeadRedBandana
-  category: Head
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - MisfitsClothingHeadRedBandana
-
-# === Head: NCR soldiers ===
-
-- type: loadout
-  id: MisfitsLoadoutHeadNCRSidecap
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRCadet
-        - NCRSoldier
-        - NCRPrivateFirstClass
-        - NCRWS
-        - NCREngineer
-        - NCRMedic
-        - NCRNCO
-        - NCRFirstSergeant
-        - NCRHeavyTrooper
-        - NCRExecutiveOfficer
-        - NCRPlatoonLeader
-        - NCRVertibirdPilot
-        - NCRCommander
-        - NCRMajor
-        - NCRDoctor
-        - NCRRO
-  items:
-    - N14ClothingHeadHatNCRSidecap
-
-- type: loadout
-  id: MisfitsLoadoutHeadNCRBeretOfficer
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRExecutiveOfficer
-        - NCRPlatoonLeader
-        - NCRVertibirdPilot
-        - NCRCommander
-        - NCRMajor
-  items:
-    - N14ClothingHeadHatNCRBeretOfficer
-
-- type: loadout
-  id: MisfitsLoadoutHeadNCRBeretMedic
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRDoctor
-  items:
-    - N14ClothingHeadHatNCRBeretMedic
-
-- type: loadout
-  id: MisfitsLoadoutHeadNCRBeretQM
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRWS
-        - NCREngineer
-        - NCRMedic
-        - NCRNCO
-        - NCRRO
-        - NCRFirstSergeant
-        - NCRHeavyTrooper
-  items:
-    - N14ClothingHeadHatNCRBeretQM
-
-- type: loadout
-  id: MisfitsLoadoutNeckNCRmantleQM
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRRO
-  items:
-    - N14ClothingNeckROmantleNCR
-
-- type: loadout
-  id: MisfitsLoadoutHeadNCRSlouch
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRCommander
-        - NCRDoctor
-        - NCRExecutiveOfficer
-        - NCRPlatoonLeader
-        - NCRVertibirdPilot
-        - NCRNCO
-        - NCREngineer
-        - NCRMedic
-        - NCRWS
-        - NCRHeavyTrooper
-        - NCRCadet
-        - NCRMilitaryPoliceRecruit
-        - NCRMilitaryPoliceSergeant
-        - NCRMilitaryPoliceCaptain
-        - NCRRangerRecruit
-        - NCRFieldRanger
-        - NCRPatrolRanger
-        - NCRVeteranRanger
-        - NCRCitizen
-        - NCRTrader
-        - NCRRO
-  items:
-    - N14ClothingHeadHatNCRSlouch
-
-# === Head: NCR Rangers ===
-
-- type: loadout
-  id: MisfitsLoadoutHeadArmyBeretRanger
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRPatrolRanger
-        - NCRRangerRecruit
-        - NCRFieldRanger
-        - NCRVeteranRanger
-        - NCRChiefRanger
-  items:
-    - N14ClothingHeadHatArmyBeretRanger
-
-- type: loadout
-  id: MisfitsLoadoutHeadNCRBeretRecon
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRPatrolRanger
-        - NCRRangerRecruit
-        - NCRFieldRanger
-        - NCRVeteranRanger
-        - NCRChiefRanger
-  items:
-    - N14ClothingHeadHatNCRBeretRecon
-
-- type: loadout
-  id: MisfitsLoadoutHeadRanger
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRPatrolRanger
-        - NCRRangerRecruit
-        - NCRFieldRanger
-        - NCRVeteranRanger
-        - NCRChiefRanger
-  items:
-    - N14ClothingHeadHatRanger
-
-- type: loadout
-  id: MisfitsLoadoutHeadRangerB
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRPatrolRanger
-        - NCRRangerRecruit
-        - NCRFieldRanger
-        - NCRVeteranRanger
-        - NCRChiefRanger
-  items:
-    - N14ClothingHeadHatRangerB
-
-# === Head: Brotherhood of Steel ===
-
-- type: loadout
-  id: MisfitsLoadoutHeadBrotherhoodCap
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - BoSInitiate
-        - BoSMidSquire
-        - BoSKnight
-        - BoSScribe
-        - BoSPaladin
-        - BoSMidKnight
-        - BoSLancerKnight
-        # #Cythisiax Removed - Lancer rank folded into Lancer-Knight
-        - BoSMidPaladin
-        - BoSWestScribe
-        - BoSMidScribe
-        - BoSHeadKnight
-        - BoSMidPaladinCommander
-        - BoSHonorGuard # #Cythisiax Added - Honor Guard gets the shared BoS cosmetic cap
-        - BoSWestElderCommander
-  items:
-    - N14ClothingHeadHatBrotherhoodCap
-
-- type: loadout
-  id: MisfitsLoadoutHeadBrotherhoodBeret
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - BoSInitiate
-        - BoSMidSquire
-        - BoSKnight
-        - BoSScribe
-        - BoSPaladin
-        - BoSMidKnight
-        - BoSMidPaladin
-        - BoSWestScribe
-        - BoSMidScribe
-        - BoSHeadKnight
-        - BoSMidPaladinCommander
-        - BoSHonorGuard # #Cythisiax Added - Honor Guard gets the shared BoS cosmetic beret
-        - BoSWestElderCommander
-  items:
-    - N14ClothingHeadHatBrotherhoodBeret
-
-- type: loadout
-  id: MisfitsLoadoutHeadBrotherhoodFieldCap
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - BoSInitiate
-        - BoSMidSquire
-        - BoSKnight
-        - BoSScribe
-        - BoSPaladin
-        - BoSMidKnight
-        - BoSLancerKnight
-        # #Cythisiax Removed - Lancer rank folded into Lancer-Knight
-        - BoSMidPaladin
-        - BoSWestScribe
-        - BoSMidScribe
-        - BoSHeadKnight
-        - BoSMidPaladinCommander
-        - BoSWestElderCommander
-  items:
-    - N14ClothingHeadHatBrotherhoodFieldCap
-
-# #Misfits Add - Belt: Brotherhood of Steel Squire webbing.
-
-- type: loadout
-  id: MisfitsLoadoutSquireWebbingBlack
-  category: Roles
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - BoSMidSquire
-  items:
-    - MisfitsClothingBeltSquireWebbingBlack
-
-- type: loadout
-  id: MisfitsLoadoutSquireWebbingBrown
-  category: Roles
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - BoSMidSquire
-  items:
-    - MisfitsClothingBeltSquireWebbingBrown
-
-# === Head: Enclave ===
-
-- type: loadout
-  id: MisfitsLoadoutHeadEnclaveIntel
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - EnclaveEnlisted
-        - EnclaveNCO
-        - EnclaveJuniorOfficer
-        - EnclaveVertibirdPilot
-        - EnclaveSeniorOfficer
-        - EnclaveCommander
-        - EnclaveReformer
-        - EnclaveScientist
-        - EnclaveJuniorScientist
-        - EnclaveHeadScientist
-        - EnclaveRemnant
-  items:
-    - N14ClothingHeadHatEnclaveIntel
-
-- type: loadout
-  id: MisfitsLoadoutHeadEnclavePeacekeeperCap
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - EnclaveEnlisted
-        - EnclaveNCO
-        - EnclaveJuniorOfficer
-        - EnclaveVertibirdPilot
-        - EnclaveSeniorOfficer
-        - EnclaveCommander
-        - EnclaveReformer
-        - EnclaveRemnant
-  items:
-    - N14ClothingHeadHatEnclavePeacekeeperCap
-
-- type: loadout
-  id: MisfitsLoadoutHeadEnclaveOfficer
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - EnclaveJuniorOfficer
-        - EnclaveVertibirdPilot
-        - EnclaveSeniorOfficer
-        - EnclaveCommander
-        - EnclaveReformer
-        - EnclaveRemnant
-  items:
-    - N14ClothingHeadHatEnclaveOfficer
-
-- type: loadout
-  id: MisfitsLoadoutHeadEnclaveScientist
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - EnclaveScientist
-        - EnclaveJuniorScientist
-        - EnclaveHeadScientist
-        - EnclaveRemnant
-  items:
-    - N14ClothingHeadHatEnclaveScientist
-
-# === Head: Townsfolk ===
-
-- type: loadout
-  id: MisfitsLoadoutHeadDeputy
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - TownDeputy
-  items:
-    - N14ClothingHeadHatDeputy
-
-- type: loadout
-  id: MisfitsLoadoutHeadSheriff
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - TownSheriff
-        - TownMayor
-  items:
-    - N14ClothingHeadHatSheriff
-
-# === Shoes: General wasteland footwear ===
-
-- type: loadout
-  id: MisfitsLoadoutShoesJamrock
-  category: Shoes
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-        - VaultDoctor
-        - VaultSecurity
-        - VaultEngineer
-  items:
-    - N14ClothingShoesJamrock
-
-- type: loadout
-  id: MisfitsLoadoutShoesLeatherBoots
-  category: Shoes
-  cost: 0
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingBootsLeather
-
-- type: loadout
-  id: MisfitsLoadoutMilitaryCowboyBoots
-  category: Shoes
-  cost: 2
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutShoes
-    - !type:CharacterJobRequirement # Forge-Change
-      inverted: true
-      jobs:
-      - BoSMidSerf
-      - CaesarLegionSlave
-      - NCRPrisoner
-  items:
-    - MisfitsMilitaryCowboyBoots
-
-- type: loadout
-  id: MisfitsLoadoutMilitarySteelTippedBoots
-  category: Shoes
-  cost: 2
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutShoes
-    - !type:CharacterJobRequirement # Forge-Change
-      inverted: true
-      jobs:
-      - BoSMidSerf
-      - CaesarLegionSlave
-      - NCRPrisoner
-  items:
-    - MisfitsMilitarySteelTippedBoots
-
-# === Shoes: Faction-restricted footwear ===
-
-- type: loadout
-  id: MisfitsLoadoutShoesTribal
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - Tribal
-        - TribalFarmer
-        - TribalShaman
-        - TribalElder
-  items:
-    - N14ClothingShoesTribal
-
-- type: loadout
-  id: MisfitsLoadoutShoesRaider
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        # #Misfits Change - Great Khan restored alongside the Eighties department.
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-        - GreatKhan
-  items:
-    - N14ClothingShoesRaider
-
-# === Head: Eighties bike helmets (color variants) ===
-# #Misfits Add - Eighties faction can pick a spiked bike helmet color via loadout
-
-- type: loadout
-  id: MisfitsLoadoutHeadEightiesHelmetBlue
-  category: Head
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
-    - !type:CharacterJobRequirement
-      jobs:
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-  items:
-    - MisfitsClothingHeadBikeHelmet
-
-- type: loadout
-  id: MisfitsLoadoutHeadEightiesHelmetWhite
-  category: Head
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
-    - !type:CharacterJobRequirement
-      jobs:
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-  items:
-    - MisfitsClothingHeadBikeHelmetWhite
-
-- type: loadout
-  id: MisfitsLoadoutHeadEightiesHelmetRed
-  category: Head
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
-    - !type:CharacterJobRequirement
-      jobs:
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-  items:
-    - MisfitsClothingHeadBikeHelmetRed
-
-- type: loadout
-  id: MisfitsLoadoutHeadEightiesHelmetBlack
-  category: Head
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
-    - !type:CharacterJobRequirement
-      jobs:
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-  items:
-    - MisfitsClothingHeadBikeHelmetBlack
-
-- type: loadout
-  id: MisfitsLoadoutHeadEightiesHelmetYellow
-  category: Head
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
-    - !type:CharacterJobRequirement
-      jobs:
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-  items:
-    - MisfitsClothingHeadBikeHelmetYellow
-
-- type: loadout
-  id: MisfitsLoadoutHeadEightiesHelmetOlive
-  category: Head
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
-    - !type:CharacterJobRequirement
-      jobs:
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-  items:
-    - MisfitsClothingHeadBikeHelmetOlive
-
-- type: loadout
-  id: MisfitsLoadoutHeadEightiesHelmetBeige
-  category: Head
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
-    - !type:CharacterJobRequirement
-      jobs:
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-  items:
-    - MisfitsClothingHeadBikeHelmetBeige
-
-# === Uniform: Oiled Pants and Jacket ===
-
-- type: loadout
-  id: MisfitsLoadoutUniform80sPants
-  category: Uniform
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutUniform
-    - !type:CharacterJobRequirement
-      jobs:
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-  items:
-    - MisfitsClothingUniform80sPants
-
-- type: loadout
-  id: MisfitsLoadoutOuterCoatJacketBiker
-  category: Outer
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-      jobs:
-        - EightiesTheBlock
-        - EightiesCylinders
-        - EightiesPistons
-        - EightiesOilers
-        - EightiesRoadRash
-  items:
-    - ClothingOuterCoatJacketBiker
-
-- type: loadout
-  id: MisfitsLoadoutOuterArmorKit
-  category: Outer
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    -  M14ClothingOuterArmorKit
-
-- type: loadout
-  id: MisfitsLoadoutOuterArmorKitPunk
-  category: Outer
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    -  M14ClothingOuterArmorKitPunk
-
-- type: loadout
-  id: MisfitsLoadoutOuterArmorKitShoulder
-  category: Outer
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    -  M14ClothingOuterArmorKitShoulder
-
-
-- type: loadout
-  id: MisfitsLoadoutUniformEnclaveUniformBlue
-  category: Uniform
-  cost: 0
-  exclusive: true
-  requirements:
-  - !type:CharacterItemGroupRequirement
-    group: N14LoadoutUniform
-  - !type:CharacterJobRequirement
-    jobs:
-    - EnclaveEnlisted
-    - EnclaveNCO
-    - EnclaveJuniorOfficer
-    - EnclaveVertibirdPilot
-    - EnclaveSeniorOfficer
-    - EnclaveCommander
-    - EnclaveJuniorScientist
-    - EnclaveScientist
-    - EnclaveHeadScientist
-    - EnclaveRemnant
-  items:
-  - N14ClothingUniformJumpsuitEnclaveBlue
-
-- type: loadout
-  id: MisfitsLoadoutUniformEnclaveUniformGrey
-  category: Uniform
-  cost: 0
-  exclusive: true
-  requirements:
-  - !type:CharacterItemGroupRequirement
-    group: N14LoadoutUniform
-  - !type:CharacterJobRequirement
-    jobs:
-    - EnclaveEnlisted
-    - EnclaveNCO
-    - EnclaveJuniorOfficer
-    - EnclaveVertibirdPilot
-    - EnclaveSeniorOfficer
-    - EnclaveCommander
-    - EnclaveJuniorScientist
-    - EnclaveScientist
-    - EnclaveHeadScientist
-    - EnclaveRemnant
-  items:
-  - N14ClothingUniformJumpsuitEnclaveGrey
-
-# === Neck: NCR faction cloaks and mantles ===
-
-- type: loadout
-  id: MisfitsLoadoutNeckCloakNCR
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRCadet
-        - NCRSoldier
-        - NCRPrivateFirstClass
-        - NCRWS
-        - NCREngineer
-        - NCRMedic
-        - NCRNCO
-        - NCRFirstSergeant
-        - NCRHeavyTrooper
-        - NCRExecutiveOfficer
-        - NCRPlatoonLeader
-        - NCRVertibirdPilot
-        - NCRCommander
-        - NCRMajor
-        - NCRDoctor
-        - NCRRO
-  items:
-    - N14ClothingNeckCloakNCR
-
-- type: loadout
-  id: MisfitsLoadoutNeckCloakNCRSnow
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRCadet
-        - NCRSoldier
-        - NCRPrivateFirstClass
-        - NCRWS
-        - NCREngineer
-        - NCRMedic
-        - NCRNCO
-        - NCRFirstSergeant
-        - NCRHeavyTrooper
-        - NCRExecutiveOfficer
-        - NCRPlatoonLeader
-        - NCRVertibirdPilot
-        - NCRCommander
-        - NCRMajor
-        - NCRDoctor
-        - NCRRO
-  items:
-    - N14ClothingNeckCloakNCRSnow
-
-- type: loadout
-  id: MisfitsLoadoutNeckMantleNCR
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRNCO
-        - NCRFirstSergeant
-        - NCRHeavyTrooper
-        - NCRExecutiveOfficer
-        - NCRPlatoonLeader
-        - NCRVertibirdPilot
-        - NCRCommander
-        - NCRMajor
-  items:
-    - N14ClothingNeckMantleNCR
-
-# === Neck: NCR Rangers ===
-
-- type: loadout
-  id: MisfitsLoadoutNeckCloakNCRWoods
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRPatrolRanger
-        - NCRRangerRecruit
-        - NCRFieldRanger
-        - NCRVeteranRanger
-        - NCRChiefRanger
-  items:
-    - N14ClothingNeckCloakNCRWoods
-
-# === Neck: Tribal cloak ===
-
-- type: loadout
-  id: MisfitsLoadoutNeckCloakTribal
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterJobRequirement
-      jobs:
-        - Tribal
-        - TribalFarmer
-        - TribalShaman
-        - TribalElder
-  items:
-    - N14ClothingNeckCloakTribal
-
-# === Neck: General Cloaks & Mantles ===
-
-- type: loadout
-  id: MisfitsLoadoutOuterCloakWesternPoncho
-  category: Accessories
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutNeck
-    - !type:CharacterDepartmentRequirement
-        inverted: true
-        departments:
-        - Vault
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    -  M14ClothingNeckCloakWesternPoncho
+# # #Misfits Add - Cosmetic-only wearable items for the loadout pool.
+# # These items provide no stat benefits — purely for visual customization/drip.
+
+# # === Neck: Colored Scarves ===
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckDesertScarf
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - ClothingNeckDesertMask
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckRedScarf
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - ClothingNeckRedScarf
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckBlueScarf
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - ClothingNeckBlueScarf
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckGreenScarf
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - ClothingNeckGreenScarf
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckOrangeScarf
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - ClothingNeckOrangeScarf
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckBrownScarf
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - ClothingNeckBrownScarf
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckPatriotScarf
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - ClothingNeckPatriotScarf
+
+# # === Neck: Army Rain Mantle ===
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckTownGuardMantle
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingNeckTownGuardMantle
+
+# # === Eyes: Pilot Goggles ===
+
+# - type: loadout
+#   id: MisfitsLoadoutEyesPilotGoggles
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutEyes
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingEyesGlassesPilot
+
+# # === Hands: Driver Gloves (general, no time gate) ===
+
+# - type: loadout
+#   id: MisfitsLoadoutHandsGlovesDriver
+#   category: Hands
+#   cost: 0
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHands
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#         - VaultDweller   # Vault gets their own gated version (N14LoadoutHandsGlovesDriver)
+#         - VaultSecurity
+#         - VaultEngineer
+#         - Overseer
+#   items:
+#     - N14ClothingHandsGlovesDriver
+
+# # === Hands: Additional general cosmetic gloves ===
+# # No armor coefficients — purely visual variety.
+
+# - type: loadout
+#   id: MisfitsLoadoutHandsBlackBiker
+#   category: Hands
+#   cost: 0
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHands
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHandsGlovesBlackBiker
+
+# - type: loadout
+#   id: MisfitsLoadoutHandsBrownBiker
+#   category: Hands
+#   cost: 0
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHands
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHandsGlovesBrownBiker
+
+# - type: loadout
+#   id: MisfitsLoadoutHandsMountie
+#   category: Hands
+#   cost: 0
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHands
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHandsGlovesMountie
+
+# - type: loadout
+#   id: MisfitsLoadoutHandsCombat
+#   category: Hands
+#   cost: 1
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHands
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#         - VaultDweller
+#         - VaultEngineer
+#         - Overseer
+#   items:
+#     - N14ClothingHandsGlovesCombat
+# # There are already Nitirle gloves in the loadout literally no point for another to exist
+# #- type: loadout
+# #  id: MisfitsLoadoutHandsNitrile
+# #  category: Accessories
+# #  cost: 1
+# #  requirements:
+# #    - !type:CharacterItemGroupRequirement
+# #      group: N14LoadoutHands
+# #    - !type:CharacterJobRequirement
+# #      inverted: true
+# #      jobs:
+# #        - BoSMidSerf
+# #        - CaesarLegionSlave
+# #        - NCRPrisoner
+# #  items:
+# #   - N14ClothingHandsGlovesNitrile
+
+# #- type: loadout
+# # id: MisfitsLoadoutHandsNitrilePurple
+# #  category: Accessories
+# #  cost: 1
+# #  requirements:
+# #    - !type:CharacterItemGroupRequirement
+# #      group: N14LoadoutHands
+# #    - !type:CharacterJobRequirement
+# #      inverted: true
+# #      jobs:
+# #        - BoSMidSerf
+# #        - CaesarLegionSlave
+# #        - NCRPrisoner
+# # items:
+# #    - N14ClothingHandsGlovesNitrilePurple
+
+# - type: loadout
+#   id: MisfitsLoadoutHandsPatrol
+#   category: Hands
+#   cost: 0
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHands
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHandsGlovesPatrol
+
+# # === Hands: Faction-restricted gloves ===
+
+# - type: loadout
+#   id: MisfitsLoadoutHandsNCR
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHands
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRCadet
+#         - NCRSoldier
+#         - NCRPrivateFirstClass
+#         - NCRWS
+#         - NCREngineer
+#         - NCRMedic
+#         - NCRNCO
+#         - NCRFirstSergeant
+#         - NCRHeavyTrooper
+#         - NCRExecutiveOfficer
+#         - NCRPlatoonLeader
+#         - NCRVertibirdPilot
+#         - NCRCommander
+#         - NCRMajor
+#         - NCRDoctor
+#         - NCRRO
+#   items:
+#     - N14ClothingHandsGlovesNCR
+
+# - type: loadout
+#   id: MisfitsLoadoutHandsTribal
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHands
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - Tribal
+#         - TribalFarmer
+#         - TribalShaman
+#         - TribalElder
+#   items:
+#     - N14ClothingHandsGlovesTribal
+
+# # === Eyes: General cosmetic eyewear ===
+
+# - type: loadout
+#   id: MisfitsLoadoutEyesGoggles
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutEyes
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingEyesGlassesGoggles
+
+# # === Head: General hats — no armor, open to all non-prisoner/serf/slave ===
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadWoodBoonie
+#   category: Head
+#   cost: 0
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHeadHatWoodBoonie
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadWinterBoonie
+#   category: Head
+#   cost: 0
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHeadHatWinterBoonie
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadDesertBoonie
+#   category: Head
+#   cost: 0
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHeadHatDesertBoonie
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadArmyBeret
+#   category: Head
+#   cost: 0
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHeadHatArmyBeret
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadArmyBeretAirborne
+#   category: Head
+#   cost: 0
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHeadHatArmyBeretAirborne
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadArmyBeretSpecial
+#   category: Head
+#   cost: 0
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHeadHatArmyBeretSpecial
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadAntlerSkull
+#   category: Head
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHead
+#     - !type:CharacterJobRequirement # Forge-Change
+#       inverted: true
+#       jobs:
+#       - BoSMidSerf
+#       - CaesarLegionSlave
+#       - NCRPrisoner
+#     - !type:CharacterDepartmentRequirement
+#        inverted: true
+#        departments:
+#        - Vault
+#   items:
+#     - MisfitsClothingHeadAntlerSkull
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadRedBandana
+#   category: Head
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - MisfitsClothingHeadRedBandana
+
+# # === Head: NCR soldiers ===
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadNCRSidecap
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRCadet
+#         - NCRSoldier
+#         - NCRPrivateFirstClass
+#         - NCRWS
+#         - NCREngineer
+#         - NCRMedic
+#         - NCRNCO
+#         - NCRFirstSergeant
+#         - NCRHeavyTrooper
+#         - NCRExecutiveOfficer
+#         - NCRPlatoonLeader
+#         - NCRVertibirdPilot
+#         - NCRCommander
+#         - NCRMajor
+#         - NCRDoctor
+#         - NCRRO
+#   items:
+#     - N14ClothingHeadHatNCRSidecap
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadNCRBeretOfficer
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRExecutiveOfficer
+#         - NCRPlatoonLeader
+#         - NCRVertibirdPilot
+#         - NCRCommander
+#         - NCRMajor
+#   items:
+#     - N14ClothingHeadHatNCRBeretOfficer
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadNCRBeretMedic
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRDoctor
+#   items:
+#     - N14ClothingHeadHatNCRBeretMedic
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadNCRBeretQM
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRWS
+#         - NCREngineer
+#         - NCRMedic
+#         - NCRNCO
+#         - NCRRO
+#         - NCRFirstSergeant
+#         - NCRHeavyTrooper
+#   items:
+#     - N14ClothingHeadHatNCRBeretQM
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckNCRmantleQM
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRRO
+#   items:
+#     - N14ClothingNeckROmantleNCR
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadNCRSlouch
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRCommander
+#         - NCRDoctor
+#         - NCRExecutiveOfficer
+#         - NCRPlatoonLeader
+#         - NCRVertibirdPilot
+#         - NCRNCO
+#         - NCREngineer
+#         - NCRMedic
+#         - NCRWS
+#         - NCRHeavyTrooper
+#         - NCRCadet
+#         - NCRMilitaryPoliceRecruit
+#         - NCRMilitaryPoliceSergeant
+#         - NCRMilitaryPoliceCaptain
+#         - NCRRangerRecruit
+#         - NCRFieldRanger
+#         - NCRPatrolRanger
+#         - NCRVeteranRanger
+#         - NCRCitizen
+#         - NCRTrader
+#         - NCRRO
+#   items:
+#     - N14ClothingHeadHatNCRSlouch
+
+# # === Head: NCR Rangers ===
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadArmyBeretRanger
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRPatrolRanger
+#         - NCRRangerRecruit
+#         - NCRFieldRanger
+#         - NCRVeteranRanger
+#         - NCRChiefRanger
+#   items:
+#     - N14ClothingHeadHatArmyBeretRanger
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadNCRBeretRecon
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRPatrolRanger
+#         - NCRRangerRecruit
+#         - NCRFieldRanger
+#         - NCRVeteranRanger
+#         - NCRChiefRanger
+#   items:
+#     - N14ClothingHeadHatNCRBeretRecon
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadRanger
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRPatrolRanger
+#         - NCRRangerRecruit
+#         - NCRFieldRanger
+#         - NCRVeteranRanger
+#         - NCRChiefRanger
+#   items:
+#     - N14ClothingHeadHatRanger
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadRangerB
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRPatrolRanger
+#         - NCRRangerRecruit
+#         - NCRFieldRanger
+#         - NCRVeteranRanger
+#         - NCRChiefRanger
+#   items:
+#     - N14ClothingHeadHatRangerB
+
+# # === Head: Brotherhood of Steel ===
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadBrotherhoodCap
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - BoSInitiate
+#         - BoSMidSquire
+#         - BoSKnight
+#         - BoSScribe
+#         - BoSPaladin
+#         - BoSMidKnight
+#         - BoSLancerKnight
+#         # #Cythisiax Removed - Lancer rank folded into Lancer-Knight
+#         - BoSMidPaladin
+#         - BoSWestScribe
+#         - BoSMidScribe
+#         - BoSHeadKnight
+#         - BoSMidPaladinCommander
+#         - BoSHonorGuard # #Cythisiax Added - Honor Guard gets the shared BoS cosmetic cap
+#         - BoSWestElderCommander
+#   items:
+#     - N14ClothingHeadHatBrotherhoodCap
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadBrotherhoodBeret
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - BoSInitiate
+#         - BoSMidSquire
+#         - BoSKnight
+#         - BoSScribe
+#         - BoSPaladin
+#         - BoSMidKnight
+#         - BoSMidPaladin
+#         - BoSWestScribe
+#         - BoSMidScribe
+#         - BoSHeadKnight
+#         - BoSMidPaladinCommander
+#         - BoSHonorGuard # #Cythisiax Added - Honor Guard gets the shared BoS cosmetic beret
+#         - BoSWestElderCommander
+#   items:
+#     - N14ClothingHeadHatBrotherhoodBeret
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadBrotherhoodFieldCap
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - BoSInitiate
+#         - BoSMidSquire
+#         - BoSKnight
+#         - BoSScribe
+#         - BoSPaladin
+#         - BoSMidKnight
+#         - BoSLancerKnight
+#         # #Cythisiax Removed - Lancer rank folded into Lancer-Knight
+#         - BoSMidPaladin
+#         - BoSWestScribe
+#         - BoSMidScribe
+#         - BoSHeadKnight
+#         - BoSMidPaladinCommander
+#         - BoSWestElderCommander
+#   items:
+#     - N14ClothingHeadHatBrotherhoodFieldCap
+
+# # #Misfits Add - Belt: Brotherhood of Steel Squire webbing.
+
+# - type: loadout
+#   id: MisfitsLoadoutSquireWebbingBlack
+#   category: Roles
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - BoSMidSquire
+#   items:
+#     - MisfitsClothingBeltSquireWebbingBlack
+
+# - type: loadout
+#   id: MisfitsLoadoutSquireWebbingBrown
+#   category: Roles
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - BoSMidSquire
+#   items:
+#     - MisfitsClothingBeltSquireWebbingBrown
+
+# # === Head: Enclave ===
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEnclaveIntel
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EnclaveEnlisted
+#         - EnclaveNCO
+#         - EnclaveJuniorOfficer
+#         - EnclaveVertibirdPilot
+#         - EnclaveSeniorOfficer
+#         - EnclaveCommander
+#         - EnclaveReformer
+#         - EnclaveScientist
+#         - EnclaveJuniorScientist
+#         - EnclaveHeadScientist
+#         - EnclaveRemnant
+#   items:
+#     - N14ClothingHeadHatEnclaveIntel
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEnclavePeacekeeperCap
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EnclaveEnlisted
+#         - EnclaveNCO
+#         - EnclaveJuniorOfficer
+#         - EnclaveVertibirdPilot
+#         - EnclaveSeniorOfficer
+#         - EnclaveCommander
+#         - EnclaveReformer
+#         - EnclaveRemnant
+#   items:
+#     - N14ClothingHeadHatEnclavePeacekeeperCap
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEnclaveOfficer
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EnclaveJuniorOfficer
+#         - EnclaveVertibirdPilot
+#         - EnclaveSeniorOfficer
+#         - EnclaveCommander
+#         - EnclaveReformer
+#         - EnclaveRemnant
+#   items:
+#     - N14ClothingHeadHatEnclaveOfficer
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEnclaveScientist
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EnclaveScientist
+#         - EnclaveJuniorScientist
+#         - EnclaveHeadScientist
+#         - EnclaveRemnant
+#   items:
+#     - N14ClothingHeadHatEnclaveScientist
+
+# # === Head: Townsfolk ===
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadDeputy
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - TownDeputy
+#   items:
+#     - N14ClothingHeadHatDeputy
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadSheriff
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - TownSheriff
+#         - TownMayor
+#   items:
+#     - N14ClothingHeadHatSheriff
+
+# # === Shoes: General wasteland footwear ===
+
+# - type: loadout
+#   id: MisfitsLoadoutShoesJamrock
+#   category: Shoes
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#         - VaultDoctor
+#         - VaultSecurity
+#         - VaultEngineer
+#   items:
+#     - N14ClothingShoesJamrock
+
+# - type: loadout
+#   id: MisfitsLoadoutShoesLeatherBoots
+#   category: Shoes
+#   cost: 0
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingBootsLeather
+
+# - type: loadout
+#   id: MisfitsLoadoutMilitaryCowboyBoots
+#   category: Shoes
+#   cost: 2
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutShoes
+#     - !type:CharacterJobRequirement # Forge-Change
+#       inverted: true
+#       jobs:
+#       - BoSMidSerf
+#       - CaesarLegionSlave
+#       - NCRPrisoner
+#   items:
+#     - MisfitsMilitaryCowboyBoots
+
+# - type: loadout
+#   id: MisfitsLoadoutMilitarySteelTippedBoots
+#   category: Shoes
+#   cost: 2
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutShoes
+#     - !type:CharacterJobRequirement # Forge-Change
+#       inverted: true
+#       jobs:
+#       - BoSMidSerf
+#       - CaesarLegionSlave
+#       - NCRPrisoner
+#   items:
+#     - MisfitsMilitarySteelTippedBoots
+
+# # === Shoes: Faction-restricted footwear ===
+
+# - type: loadout
+#   id: MisfitsLoadoutShoesTribal
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - Tribal
+#         - TribalFarmer
+#         - TribalShaman
+#         - TribalElder
+#   items:
+#     - N14ClothingShoesTribal
+
+# - type: loadout
+#   id: MisfitsLoadoutShoesRaider
+#   category: Accessories
+#   cost: 0
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         # #Misfits Change - Great Khan restored alongside the Eighties department.
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#         - GreatKhan
+#   items:
+#     - N14ClothingShoesRaider
+
+# # === Head: Eighties bike helmets (color variants) ===
+# # #Misfits Add - Eighties faction can pick a spiked bike helmet color via loadout
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEightiesHelmetBlue
+#   category: Head
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHead
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#   items:
+#     - MisfitsClothingHeadBikeHelmet
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEightiesHelmetWhite
+#   category: Head
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHead
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#   items:
+#     - MisfitsClothingHeadBikeHelmetWhite
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEightiesHelmetRed
+#   category: Head
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHead
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#   items:
+#     - MisfitsClothingHeadBikeHelmetRed
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEightiesHelmetBlack
+#   category: Head
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHead
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#   items:
+#     - MisfitsClothingHeadBikeHelmetBlack
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEightiesHelmetYellow
+#   category: Head
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHead
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#   items:
+#     - MisfitsClothingHeadBikeHelmetYellow
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEightiesHelmetOlive
+#   category: Head
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHead
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#   items:
+#     - MisfitsClothingHeadBikeHelmetOlive
+
+# - type: loadout
+#   id: MisfitsLoadoutHeadEightiesHelmetBeige
+#   category: Head
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutHead
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#   items:
+#     - MisfitsClothingHeadBikeHelmetBeige
+
+# # === Uniform: Oiled Pants and Jacket ===
+
+# - type: loadout
+#   id: MisfitsLoadoutUniform80sPants
+#   category: Uniform
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutUniform
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#   items:
+#     - MisfitsClothingUniform80sPants
+
+# - type: loadout
+#   id: MisfitsLoadoutOuterCoatJacketBiker
+#   category: Outer
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - EightiesTheBlock
+#         - EightiesCylinders
+#         - EightiesPistons
+#         - EightiesOilers
+#         - EightiesRoadRash
+#   items:
+#     - ClothingOuterCoatJacketBiker
+
+# - type: loadout
+#   id: MisfitsLoadoutOuterArmorKit
+#   category: Outer
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     -  M14ClothingOuterArmorKit
+
+# - type: loadout
+#   id: MisfitsLoadoutOuterArmorKitPunk
+#   category: Outer
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     -  M14ClothingOuterArmorKitPunk
+
+# - type: loadout
+#   id: MisfitsLoadoutOuterArmorKitShoulder
+#   category: Outer
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     -  M14ClothingOuterArmorKitShoulder
+
+
+# - type: loadout
+#   id: MisfitsLoadoutUniformEnclaveUniformBlue
+#   category: Uniform
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#   - !type:CharacterItemGroupRequirement
+#     group: N14LoadoutUniform
+#   - !type:CharacterJobRequirement
+#     jobs:
+#     - EnclaveEnlisted
+#     - EnclaveNCO
+#     - EnclaveJuniorOfficer
+#     - EnclaveVertibirdPilot
+#     - EnclaveSeniorOfficer
+#     - EnclaveCommander
+#     - EnclaveJuniorScientist
+#     - EnclaveScientist
+#     - EnclaveHeadScientist
+#     - EnclaveRemnant
+#   items:
+#   - N14ClothingUniformJumpsuitEnclaveBlue
+
+# - type: loadout
+#   id: MisfitsLoadoutUniformEnclaveUniformGrey
+#   category: Uniform
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#   - !type:CharacterItemGroupRequirement
+#     group: N14LoadoutUniform
+#   - !type:CharacterJobRequirement
+#     jobs:
+#     - EnclaveEnlisted
+#     - EnclaveNCO
+#     - EnclaveJuniorOfficer
+#     - EnclaveVertibirdPilot
+#     - EnclaveSeniorOfficer
+#     - EnclaveCommander
+#     - EnclaveJuniorScientist
+#     - EnclaveScientist
+#     - EnclaveHeadScientist
+#     - EnclaveRemnant
+#   items:
+#   - N14ClothingUniformJumpsuitEnclaveGrey
+
+# # === Neck: NCR faction cloaks and mantles ===
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckCloakNCR
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRCadet
+#         - NCRSoldier
+#         - NCRPrivateFirstClass
+#         - NCRWS
+#         - NCREngineer
+#         - NCRMedic
+#         - NCRNCO
+#         - NCRFirstSergeant
+#         - NCRHeavyTrooper
+#         - NCRExecutiveOfficer
+#         - NCRPlatoonLeader
+#         - NCRVertibirdPilot
+#         - NCRCommander
+#         - NCRMajor
+#         - NCRDoctor
+#         - NCRRO
+#   items:
+#     - N14ClothingNeckCloakNCR
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckCloakNCRSnow
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRCadet
+#         - NCRSoldier
+#         - NCRPrivateFirstClass
+#         - NCRWS
+#         - NCREngineer
+#         - NCRMedic
+#         - NCRNCO
+#         - NCRFirstSergeant
+#         - NCRHeavyTrooper
+#         - NCRExecutiveOfficer
+#         - NCRPlatoonLeader
+#         - NCRVertibirdPilot
+#         - NCRCommander
+#         - NCRMajor
+#         - NCRDoctor
+#         - NCRRO
+#   items:
+#     - N14ClothingNeckCloakNCRSnow
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckMantleNCR
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRNCO
+#         - NCRFirstSergeant
+#         - NCRHeavyTrooper
+#         - NCRExecutiveOfficer
+#         - NCRPlatoonLeader
+#         - NCRVertibirdPilot
+#         - NCRCommander
+#         - NCRMajor
+#   items:
+#     - N14ClothingNeckMantleNCR
+
+# # === Neck: NCR Rangers ===
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckCloakNCRWoods
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - NCRPatrolRanger
+#         - NCRRangerRecruit
+#         - NCRFieldRanger
+#         - NCRVeteranRanger
+#         - NCRChiefRanger
+#   items:
+#     - N14ClothingNeckCloakNCRWoods
+
+# # === Neck: Tribal cloak ===
+
+# - type: loadout
+#   id: MisfitsLoadoutNeckCloakTribal
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - Tribal
+#         - TribalFarmer
+#         - TribalShaman
+#         - TribalElder
+#   items:
+#     - N14ClothingNeckCloakTribal
+
+# # === Neck: General Cloaks & Mantles ===
+
+# - type: loadout
+#   id: MisfitsLoadoutOuterCloakWesternPoncho
+#   category: Accessories
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutNeck
+#     - !type:CharacterDepartmentRequirement
+#         inverted: true
+#         departments:
+#         - Vault
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     -  M14ClothingNeckCloakWesternPoncho

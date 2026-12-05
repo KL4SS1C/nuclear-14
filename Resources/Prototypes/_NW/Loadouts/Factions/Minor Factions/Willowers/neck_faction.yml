@@ -1,0 +1,27 @@
+# Neck
+# All items in this section are restricted to the Willowers.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Cloaks / Mantles / Scarves / Other
+
+# Cloaks
+- type: loadout
+  id: NWLoadoutNeckCloakTribal
+  category: FactionMinorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - Tribal
+        - TribalFarmer
+        - TribalShaman
+        - TribalElder
+  items:
+    - N14ClothingNeckCloakTribal
+# Mantles
+
+# Scarves
+
+# Other

@@ -1,0 +1,28 @@
+# Neck
+# All items in this section are restricted to the NCR Rangers.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Cloaks / Mantles / Scarves / Other
+
+# Cloaks
+- type: loadout
+  id: NWLoadoutNeckCloakNCRWoods
+  category: FactionMajorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRPatrolRanger
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRVeteranRanger
+        - NCRChiefRanger
+  items:
+    - N14ClothingNeckCloakNCRWoods
+# Mantles
+
+# Scarves
+
+# Other

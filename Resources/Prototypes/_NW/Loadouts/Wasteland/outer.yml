@@ -1,10 +1,12 @@
-# These items should be used for the outer slot. They can provide additional protection or cosmetic appeal. It's mainly aimed towards Wastelanders or factions that aren't an official faction yet.
-# Armor / Coats  / Other 
+# Outer
+# Outerwear intended for Wastelanders or factions that aren't an official faction yet.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats / Other
 
 # Armor
 
 - type: loadout
-  id: MisfitsLoadoutOuterMarkedMenCombatTribalArmor
+  id: NWLoadoutOuterMarkedMenCombatTribalArmor
   category: Armor
   cost: 6
   exclusive: true
@@ -25,7 +27,7 @@
     -  M14ClothingOuterMarkedMenCombatTribalArmor
 
 - type: loadout
-  id: MisfitsLoadoutOuterMarkedMenCombatPatrolArmor
+  id: NWLoadoutOuterMarkedMenCombatPatrolArmor
   category: Armor
   cost: 6
   exclusive: true
@@ -46,7 +48,7 @@
     -  M14ClothingOuterMarkedMenCombatPatrolArmor
 
 - type: loadout
-  id: MisfitsLoadoutOuterCombatTalon
+  id: NWLoadoutOuterCombatTalon
   category: Armor
   cost: 6
   exclusive: true
@@ -60,7 +62,7 @@
     -  M14ClothingOuterCombatTalon
 
 - type: loadout
-  id: MisfitsLoadoutOuterCombatTalonDuster
+  id: NWLoadoutOuterCombatTalonDuster
   category: Armor
   cost: 6
   exclusive: true
@@ -74,7 +76,7 @@
     -  M14ClothingOuterCombatTalonDuster
 
 - type: loadout
-  id: MisfitsLoadoutOuterDeadHorsesArmor # If Dead Horses ever becomes a faction, then this should be moved to faction loadouts.
+  id: NWLoadoutOuterDeadHorsesArmor # If Dead Horses ever becomes a faction, then this should be moved to faction loadouts.
   category: Armor
   cost: 4
   exclusive: true
@@ -89,7 +91,7 @@
     -  M14ClothingOuterDeadHorsesArmor
 
 - type: loadout
-  id: MisfitsLoadoutOuterDeadHorsesLightArmor # If Dead Horses ever becomes a faction, then this should be moved to faction loadouts.
+  id: NWLoadoutOuterDeadHorsesLightArmor # If Dead Horses ever becomes a faction, then this should be moved to faction loadouts.
   category: Armor
   cost: 4
   exclusive: true
@@ -104,7 +106,7 @@
     -  M14ClothingOuterDeadHorsesLightArmor
 
 - type: loadout
-  id: MisfitsLoadoutOuterSorrowsArmor # If Sorrows ever becomes a faction, then this should be moved to faction loadouts.
+  id: NWLoadoutOuterSorrowsArmor # If Sorrows ever becomes a faction, then this should be moved to faction loadouts.
   category: Armor
   cost: 4
   exclusive: true
@@ -119,7 +121,7 @@
     -  M14ClothingOuterSorrowsArmor
 
 - type: loadout
-  id: MisfitsLoadoutOuterRustwalkersArmor
+  id: NWLoadoutOuterRustwalkersArmor
   category: Armor
   cost: 4
   exclusive: true
@@ -134,7 +136,7 @@
     -  M14ClothingOuterRustwalkersArmor
 
 - type: loadout
-  id: MisfitsLoadoutOuterRustwalkersLightArmor
+  id: NWLoadoutOuterRustwalkersLightArmor
   category: Armor
   cost: 4
   exclusive: true
@@ -149,7 +151,7 @@
     -  M14ClothingOuterRustwalkersLightArmor
 
 - type: loadout
-  id: MisfitsLoadoutOuterWesternWayfarerArmor
+  id: NWLoadoutOuterWesternWayfarerArmor
   category: Armor
   cost: 4
   exclusive: true
@@ -164,7 +166,7 @@
     -  M14ClothingOuterWesternWayfarerArmor
 
 - type: loadout
-  id: MisfitsLoadoutOuterWesternWayfarerHeavyArmor
+  id: NWLoadoutOuterWesternWayfarerHeavyArmor
   category: Armor
   cost: 4
   exclusive: true
@@ -179,7 +181,7 @@
     -  M14ClothingOuterWesternWayfarerHeavyArmor
 
 - type: loadout
-  id: MisfitsLoadoutOuterWardenPlate
+  id: NWLoadoutOuterWardenPlate
   category: Armor
   cost: 4
   exclusive: true
@@ -194,7 +196,7 @@
     -  M14ClothingOuterWardenPlate
 
 - type: loadout
-  id: MisfitsLoadoutOuterWhiteLegsArmor
+  id: NWLoadoutOuterWhiteLegsArmor
   category: Armor
   cost: 4
   exclusive: true
@@ -208,10 +210,73 @@
   items:
     -  MisfitsClothingOuterWhiteLegsArmor
 
+- type: loadout
+  id: NWLoadoutOuterArmorKit
+  category: Armor
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    -  M14ClothingOuterArmorKit
+
+- type: loadout
+  id: NWLoadoutOuterArmorKitPunk
+  category: Armor
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    -  M14ClothingOuterArmorKitPunk
+
+- type: loadout
+  id: NWLoadoutOuterArmorKitShoulder
+  category: Armor
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    -  M14ClothingOuterArmorKitShoulder
+
 # Coats
 
 - type: loadout
-  id: MisfitsLoadoutOuterMarlowGangOvercoat
+  id: NWLoadoutOuterMarlowGangOvercoat
   category: Coats
   cost: 2
   exclusive: true
@@ -226,7 +291,7 @@
     -  M14ClothingOuterMarlowGangOvercoat
 
 - type: loadout
-  id: MisfitsLoadoutOuterGunfightersOvercoat
+  id: NWLoadoutOuterGunfightersOvercoat
   category: Coats
   cost: 2
   exclusive: true
@@ -240,10 +305,11 @@
   items:
     -  M14ClothingOuterGunfightersOvercoat
 
+
 # Other
 
 - type: loadout
-  id: MisfitsLoadoutOuterHighwayPatrolJacket
+  id: NWLoadoutOuterHighwayPatrolJacket
   category: OtherOuter
   cost: 2
   exclusive: true
@@ -258,7 +324,7 @@
     - M14ClothingOuterHighwayPatrolJacket
   
 - type: loadout
-  id: MisfitsLoadoutOuterVegabondsVest
+  id: NWLoadoutOuterVegabondsVest
   category: OtherOuter
   cost: 2
   exclusive: true

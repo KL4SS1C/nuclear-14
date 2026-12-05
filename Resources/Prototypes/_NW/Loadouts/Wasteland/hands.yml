@@ -1,0 +1,147 @@
+# Hands
+# Handwear intended for Wastelanders or factions that aren't an official faction yet.
+# Items may provide additional protection or serve a cosmetic purpose.
+# For now there's no any subcategories for the hands slot, but in the future there might be some.
+
+- type: loadout
+  id: NWLoadoutHandsGlovesDriver
+  category: Hands
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+        - VaultDweller   
+        - VaultSecurity
+        - VaultEngineer
+        - Overseer
+  items:
+    - N14ClothingHandsGlovesDriver
+
+- type: loadout
+  id: NWLoadoutHandsBlackBiker
+  category: Hands
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHandsGlovesBlackBiker
+
+- type: loadout
+  id: NWLoadoutHandsBrownBiker
+  category: Hands
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHandsGlovesBrownBiker
+
+- type: loadout
+  id: NWLoadoutHandsMountie
+  category: Hands
+  cost: 0
+  requirements:
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHandsGlovesMountie
+
+- type: loadout
+  id: NWLoadoutHandsCombat
+  category: Hands
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+        - VaultDweller
+        - VaultEngineer
+        - Overseer
+  items:
+    - N14ClothingHandsGlovesCombat
+
+- type: loadout
+  id: NWLoadoutHandsNitrile
+  category: Hands
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+   - N14ClothingHandsGlovesNitrile
+
+- type: loadout
+  id: NWLoadoutHandsNitrilePurple
+  category: Hands
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHandsGlovesNitrilePurple
+
+- type: loadout
+  id: NWLoadoutHandsPatrol
+  category: Hands
+  cost: 0
+  requirements:
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHandsGlovesPatrol

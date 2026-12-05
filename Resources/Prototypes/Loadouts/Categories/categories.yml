@@ -22,9 +22,9 @@
 #  id: Head
 #  root: true
 
-- type: loadoutCategory
-  id: Items
-  root: true
+#- type: loadoutCategory
+#  id: Items
+#  root: true
 
 #- type: loadoutCategory
 #  id: Jobs

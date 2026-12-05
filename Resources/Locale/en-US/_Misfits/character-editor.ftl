@@ -58,12 +58,21 @@ loadout-category-FactionMajorUniform = Factions Major
 loadout-category-FactionMinorUniform = Factions Minor
 loadout-category-Suits = Suits
 loadout-category-SupermutantUniform = Supermutant
+loadout-category-OtherItems = Other
+loadout-category-Consumables = Consumables
+loadout-category-Chems = Chems
+loadout-category-Instruments = Instruments
+loadout-category-Smoking = Smoking
+loadout-category-Spraypaints = Spraypaints
+loadout-category-Belts = Belts
+loadout-category-Pins = Pins
 
 # Character item groups
 character-item-group-N14LodaoutBags = [color=yellow]Bags[/color]
 character-item-group-N14LoadoutUniform = Uniforms
-character-item-group-NwLoadoutUniform = [color=yellow]Uniforms[/color]
-character-item-group-NwLoadoutEyes = [color=yellow]Eyewear[/color]
+character-item-group-NWLoadoutUniform = [color=yellow]Uniforms[/color]
+character-item-group-NWLoadoutBelts = [color=yellow]Belts[/color]
+character-item-group-NWLoadoutEyes = [color=yellow]Eyewear[/color]
 character-item-group-NWLoadoutHands = [color=yellow]Gloves[/color]
 character-item-group-NWLoadoutHead = [color=yellow]Headgear[/color]
 character-item-group-NWLoadoutMask = [color=yellow]Masks[/color]

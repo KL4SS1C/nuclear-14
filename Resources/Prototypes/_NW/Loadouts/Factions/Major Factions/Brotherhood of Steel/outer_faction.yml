@@ -1,0 +1,23 @@
+# Outer
+# All items in this section are restricted to the Brotherhood of Steel.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats / Other
+
+# Armor
+- type: loadout
+  id: NWLoadoutBoS509ElderT51BC
+  category: FactionMajorOuter
+  cost: 16
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement
+      jobs:
+        - BoSWestElderCommander
+  items:
+    - MisfitsClothingOuterPowerArmorBoS509Elder
+
+# Coats
+
+#Other

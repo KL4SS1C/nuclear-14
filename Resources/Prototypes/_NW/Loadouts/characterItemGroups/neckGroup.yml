@@ -2,52 +2,94 @@
   id: NWLoadoutNeck
   items:
     - type: loadout
-      id: N14LoadoutNeckCloakLeather
+      id: NWLoadoutSuperMutantCustomDuster
     - type: loadout
-      id: N14LoadoutNeckMantleLeather
+      id: NWLoadoutSuperMutantRangerGasmaskAlt
     - type: loadout
-      id: N14LoadoutNeckCloakDarkCloak
+      id: NWLoadoutSuperMutantNeckGuard
     - type: loadout
-      id: ClothingNeckScarfStripedBlack
+      id: NWLoadoutSuperMutantNeckTrinket
     - type: loadout
-      id: ClothingNeckTribalCloak
+      id: NWLoadoutSuperMutantNeckCapeTribal
     - type: loadout
-      id: ClothingNeckTribalCloakBr
+      id: NWLoadoutEnclavePinPrivate
     - type: loadout
-      id: ClothingNeckShawl
+      id: NWLoadoutEnclavePinPFC
     - type: loadout
-      id: N14ClothingTribalCloakGreen
+      id: NWLoadoutEnclavePinSpecialist
     - type: loadout
-      id: LoadoutClothingPendantSilver
+      id: NWLoadoutEnclavePinSergeant
     - type: loadout
-      id: LoadoutClothingPendantGold
+      id: NWLoadoutEnclavePinStaffSergeant
     - type: loadout
-      id: LoadoutClothingNecklaceGold
+      id: NWLoadoutEnclavePinSFC
     - type: loadout
-      id: LoadoutClothingNecklaceSilver
+      id: NWLoadoutEnclavePinMasterSergeant
     - type: loadout
-      id: LoadoutClothingNecklacePendantSilverLarge
+      id: NWLoadoutEnclavePinSergeantMajor
     - type: loadout
-      id: LoadoutClothingNecklacePendantGoldLarge
+      id: NWLoadoutEnclavePinSecondLieutenant
     - type: loadout
-      id: LoadoutClothingNecklaceCrucifixGold
+      id: NWLoadoutEnclavePinFirstLieutenant
     - type: loadout
-      id: LoadoutClothingNeckDogtags
+      id: NWLoadoutEnclavePinCaptain
     - type: loadout
-      id: LoadoutClothingNeckBling
+      id: NWLoadoutEnclavePinMajor
     - type: loadout
-      id: LoadoutClothingNeckCrucifix
+      id: NWLoadoutEnclavePinLtColonel
     - type: loadout
-      id: LoadoutClothingNeckCrucifixSilver
+      id: NWLoadoutEnclavePinColonel
     - type: loadout
-      id: LoadoutClothingNeckUnathiMantle
+      id: NWLoadoutEnclavePinGeneral
     - type: loadout
-      id: LoadoutClothingNeckTieWhite
+      id: NWLoadoutEnclavePinJuniorScientist
     - type: loadout
-      id: LoadoutClothingNeckTieColor
+      id: NWLoadoutEnclavePinScientist
     - type: loadout
-      id: LoadoutClothingNecklaceLow
+      id: NWLoadoutEnclavePinHeadScientist
     - type: loadout
-      id: LoadoutClothingNecklaceStandard
+      id: NWLoadoutEnclaveSMPinPrivate
     - type: loadout
-      id: LoadoutClothingNecklaceSmall
+      id: NWLoadoutEnclaveSMPinPFC
+    - type: loadout
+      id: NWLoadoutEnclaveSMPinSpecialist
+    - type: loadout
+      id: NWLoadoutEnclaveSMPinSergeant
+    - type: loadout
+      id: NWLoadoutEnclaveSMPinStaffSergeant
+    - type: loadout
+      id: NWLoadoutEnclaveSMPinSFC
+    - type: loadout
+      id: NWLoadoutEnclaveSMPinMasterSergeant
+    - type: loadout
+      id: NWLoadoutEnclaveSMPinSergeantMajor
+    - type: loadout
+      id: NWLoadoutNeckDesertScarf
+    - type: loadout
+      id: NWLoadoutNeckRedScarf
+    - type: loadout
+      id: NWLoadoutNeckBlueScarf
+    - type: loadout
+      id: NWLoadoutNeckGreenScarf
+    - type: loadout
+      id: NWLoadoutNeckOrangeScarf
+    - type: loadout
+      id: NWLoadoutNeckBrownScarf
+    - type: loadout
+      id: NWLoadoutNeckPatriotScarf
+    - type: loadout
+      id: NWLoadoutNeckTownGuardMantle
+    - type: loadout
+      id: NWLoadoutNeckNCRMantleQM
+    - type: loadout
+      id: NWLoadoutNeckCloakNCR
+    - type: loadout
+      id: NWLoadoutNeckCloakNCRSnow
+    - type: loadout
+      id: NWLoadoutNeckMantleNCR
+    - type: loadout
+      id: NWLoadoutNeckCloakNCRWoods
+    - type: loadout
+      id: NWLoadoutNeckCloakTribal
+    - type: loadout
+      id: NWLoadoutOuterCloakWesternPoncho
