@@ -1,0 +1,39 @@
+# Uniform
+# All items in this section are restricted to the NCR Military Police
+# Items may provide additional protection or serve a cosmetic purpose.
+# Dresses / Jumpsuits / Suits / Other
+
+# Dresses
+
+# Jumpsuits
+- type: loadout
+  id: NWLoadoutUniversalMPUniformNCRDesert
+  category: FactionMajorUniform
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - MilitaryPolice
+  items:
+    - N14ClothingMPUniformNCRDesert
+
+- type: loadout
+  id: NWLoadoutUniversalMPUniformNCRSnow
+  category: FactionMajorUniform
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - MilitaryPolice
+  items:
+    - N14ClothingMPUniformNCRSnow
+
+
+
+# Suits
+
+# Other

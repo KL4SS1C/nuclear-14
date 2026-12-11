@@ -18,8 +18,11 @@ character-minPlayers-requirement = Minimum {$min} players required
 
 # Loadout categories
 loadout-category-Bags = Bags
-loadout-category-Duffel = Duffel Bags
-loadout-category-Satchel = Satchels
+loadout-category-OtherBags= Other
+loadout-category-Backpacks = Backpacks
+loadout-category-DuffelBags = Duffel Bags
+loadout-category-Satchels = Satchels
+loadout-category-SMGs = SMGs
 loadout-category-OtherHead = Other
 loadout-category-FactionMajorHead = Factions Major
 loadout-category-FactionMinorHead = Factions Minor
@@ -70,7 +73,10 @@ loadout-category-Pins = Pins
 # Character item groups
 character-item-group-N14LodaoutBags = [color=yellow]Bags[/color]
 character-item-group-N14LoadoutUniform = Uniforms
+character-item-group-NWLoadoutBags = [color=yellow]Bags[/color]
 character-item-group-NWLoadoutUniform = [color=yellow]Uniforms[/color]
+character-item-group-NWLoadoutDrinkware = [color=yellow]Drinkware[/color]
+character-item-group-NWLoadoutInstruments = [color=yellow]Instruments[/color]
 character-item-group-NWLoadoutBelts = [color=yellow]Belts[/color]
 character-item-group-NWLoadoutEyes = [color=yellow]Eyewear[/color]
 character-item-group-NWLoadoutHands = [color=yellow]Gloves[/color]
@@ -78,15 +84,15 @@ character-item-group-NWLoadoutHead = [color=yellow]Headgear[/color]
 character-item-group-NWLoadoutMask = [color=yellow]Masks[/color]
 character-item-group-NWLoadoutSmokeables = [color=yellow]Smokeables[/color]
 character-item-group-NWLoadoutLighters = [color=yellow]Lighters[/color]
-character-item-group-NWLoadoutGuns = [color=yellow]Guns[/color]
-character-item-group-NWLoadoutAmmo = [color=yellow]Ammo[/color]
+character-item-group-NWLoadoutHandGuns = [color=yellow]Handguns[/color]
+character-item-group-NWLoadoutAmmo = [color=yellow]Ammunition[/color]
 character-item-group-NWLoadoutMelee = [color=yellow]Melee Weapons[/color]
 character-item-group-NWLoadoutNeck = [color=yellow]Neckwear[/color]
 character-item-group-NWLoadoutOuter = [color=yellow]Outerwear[/color]
 character-item-group-NWLoadoutShoes = [color=yellow]Shoes[/color]
-character-item-group-NWLoadoutAmmoBig = [color=yellow]Big Ammo[/color]
-character-item-group-NWLoadoutAmmoBox = [color=yellow]Ammo Box[/color]
-character-item-group-NWLoadoutGunsBig = [color=yellow]Big Guns[/color]
+character-item-group-NWLoadoutAmmoBig = [color=yellow]Heavy Ammunition[/color]
+character-item-group-NWLoadoutAmmoBox = [color=yellow]Ammunition Boxes[/color]
+character-item-group-NWLoadoutHeavyWeapons = [color=yellow]Heavy Weapons[/color]
 
 # Observer action loc keys (observer.yml uses raw display text in upstream Corvax)
 action-name-toggle-lighting = Toggle All Lighting

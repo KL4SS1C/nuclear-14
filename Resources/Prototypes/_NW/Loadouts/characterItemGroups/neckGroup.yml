@@ -93,3 +93,71 @@
       id: NWLoadoutNeckCloakTribal
     - type: loadout
       id: NWLoadoutOuterCloakWesternPoncho
+    - type: loadout
+      id: NWLoadoutNCRCloakNCRGhillie
+    - type: loadout
+      id: NWLoadoutNCRCloakNCRWoods
+    - type: loadout
+      id: NWLoadoutNCRClothingNeckSaltRunnerDuster
+    - type: loadout
+      id: NWLoadoutNCRClothingNeckHighlandRangerDuster
+    - type: loadout
+      id: NWLoadoutClothingNeckFourLeafDuster
+    - type: loadout
+      id: NWLoadoutClothingNeckCaliforniaGirlDuster
+    - type: loadout
+      id: NWLoadoutNCRClothingNeckCloakRanger
+    - type: loadout
+      id: NWLoadoutNCRClothingNeckOldMantle
+    - type: loadout
+      id: NWLoadoutNCRNeckCloakRangerPoncho
+    - type: loadout
+      id: NWLoadoutUniversalNeckCloakBrotherhoodWashington
+    - type: loadout
+      id: NWLoadoutUniversalNeckCloakDarkCloak
+    - type: loadout
+      id: NWLoadoutUniversalNeckCloakLeather
+    - type: loadout
+      id: NWLoadoutUniversalNeckCloakYaoguai
+    - type: loadout
+      id: NWLoadoutUniversalNeckMantleBrotherhoodWashington
+    - type: loadout
+      id: NWLoadoutUniversalNeckMantleLeather
+    - type: loadout
+      id: NWLoadoutUniversalNeckShawl
+    - type: loadout
+      id: NWLoadoutUniversalNeckTownGuardCloak
+    - type: loadout
+      id: NWLoadoutUniversalNeckTribalCloak
+    - type: loadout
+      id: NWLoadoutUniversalNeckTribalCloakBr
+    - type: loadout
+      id: NWClothingNeckScarfStripedBlack
+    - type: loadout
+      id: NWClothingNeckTribalCloak
+    - type: loadout
+      id: NWClothingNeckTribalCloakBr
+    - type: loadout
+      id: NWClothingNeckScarfStripedRed
+    - type: loadout
+      id: NWClothingNeckScarfStripedBlue
+    - type: loadout
+      id: NWClothingNeckScarfStripedGreen
+    - type: loadout
+      id: NWClothingNeckScarfStripedBrown
+    - type: loadout
+      id: NWClothingNeckScarfStripedLightBlue
+    - type: loadout
+      id: NWLoadoutLegionCloakBlack
+    - type: loadout
+      id: NWLoadoutNeckCloakLegionWhite
+    - type: loadout
+      id: NWLoadoutNeckCloakLegionRed
+    - type: loadout
+      id: NWLoadoutNeckLegionForgemaster
+    - type: loadout
+      id: NWLoadoutNeckLegionMedicus
+    - type: loadout
+      id: NWLoadoutNeckLegionTreasurer
+    - type: loadout
+      id: NWClothingNeckCrucifixColor

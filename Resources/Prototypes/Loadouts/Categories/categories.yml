@@ -2,10 +2,9 @@
 # AUncategorized is always first in subcategories to stay consistent with the root Uncategorized
 # AUncategorized is not a spelling mistake, and might have more As added as needed
 
-# - type: loadoutCategory
-#  id: Uncategorized
-#  root: true
-
+- type: loadoutCategory
+  id: Uncategorized
+ 
 #- type: loadoutCategory
 #  id: Backpacks
 #  root: true

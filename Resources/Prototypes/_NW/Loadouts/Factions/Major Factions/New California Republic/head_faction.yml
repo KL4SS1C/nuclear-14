@@ -113,8 +113,199 @@
         - NCRRO
   items:
     - N14ClothingHeadHatNCRSlouch
+
+- type: loadout
+  id: NWLoadoutNCRWhiteBoonie
+  category: FactionMajorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRO
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingHeadHatWinterBoonie
+
+- type: loadout
+  id: NWLoadoutNCRGreenBoonie
+  category: FactionMajorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRO
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingHeadHatWoodBoonie
+
+- type: loadout
+  id: NWLoadoutNCRBrownBoonie
+  category: FactionMajorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRO
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingHeadHatDesertBoonie
+
+- type: loadout
+  id: NWLoadoutNCRStetson
+  category: FactionMajorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - NCRCitizen
+    - !type:CharacterDepartmentTimeRequirement
+      department: NCR
+      min: 144000 # 40 hours, work for that hat!
+    - !type:CharacterTraitRequirement
+      traits:
+      - N14RidingPerk
+  items:
+    - N14ClothingHeadHatNCRStetson
+
 # Helmets
 
 # Eyes
+- type: loadout
+  id: NWLoadoutClothingEyesGlassesGoggles
+  category: FactionMajorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRO
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingEyesGlassesGoggles
+
+- type: loadout
+  id: NWLoadoutNCRGoggles
+  category: FactionMajorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+        - NCRCitizen
+        - NCRTrader
+    - !type:CharacterDepartmentTimeRequirement
+      department: NCR
+      min: 144000 # 40 hours, work for that hat!
+  items:
+    - N14ClothingEyesNCRGoggles
 
 # Other

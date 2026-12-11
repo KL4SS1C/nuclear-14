@@ -47,3 +47,16 @@
     - EnclaveRemnant
   items:
   - N14ClothingUniformJumpsuitEnclaveGrey
+
+- type: loadout
+  id: NWLoadoutUniversalUniformJumpsuitEnclave
+  category: FactionMinorUniform
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Enclave
+  items:
+    - N14ClothingUniformJumpsuitEnclave

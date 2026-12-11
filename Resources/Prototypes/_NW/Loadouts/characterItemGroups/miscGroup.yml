@@ -2,24 +2,74 @@
   id: NWLoadoutSmokeables
   items:
     - type: loadout
-      id: N14LoadoutItemCigsSalem
+      id: NWLoadoutItemCigsSalem
     - type: loadout
-      id: N14LoadoutItemCigsKool
+      id: NWLoadoutItemCigsKool
     - type: loadout
-      id: N14LoadoutItemCigsMarlboro
+      id: NWLoadoutItemCigsMarlboro
     - type: loadout
-      id: N14LoadoutItemCigsWinston
+      id: NWLoadoutItemCigsWinston
     - type: loadout
-      id: N14LoadoutItemCigsCustom
+      id: NWLoadoutItemCigsCustom
     - type: loadout
-      id: N14LoadoutItemCigsRepublics
+      id: NWLoadoutItemCigsRepublics
+    - type: loadout
+      id: NWLoadoutItemCigsLuckyStrike
+    - type: loadout
+      id: NWSmokingPipeFilledTobaccoVault
 
 - type: characterItemGroup
   id: NWLoadoutLighters
   items:
     - type: loadout
-      id: N14LoadoutItemLighter
+      id: NWLoadoutItemLighter
     - type: loadout
-      id: N14LoadoutItemLighterCheap
+      id: NWLoadoutItemLighterCheap
     - type: loadout
-      id: N14LoadoutItemMatches
+      id: NWLoadoutItemMatches
+    - type: loadout
+      id: NWFlippoLighter
+    - type: loadout
+      id: NWFlippoEngravedLighter
+
+- type: characterItemGroup
+  id: NWLoadoutInstruments
+  items:
+    - type: loadout
+      id: NWInstrumentBanjo
+    - type: loadout
+      id: NWInstrumentClarinet
+    - type: loadout
+      id: NWInstrumentFlute
+    - type: loadout
+      id: NWInstrumentFlute
+    - type: loadout
+      id: NWInstrumentGuitar
+    - type: loadout
+      id: NWInstrumentHarmonica
+    - type: loadout
+      id: NWInstrumentPanflute
+    - type: loadout
+      id: NWInstrumentSaxaphone
+    - type: loadout
+      id: NWInstrumentTrombone
+    - type: loadout
+      id: NWInstrumentTrumpet
+    - type: loadout
+      id: NWInstrumentViolin
+    - type: loadout
+      id: NWInstrumentElectricGuitar
+    - type: loadout
+      id: NWInstrumentBassGuitar
+    - type: loadout
+      id: NWInstrumentRockGuitar
+
+- type: characterItemGroup
+  id: NWLoadoutDrinkware
+  items:
+    - type: loadout
+      id: NWLoadoutItemCanteen
+    - type: loadout
+      id: NWLoadoutItemFlask
+    - type: loadout
+      id: NWReagentContainerOliveoil

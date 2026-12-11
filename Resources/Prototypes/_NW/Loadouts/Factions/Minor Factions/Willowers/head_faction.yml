@@ -1,0 +1,149 @@
+# Head
+# All items in this section are restricted to the Willowers.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other
+
+# Hats
+- type: loadout
+  id: NWClothingTribalShamanHat
+  category: FactionMinorHead
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingTribalShamanHat
+
+
+# Helmets
+
+# Eyes
+
+# Other
+- type: loadout
+  id: NWClothingDrylanderGoggles
+  category: FactionMinorHead
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingDrylanderGoggles
+
+- type: loadout
+  id: NWClothingHeadTakerwraps
+  category: FactionMinorHead
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingHeadTakerwraps
+
+- type: loadout
+  id: NWClothingTribalHeadWraps
+  category: FactionMinorHead
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingTribalHeadWraps
+
+- type: loadout
+  id: NWClothingTribalHood
+  category: FactionMinorHead
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingTribalHood
+
+- type: loadout
+  id: NWClothingTribalShemagh
+  category: FactionMinorHead
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingTribalShemagh
+
+- type: loadout
+  id: NWClothingTribalHunterHood
+  category: FactionMinorHead
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingTribalHunterHood
+
+- type: loadout
+  id: NWClothingTribalShamanHeadband
+  category: FactionMinorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingTribalShamanHeadband
+
+- type: loadout
+  id: NWLoadoutUniversalHeadTribalCloakHood
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingHeadTribalCloakHood
+
+- type: loadout
+  id: NWLoadoutUniversalHeadTribalCloakHoodBr
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingHeadTribalCloakHoodBr

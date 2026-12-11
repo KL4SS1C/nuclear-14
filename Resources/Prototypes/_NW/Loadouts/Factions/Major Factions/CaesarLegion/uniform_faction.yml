@@ -1,0 +1,40 @@
+# Uniform
+# All items in this section are restricted to the Caesar's Legion
+# Items may provide additional protection or serve a cosmetic purpose.
+# Dresses / Jumpsuits / Suits / Other
+# Dresses
+
+# Jumpsuits
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitLegionnaireOther
+  category: FactionMajorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - CaesarLegionCenturion
+        # #Misfits Change: CaesarLegionRecruit removed — Legionnaire covers entry-level.
+        - CaesarLegionLegionnaireRecruit
+        - CaesarLegionLegionnaireWarrior
+        - CaesarLegionLegionnaireVeteran
+        - CaesarLegionAuxilia
+        - CaesarLegionVexillarius
+        - CaesarLegionVeteranDecanus
+        - CaesarLegionPrimeDecanus
+        - CaesarLegionDean
+        - CaesarLegionForgemaster
+        - CaesarLegionFrumentarii
+        - CaesarLegionHoundmaster
+        - CaesarLegionExplorer
+        - CaesarLegionOptio
+        - CaesarLegionLegate
+  items:
+    - N14ClothingUniformJumpsuitLegionnaireOther
+
+# Suits
+
+# Other

@@ -1,0 +1,174 @@
+# Uniform
+# All items in this section are restricted to the NCR Rangers.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Dresses / Jumpsuits / Suits / Other
+
+# Dresses
+
+# Jumpsuits
+
+- type: loadout
+  id: NWLoadoutNCRuniformV1
+  category: FactionMajorUniform
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingUniformRangerV1
+
+- type: loadout
+  id: NWLoadoutNCRuniformV2
+  category: FactionMajorUniform
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingUniformRangerV2
+
+- type: loadout
+  id: NWLoadoutNCRuniformV3
+  category: FactionMajorUniform
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingUniformRangerV3
+
+- type: loadout
+  id: NWLoadoutNCRClothingUniformRangerVeteranRed
+  category: FactionMajorUniform
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRFieldRanger # #Misfits Fix - renamed from NCRRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingUniformRangerVeteranRed
+
+- type: loadout
+  id: NWLoadoutNCRClothingUniformRangerVeteran
+  category: FactionMajorUniform
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRFieldRanger # #Misfits Fix - renamed from NCRRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingUniformRangerVeteran
+
+- type: loadout
+  id: NWLoadoutNCRClothingUniformRangerVeteranBlack
+  category: FactionMajorUniform
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRFieldRanger # #Misfits Fix - renamed from NCRRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingUniformRangerVeteranBlack
+
+- type: loadout
+  id: NWLoadoutNCRClothingUniformRangerBlue
+  category: FactionMajorUniform
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingUniformRangerBlue
+
+- type: loadout
+  id: NWLoadoutNCRClothingUniformRangerModif
+  category: FactionMajorUniform
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingUniformRangerModif
+
+- type: loadout
+  id: NWLoadoutNCRRangerRoman
+  category: FactionMajorUniform
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRFieldRanger # #Misfits Fix - renamed from NCRRanger
+        - NCRVeteranRanger
+    - !type:CharacterPlaytimeRequirement
+      tracker: NCRFieldRanger # #Misfits Fix - renamed from NCRRanger
+      min: 216000 # 60 hours veterancy unlock "First Tour"
+  items:
+    - N14ClothingUniformJumpsuitRangerRoman
+
+- type: loadout
+  id: NWLoadoutUniversalUniformRangerPatrol
+  category: FactionMajorUniform
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Rangers
+  items:
+    - N14ClothingUniformRangerPatrol
+
+# Suits
+
+# Other
+

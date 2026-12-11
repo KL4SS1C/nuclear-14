@@ -1,0 +1,38 @@
+# Outer
+# All items in this section are restricted to the Willowers.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats / Other
+
+# Armor
+- type: loadout
+  id: NWLoadoutOuterTribalArmor
+  category: FactionMinorOuter
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement # Misfits Change
+      jobs:
+      - Tribal
+      - TribalElder
+      - TribalFarmer
+      - TribalShaman
+
+  items:
+    - N14ClothingOuterTribalArmor
+# Coats
+
+# Other
+

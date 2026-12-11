@@ -19,3 +19,16 @@
   items:
     - N14ClothingHandsGlovesTribal
 
+- type: loadout
+  id: NWGoliathFistLeader # Shared with Legion Centurion
+  category: Hands
+  cost: 4
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      jobs:
+        - CaesarLegionCenturion
+        - TribalElder
+  items:
+    - N14ClothingHandsPowerFistGoliath

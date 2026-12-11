@@ -1,0 +1,64 @@
+# Bags
+# All items in this section are restricted to the Caesar's Legion
+# Items may provide additional storage or serve a cosmetic purpose.
+# Backpacks / Duffel Bags / Satchels / Other
+
+# Backpacks
+
+- type: loadout
+  id: NWLoadoutLegionBackpackCapeRed
+  category: Backpacks
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - CaesarLegion
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+    - !type:CharacterJobRequirement
+      jobs:
+      - CaesarLegionLegate
+      - CaesarLegionCenturion
+      - CaesarLegionOptio
+      - CaesarLegionVeteranDecanus
+      - CaesarLegionPrimeDecanus
+      - CaesarLegionVexillarius
+  items:
+    - M14LegionBackpackCapeRed
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWLoadoutLegionBackpackCapeBlack
+  category: Backpacks
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - CaesarLegion
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+    - !type:CharacterJobRequirement
+      jobs:
+      - CaesarLegionLegate
+      - CaesarLegionCenturion
+      - CaesarLegionOptio
+      - CaesarLegionVeteranDecanus
+      - CaesarLegionPrimeDecanus
+      - CaesarLegionVexillarius
+  items:
+    - M14LegionBackpackCapeBlack
+  functions:
+  - !type:LoadoutFiledStorage
+
+# Duffel Bags
+
+# Satchels
+
+# Other

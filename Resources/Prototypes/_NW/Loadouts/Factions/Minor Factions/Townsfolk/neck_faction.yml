@@ -5,6 +5,19 @@
 
 # Cloaks
 
+- type: loadout
+  id: NWLoadoutUniversalNeckTownGuardCloak
+  category: FactionMinorNeck
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Townsfolk
+  items:
+    - N14ClothingNeckTownGuardCloak
+
 # Mantles
 
 - type: loadout

@@ -1,0 +1,62 @@
+# Head
+# All items in this section are restricted to the Enclave Remnants.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other
+
+# Hats
+
+# Helmets
+- type: loadout
+  id: NWClothingHeadHatEnclaveReconHelmet
+  category: FactionMinorHead
+  cost: 2 # Its 10% literally nothing (agreed)
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - EnclaveRemnants
+    - !type:CharacterJobRequirement
+      jobs:
+      - EnclaveRemnant
+  items:
+    - NWClothingHeadHatEnclaveReconHelmet
+
+- type: loadout
+  id: NWClothingHeadHatEnclaveZuluReconHelmet
+  category: FactionMinorHead
+  cost: 2 # Its 10% literally nothing (agreed)
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - EnclaveRemnants
+    - !type:CharacterJobRequirement
+      jobs:
+      - EnclaveRemnant
+  items:
+    - NWClothingHeadHatEnclaveZuluReconHelmet
+
+- type: loadout
+  id: NWClothingHeadHatEnclaveNovemberReconHelmet
+  category: FactionMinorHead
+  cost: 2 # Its 10% literally nothing (agreed)
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - EnclaveRemnants
+    - !type:CharacterJobRequirement
+      jobs:
+      - EnclaveRemnant
+  items:
+    - NWClothingHeadHatEnclaveNovemberReconHelmet
+
+# Eyes
+
+# Other

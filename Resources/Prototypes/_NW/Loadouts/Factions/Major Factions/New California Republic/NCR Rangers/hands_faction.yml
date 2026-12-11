@@ -1,0 +1,21 @@
+# Hands
+# All items in this section are restricted to the NCR Rangers.
+# Items may provide additional protection or serve a cosmetic purpose.
+# For now there's no any subcategories for the hands slot, but in the future there might be some.
+
+- type: loadout
+  id: NWLoadoutNCRgloves
+  category: Hands
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHands
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingHandsGlovesNCR

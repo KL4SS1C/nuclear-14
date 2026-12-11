@@ -23,3 +23,21 @@
       id: NWLoadoutShoesTribal
     - type: loadout
       id: NWLoadoutShoesRaider 
+    - type: loadout
+      id: NWLoadoutUniversalBootsCombatMK2
+    - type: loadout
+      id: NWLoadoutUniversalBootsFire
+    - type: loadout
+      id: NWLoadoutUniversalBootsMountie
+    - type: loadout
+      id: NWLoadoutShoesBlack
+    - type: loadout
+      id: NWLoadoutShoesRags
+    - type: loadout
+      id: NWLoadoutBootsCowboy
+    - type: loadout
+      id: NWLoadoutBootsBlack
+    - type: loadout
+      id: NWClothingBootsCombat
+    - type: loadout
+      id: NWClothingShoesBootsLaceupVault

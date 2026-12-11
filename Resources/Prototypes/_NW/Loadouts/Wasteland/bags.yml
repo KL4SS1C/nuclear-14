@@ -1,0 +1,354 @@
+# Bags
+# Bags and carrying equipment intended for Wastelanders or factions that aren't an official faction yet.
+# Items may provide additional storage or serve a cosmetic purpose.
+# Backpacks / Duffel Bags / Satchels / Other
+# Backpacks
+- type: loadout
+  id: NWClothingBackpackTrekker
+  category: Backpacks
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackTrekker
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackHiking
+  category: Backpacks
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackHiking
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackExplorer
+  category: Backpacks
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackExplorer
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackMilitary
+  category: Backpacks
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackMilitary
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackTribal
+  category: Backpacks
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackTribal
+  functions:
+  - !type:LoadoutFiledStorage
+
+# Duffel Bags
+
+- type: loadout
+  id: NWClothingBackpackDuffel
+  category: DuffelBags
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackDuffel
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackDuffelSalvage
+  category: DuffelBags
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackDuffelSalvage
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackDuffelMilitary
+  category: DuffelBags
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackDuffelMilitary
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackDuffelMilitaryMedical
+  category: DuffelBags
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackDuffelMilitaryMedical
+  functions:
+  - !type:LoadoutFiledStorage
+
+# Satchels
+
+- type: loadout
+  id: NWClothingBackpackSatchelTrekker
+  category: Satchels
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - VaultDoctor
+      - Overseer
+      - VaultDweller
+      - VaultSecurity
+      - NCRPrisoner
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackSatchelTrekker
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackSatchelExplorer
+  category: Satchels
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - VaultDoctor
+      - Overseer
+      - VaultDweller
+      - VaultSecurity
+      - NCRPrisoner
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackSatchelExplorer
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackSatchelTribal
+  category: Satchels
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackSatchelTribal
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackSatchelMilitary
+  category: Satchels
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - N14ClothingBackpackSatchelMilitary
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackSatchelOld
+  category: Satchels
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - M14OldSatchel
+  functions:
+  - !type:LoadoutFiledStorage
+
+- type: loadout
+  id: NWClothingBackpackSatchelMarching
+  category: Satchels
+  cost: 0
+  exclusive: true
+  customName: false
+  customDescription: false
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBags
+  items:
+    - M14MarchingSatchel
+  functions:
+  - !type:LoadoutFiledStorage
+# Other

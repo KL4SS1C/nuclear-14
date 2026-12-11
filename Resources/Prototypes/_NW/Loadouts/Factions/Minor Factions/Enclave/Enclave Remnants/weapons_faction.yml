@@ -1,0 +1,43 @@
+# Weapons
+# All items in this section are restricted to the Enclave Remnants.
+# Includes firearms, ammunition, and melee weapons. 
+# Ammunition / Melee / Pistols / Rifles / Shotguns / SMGs / Other
+# Ammunition
+
+# Melee
+
+# Pistols
+
+- type: loadout
+  id: NWWeaponPistolEnclaveRemnants10mm
+  category: Pistols
+  cost: 3
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHandGuns
+    - !type:CharacterJobRequirement
+      jobs:
+      - EnclaveRemnant
+  items:
+    - NWWeaponPistolEnclaveRemnants10mm
+
+# Rifles
+
+- type: loadout
+  id: NWWeaponRifleM1GarandNewGlory
+  category: Rifles
+  cost: 6
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHeavyWeapons
+    - !type:CharacterJobRequirement
+      jobs:
+       - EnclaveRemnant
+  items:
+    - NWWeaponRifleM1GarandNewGlory
+# Shotguns
+
+# SMGs
+
+# Other
+

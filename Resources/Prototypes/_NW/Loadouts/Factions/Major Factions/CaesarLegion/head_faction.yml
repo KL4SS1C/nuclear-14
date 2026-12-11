@@ -1,0 +1,29 @@
+# Head
+# All items in this section are restricted to the Caesar's Legion.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other
+
+# Hats
+
+# Helmets
+
+- type: loadout
+  id: NWLoadoutLegionExplorerVeteranHelmet
+  category: FactionMajorHead
+  cost: 6
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - CaesarLegionExplorer
+    - !type:CharacterPlaytimeRequirement
+      tracker: CaesarLegionExplorer
+      min: 30000
+  items:
+    - MisfitsExplorerAssasinHelmet
+
+# Eyes 
+
+# Other

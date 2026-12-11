@@ -1,11 +1,16 @@
+# Outer
+# All items in this section are restricted to the Enclave Remnants.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats / Other
+
+# Armor
 - type: loadout
-  id: NWClothingHeadHatEnclaveReconHelmet
-  category: Head
-  cost: 2 # Its 10% literally nothing (agreed)
-  exclusive: true
+  id: NWLoadoutOuterEnclaveReconArmor
+  category: FactionMinorOuter
+  cost: 6
   requirements:
     - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
+      group: NWLoadoutOuter
     - !type:CharacterDepartmentRequirement
       departments:
       - EnclaveRemnants
@@ -13,16 +18,15 @@
       jobs:
       - EnclaveRemnant
   items:
-    - NWClothingHeadHatEnclaveReconHelmet
+    - NWClothingOuterEnclaveReconArmor
 
 - type: loadout
-  id: NWClothingHeadHatEnclaveZuluReconHelmet
-  category: Head
-  cost: 2 # Its 10% literally nothing (agreed)
-  exclusive: true
+  id: NWLoadoutOuterEnclaveZuluReconArmor
+  category: FactionMinorOuter
+  cost: 6
   requirements:
     - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
+      group: NWLoadoutOuter
     - !type:CharacterDepartmentRequirement
       departments:
       - EnclaveRemnants
@@ -30,16 +34,15 @@
       jobs:
       - EnclaveRemnant
   items:
-    - NWClothingHeadHatEnclaveZuluReconHelmet
+    - NWClothingOuterEnclaveZuluReconArmor
 
 - type: loadout
-  id: NWClothingHeadHatEnclaveNovemberReconHelmet
-  category: Head
-  cost: 2 # Its 10% literally nothing (agreed)
-  exclusive: true
+  id: NWLoadoutOuterEnclaveNovemberReconArmor
+  category: FactionMinorOuter
+  cost: 6
   requirements:
     - !type:CharacterItemGroupRequirement
-      group: N14LoadoutHead
+      group: NWLoadoutOuter
     - !type:CharacterDepartmentRequirement
       departments:
       - EnclaveRemnants
@@ -47,4 +50,8 @@
       jobs:
       - EnclaveRemnant
   items:
-    - NWClothingHeadHatEnclaveNovemberReconHelmet
+    - NWClothingOuterEnclaveNovemberReconArmor
+
+# Coats
+
+# Other

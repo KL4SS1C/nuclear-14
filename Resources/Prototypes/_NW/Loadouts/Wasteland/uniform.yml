@@ -4,6 +4,234 @@
 # Dresses / Jumpsuits / Suits / Other
 
 # Dresses
+- type: loadout
+  id: NWLoadoutUniversalUniformJumpskirtRDFormal
+  category: Dresses
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingUniformJumpskirtRDFormal
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitAsylumDress
+  category: Dresses
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpskirtAsylumDress
+  requirements:
+   - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+   - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtFalloutBlack
+  category: Dresses
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpskirtFalloutBlack
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtFalloutBlue
+  category: Dresses
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpskirtFalloutBlue
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtDressBlack
+  category: Dresses
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpskirtDressBlack
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtDressBlue
+  category: Dresses
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpskirtDressBlue
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtSundress
+  category: Dresses
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpskirtSundress
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtWastelandDoc
+  category: Dresses
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpskirtWastelandDoc
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtMerc
+  category: Dresses
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpskirtMerc
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformDressAsymmetric
+  category: Dresses
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - ClothingUniformJumpskirtDressAsymmetric
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtDressLongSleeve
+  category: Dresses
+  cost: 0
+  exclusive: true
+  customColorTint: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - ClothingUniformJumpskirtDressLongSleeve
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtDressVictorianRed
+  category: Dresses
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - ClothingUniformJumpskirtDressVictorianRed
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtDressBlackTango
+  category: Dresses
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - ClothingUniformJumpskirtDressBlackTango
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtDressBlackTangoAlt
+  category: Dresses
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - ClothingUniformJumpskirtDressBlackTangoAlt
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtDressFormalRed
+  category: Dresses
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - ClothingUniformJumpskirtDressFormalRed
 
 # Jumpsuits
 
@@ -157,6 +385,412 @@
   items:
     - M14ClothingUniformWhiteLegsUniform
 
+- type: loadout
+  id: NWLoadoutUniversalUniformJumpsuitCaravanOveralls
+  category: Jumpsuits
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - N14ClothingUniformJumpsuitCaravanOveralls
+
+- type: loadout
+  id: NWLoadoutUniversalUniformJumpsuitFudd
+  category: Jumpsuits
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingUniformJumpsuitFudd
+
+- type: loadout
+  id: NWLoadoutUniversalUniformJumpsuitMilUniform
+  category: Jumpsuits
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingUniformJumpsuitMilUniform
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitRags
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitRags
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitSettlerRags
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitSettlerRags
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitWastelandDoc
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitWastelandDoc
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitMerc
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitMerc
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitMerchant
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitMerchant
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitTrader
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitTrader
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitMechanic
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitMechanic
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitPreWarRelaxed
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitPreWarRelaxed
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitPreWarCasual
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitPreWarCasual
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitPreWarLumberjack
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitPreWarLumberjack
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitCombat
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitCombat
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitBrahminFarmer
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitBrahminFarmer
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitCowboyBrown
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitCowboyBrown
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitCowboyGrey
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitCowboyGrey
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitChinese
+  category: Jumpsuits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitChinese
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
 # Suits
+- type: loadout
+  id: NWLoadoutUniversalUniformJumpsuitCaravanSuit
+  category: Suits
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - N14ClothingUniformJumpsuitCaravanSuit
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitCheckered
+  category: Suits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitCheckered
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniversalUniformJumpsuitRDFormal
+  category: Suits
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingUniformJumpsuitRDFormal
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitDetectiveAlt
+  category: Suits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitDetectiveAlt
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitBartenderAlt
+  category: Suits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitBartenderAlt
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitManagerSuit
+  category: Suits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitManagerSuit
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitPreWarManager
+  category: Suits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitPreWarManager
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitBlueSuit
+  category: Suits
+  cost: 0
+  exclusive: true
+  items:
+    - N14ClothingUniformJumpsuitBlueSuit
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
 
 # Other
+
+- type: loadout
+  id: NWLoadoutUniversalUniformJumpsuitCaravanShirt
+  category: OtherUniform
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - N14ClothingUniformJumpsuitCaravanShirt
+  

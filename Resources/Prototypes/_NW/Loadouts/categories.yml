@@ -39,6 +39,7 @@
   - Pistols
   - Rifles
   - Shotguns
+  - SMGs
 
 - type: loadoutCategory
   id: Mask
@@ -86,6 +87,14 @@
   - FactionMinorUniform
   - SupermutantUniform
 
+- type: loadoutCategory
+  id: Bags
+  root: true
+  subCategories:
+  - OtherBags
+  - Backpacks
+  - DuffelBags
+  - Satchels
 
 # Subcategories
 
@@ -158,6 +167,8 @@
 - type: loadoutCategory
   id: Shotguns
 
+- type: loadoutCategory
+  id: SMGs
 
 ## Mask
 
@@ -244,3 +255,18 @@
 
 - type: loadoutCategory
   id: SupermutantUniform
+
+## Bags
+
+- type: loadoutCategory
+  id: OtherBags
+
+- type: loadoutCategory
+  id: Backpacks
+
+- type: loadoutCategory
+  id: DuffelBags
+  
+- type: loadoutCategory
+  id: Satchels
+  

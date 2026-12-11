@@ -27,3 +27,15 @@
       id: NWLoadoutHandsNCR
     - type: loadout
       id: NWLoadoutHandsTribal
+    - type: loadout
+      id: NWLoadoutHandsGlovesCloth
+    - type: loadout
+      id: NWLoadoutHandsGlovesLeather
+    - type: loadout
+      id: NWLoadoutHandsGlovesFur
+    - type: loadout
+      id: NWLoadoutHandsGlovesBlackLeather
+    - type: loadout
+      id: NWGoliathFistLeader
+    - type: loadout
+      id: NWVaultLoadoutHandsGlovesDriver

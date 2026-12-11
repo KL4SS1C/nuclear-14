@@ -30,6 +30,87 @@
         - TownMayor
   items:
     - N14ClothingHeadHatSheriff
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatCaravanRailwayman
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - N14ClothingHeadHatCaravan
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatCaravanBoss
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - N14ClothingHeadHatCaravanSuit
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatCaravanEmployee
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - N14ClothingHeadHatCaravanUniform
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatMountie
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Townsfolk
+  items:
+    - N14ClothingHeadHatMountie
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatTownGuard
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Townsfolk
+  items:
+    - N14ClothingHeadHatTownGuard
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatVancouver
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Townsfolk
+  items:
+    - N14ClothingHeadHatVancouver
 # Helmets
 
 # Eyes

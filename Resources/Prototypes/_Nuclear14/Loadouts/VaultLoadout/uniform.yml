@@ -1,136 +1,136 @@
-- type: loadout # This is for Vault Security players that want to act like an detective of sort.
-  id: N14LoadoutUniformJumpsuitDetectiveAltVault
-  category: Uniform
-  cost: 2
-  exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitDetectiveAlt
-  requirements:
-    - !type:CharacterPlaytimeRequirement
-      tracker: VaultSecurity
-      min: 1200 # 20 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutUniform
-    - !type:CharacterJobRequirement
-      jobs:
-      - VaultSecurity
+# - type: loadout # This is for Vault Security players that want to act like an detective of sort.
+#   id: N14LoadoutUniformJumpsuitDetectiveAltVault
+#   category: Uniform
+#   cost: 2
+#   exclusive: true
+#   items:
+#     - N14ClothingUniformJumpsuitDetectiveAlt
+#   requirements:
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: VaultSecurity
+#       min: 1200 # 20 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutUniform
+#     - !type:CharacterJobRequirement
+#       jobs:
+#       - VaultSecurity
   
-- type: loadout
-  id: N14LoadoutUniformJumpsuitCheckeredVault
-  category: Uniform
-  cost: 2
-  exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitCheckered
-  requirements:
-    - !type:CharacterDepartmentTimeRequirement
-      department: Vault
-      min: 1200  # 20 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutUniform
-    - !type:CharacterJobRequirement
-      jobs:
-        - VaultDweller
+# - type: loadout
+#   id: N14LoadoutUniformJumpsuitCheckeredVault
+#   category: Uniform
+#   cost: 2
+#   exclusive: true
+#   items:
+#     - N14ClothingUniformJumpsuitCheckered
+#   requirements:
+#     - !type:CharacterDepartmentTimeRequirement
+#       department: Vault
+#       min: 1200  # 20 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutUniform
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - VaultDweller
  
-- type: loadout
-  id: N14LoadoutUniformJumpsuitPreWarRelaxedVault
-  category: Uniform
-  cost: 2
-  exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitPreWarRelaxed
-  requirements:
-   - !type:CharacterPlaytimeRequirement
-      tracker: VaultDweller
-      min: 1500  # 25 hours
-   - !type:CharacterItemGroupRequirement
-      group: N14LoadoutUniform
-   - !type:CharacterJobRequirement
-     jobs:
-       - VaultDweller
+# - type: loadout
+#   id: N14LoadoutUniformJumpsuitPreWarRelaxedVault
+#   category: Uniform
+#   cost: 2
+#   exclusive: true
+#   items:
+#     - N14ClothingUniformJumpsuitPreWarRelaxed
+#   requirements:
+#    - !type:CharacterPlaytimeRequirement
+#       tracker: VaultDweller
+#       min: 1500  # 25 hours
+#    - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutUniform
+#    - !type:CharacterJobRequirement
+#      jobs:
+#        - VaultDweller
     
-- type: loadout
-  id: N14LoadoutUniformJumpsuitPreWarCasualVault
-  category: Uniform
-  cost: 2
-  exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitPreWarCasual
-  requirements:
-    - !type:CharacterPlaytimeRequirement
-      tracker: VaultDweller
-      min: 1500  # 25 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutUniform
-    - !type:CharacterJobRequirement
-      jobs:
-        - VaultDweller
+# - type: loadout
+#   id: N14LoadoutUniformJumpsuitPreWarCasualVault
+#   category: Uniform
+#   cost: 2
+#   exclusive: true
+#   items:
+#     - N14ClothingUniformJumpsuitPreWarCasual
+#   requirements:
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: VaultDweller
+#       min: 1500  # 25 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutUniform
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - VaultDweller
 
-- type: loadout
-  id: N14LoadoutUniformJumpsuitPreWarManagerVault
-  category: Uniform
-  cost: 2
-  exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitPreWarManager
-  requirements:
-    - !type:CharacterDepartmentTimeRequirement
-      department: Vault
-      min: 1800  # 30 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutUniform
-    - !type:CharacterJobRequirement
-      jobs:
-        - VaultDweller
-        - Overseer
+# - type: loadout
+#   id: N14LoadoutUniformJumpsuitPreWarManagerVault
+#   category: Uniform
+#   cost: 2
+#   exclusive: true
+#   items:
+#     - N14ClothingUniformJumpsuitPreWarManager
+#   requirements:
+#     - !type:CharacterDepartmentTimeRequirement
+#       department: Vault
+#       min: 1800  # 30 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutUniform
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - VaultDweller
+#         - Overseer
 
-- type: loadout # This is for dedicated Overseer players who want to show off their time in the vault, but don't want to wear the jumpsuit with the vault logo on the back.
-  id: N14LoadoutUniformJumpsuitBlueSuitVault
-  category: Uniform
-  cost: 2
-  exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitBlueSuit
-  requirements:
-    - !type:CharacterPlaytimeRequirement
-      tracker: Overseer
-      min: 3000  # 50 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutUniform
-    - !type:CharacterJobRequirement
-      jobs:
-        - Overseer
+# - type: loadout # This is for dedicated Overseer players who want to show off their time in the vault, but don't want to wear the jumpsuit with the vault logo on the back.
+#   id: N14LoadoutUniformJumpsuitBlueSuitVault
+#   category: Uniform
+#   cost: 2
+#   exclusive: true
+#   items:
+#     - N14ClothingUniformJumpsuitBlueSuit
+#   requirements:
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: Overseer
+#       min: 3000  # 50 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutUniform
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - Overseer
 
-- type: loadout
-  id: N14LoadoutUniformJumpsuitPreWarLumberjackVault
-  category: Uniform
-  cost: 2
-  exclusive: true
-  requirements:
-    - !type:CharacterDepartmentTimeRequirement
-      department: Vault 
-      min: 1500  # 25 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutUniform
-    - !type:CharacterJobRequirement
-      jobs:
-        - VaultDweller
-  items:
-  - N14ClothingUniformJumpsuitPreWarLumberjack
+# - type: loadout
+#   id: N14LoadoutUniformJumpsuitPreWarLumberjackVault
+#   category: Uniform
+#   cost: 2
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterDepartmentTimeRequirement
+#       department: Vault 
+#       min: 1500  # 25 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutUniform
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - VaultDweller
+#   items:
+#   - N14ClothingUniformJumpsuitPreWarLumberjack
 
-- type: loadout
-  id: ClothingUniformJumpsuitOliveSweaterVault
-  category: Uniform
-  cost: 2
-  exclusive: true
-  requirements:
-    - !type:CharacterDepartmentTimeRequirement
-      department: Vault 
-      min: 1500  # 25 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutUniform
-    - !type:CharacterJobRequirement
-      jobs:
-        - VaultDweller
-  items:
-  - ClothingUniformJumpsuitOliveSweater
+# - type: loadout
+#   id: ClothingUniformJumpsuitOliveSweaterVault
+#   category: Uniform
+#   cost: 2
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterDepartmentTimeRequirement
+#       department: Vault 
+#       min: 1500  # 25 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutUniform
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - VaultDweller
+#   items:
+#   - ClothingUniformJumpsuitOliveSweater

@@ -85,3 +85,17 @@
 # Eyes
 
 # Other
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatHoodScribeTabard
+  category: FactionMajorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+  items:
+    - N14ClothingHeadHatHoodScribeTabard

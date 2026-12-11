@@ -3,3 +3,319 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Animal / Scarves / Other
 
+# Animal
+- type: loadout
+  id: NWClothingMaskBat
+  category: AnimalMasks
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingMaskBat
+
+- type: loadout
+  id: NWClothingMaskBear
+  category: AnimalMasks
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingMaskBear
+
+- type: loadout
+  id: NWClothingMaskFox
+  category: AnimalMasks
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingMaskFox
+
+- type: loadout
+  id: NWClothingMaskBee
+  category: AnimalMasks
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingMaskBee
+
+- type: loadout
+  id: NWClothingMaskJackal
+  category: AnimalMasks
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingMaskJackal
+
+- type: loadout
+  id: NWClothingMaskRaven
+  category: AnimalMasks
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingMaskRaven
+# Scarves
+- type: loadout
+  id: NWLoadoutUniversalMaskBlueMask
+  category: ScarvesMask
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingMaskBlueMask
+
+- type: loadout
+  id: NWLoadoutUniversalMaskBrownMask
+  category: ScarvesMask
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingMaskBrownMask
+
+- type: loadout
+  id: NWLoadoutUniversalMaskGreenMask
+  category: ScarvesMask
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingMaskGreenMask
+
+- type: loadout
+  id: NWLoadoutUniversalMaskOrangeMask
+  category: ScarvesMask
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingMaskOrangeMask
+
+- type: loadout
+  id: NWLoadoutUniversalMaskPatriotMask
+  category: ScarvesMask
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingMaskPatriotMask
+
+- type: loadout
+  id: NWLoadoutUniversalMaskRedMask
+  category: ScarvesMask
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingMaskRedMask
+# Other
+
+- type: loadout
+  id: NWLoadoutUniversalMaskBlackBalaclava
+  category: OtherMask
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingMaskBlackBalaclava
+
+- type: loadout
+  id: NWClothingMaskWhiteBalaclava
+  category: OtherMask
+  cost: 0
+  customColorTint: true
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingMaskWhiteBalaclava
+
+- type: loadout
+  id: NWClothingMaskBreather
+  category: OtherMask
+  cost: 3
+  customColorTint: true
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingMaskBreather
+
+- type: loadout
+  id: NWLoadoutMaskSterile
+  category: OtherMask
+  cost: 3
+  exclusive: true
+  customColorTint: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+  items:
+    - ClothingMaskSterile
+
+- type: loadout
+  id: NWLoadoutMaskMuzzle
+  category: OtherMask
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+  items:
+    - ClothingMaskMuzzle
+
+- type: loadout
+  id: NWLoadoutMaskGas
+  category: OtherMask
+  cost: 3
+  exclusive: true
+  canBeHeirloom: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+  items:
+    - ClothingMaskGas
+
+- type: loadout
+  id: NWLoadoutMaskBandWhite
+  category: OtherMask
+  cost: 1
+  exclusive: true
+  customColorTint: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+  items:
+    - ClothingMaskBandWhite
+
+- type: loadout
+  id: NWLoadoutMaskBandSkull
+  category: OtherMask
+  cost: 1
+  exclusive: true
+  canBeHeirloom: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+  items:
+    - ClothingMaskBandSkull
+
+- type: loadout
+  id: NWLoadoutMaskNeckGaiterWhite
+  category: OtherMask
+  cost: 2
+  exclusive: true
+  customColorTint: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+  items:
+    - ClothingMaskNeckGaiterWhite

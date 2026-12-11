@@ -5,5 +5,19 @@
       id: NWLoadoutSquireWebbingBlack
     - type: loadout
       id: NWLoadoutSquireWebbingBrown
+    - type: loadout
+      id: NWLoadoutBeltNCRHarness
+    - type: loadout
+      id: NWLoadoutBeltNCRPouches
+    - type: loadout
+      id: NWLoadoutBeltNCRBandolier
+    - type: loadout
+      id: NWLoadoutClothingBeltMilitary
+    - type: loadout
+      id: NWClothingBeltRevolver
+    - type: loadout
+      id: NWLoadoutClothingBeltMountie
+    - type: loadout
+      id: NWLoadoutBeltUtility
 
 

@@ -1,0 +1,175 @@
+# Mask
+# All items in this section are restricted to the NCR Rangers
+# Items may provide additional protection or serve a cosmetic purpose.
+# Animal / Scarves / Other
+
+# Animal
+
+# Scarves
+
+- type: loadout
+  id: NWLoadoutNCRmaskDesert
+  category: FactionMajorMask
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+  items:
+    - N14ClothingMaskDesertMask
+
+# Other
+- type: loadout
+  id: NWLoadoutClothingHatSaltRunnerMask
+  category: FactionMajorMask
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+        - NCRFieldRanger # Purely cosmetic, identical to field ranger mask
+    - !type:CharacterDepartmentTimeRequirement
+      department: Rangers
+      min: 72000 # 1200 minutes
+  items:
+    - N14ClothingHatSaltRunnerMask
+
+- type: loadout
+  id: NWLoadoutClothingHatTheDevoutMask
+  category: FactionMajorMask
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+        - NCRFieldRanger # Purely cosmetic, identical to field ranger mask
+    - !type:CharacterDepartmentTimeRequirement
+      department: Rangers
+      min: 46800 # 780 minutes
+  items:
+    - N14ClothingHatTheDevoutMask
+
+- type: loadout
+  id: NWLoadoutClothingMaskWeatheredGasMask
+  category: FactionMajorMask
+  cost: 5
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - ClothingMaskGasRangerWeathered
+
+- type: loadout
+  id: NWLoadoutClothingMaskGasRangerBroken
+  category: FactionMajorMask
+  cost: 5
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - ClothingMaskGasRangerBroken
+
+- type: loadout
+  id: NWLoadoutNCRGasMaskDesert
+  category: FactionMajorMask
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+    - !type:CharacterPlaytimeRequirement
+      tracker: NCRVeteranRanger
+      min: 216000 # 60 hours veterancy unlock "First Tour"
+  items:
+    - ClothingMaskGasRangerDesert
+
+- type: loadout
+  id: NWLoadoutNCRClothingMaskGasRangerPrice2
+  category: FactionMajorMask
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+    - !type:CharacterPlaytimeRequirement
+      tracker: NCRVeteranRanger
+      min: 72000 # 1200 minutes
+  items:
+    - ClothingMaskGasRangerPrice
+
+- type: loadout
+  id: NWLoadoutNCRClothingMaskGasRangerModif2
+  category: FactionMajorMask
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+    - !type:CharacterPlaytimeRequirement
+      tracker: NCRVeteranRanger
+      min: 72000 # 1200 minutes
+  items:
+    - ClothingMaskGasRangerModif
+
+- type: loadout
+  id: NWLoadoutNCRClothingMaskGasRanger2
+  category: FactionMajorMask
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+    - !type:CharacterPlaytimeRequirement
+      tracker: NCRVeteranRanger
+      min: 216000 # 60 hours veterancy unlock "First Tour"
+  items:
+    - ClothingMaskGasRanger
+
+- type: loadout
+  id: NWLoadoutNCRClothingMaskGasRiot2
+  category: FactionMajorMask
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutMask
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+  items:
+    - ClothingMaskGasRiot

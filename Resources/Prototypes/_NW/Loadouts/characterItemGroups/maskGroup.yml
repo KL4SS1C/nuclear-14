@@ -2,48 +2,74 @@
   id: NWLoadoutMask
   items:
     - type: loadout
-      id: ClothingMaskBat
+      id: NWLoadoutNCRMaskBalaclava
     - type: loadout
-      id: ClothingMaskBear
+      id: NWLoadoutClothingHatSaltRunnerMask
     - type: loadout
-      id: ClothingMaskBee
+      id: NWLoadoutClothingHatTheDevoutMask
     - type: loadout
-      id: ClothingMaskJackal
+      id: NWLoadoutClothingMaskWeatheredGasMask
     - type: loadout
-      id: ClothingMaskRat
+      id: NWLoadoutClothingMaskGasRangerBroken
     - type: loadout
-      id: ClothingMaskRaven
+      id: NWLoadoutNCRmaskDesert
     - type: loadout
-      id: LoadoutMaskNeckGaiterWhite
+      id: NWLoadoutNCRGasMaskDesert
     - type: loadout
-      id: LoadoutMaskBandSkull
+      id: NWLoadoutNCRClothingMaskGasRangerPrice2
     - type: loadout
-      id: LoadoutMaskBandWhite
+      id: NWLoadoutNCRClothingMaskGasRangerModif2
     - type: loadout
-      id: LoadoutMaskGas
+      id: NWLoadoutNCRClothingMaskGasRanger2
     - type: loadout
-      id: LoadoutMaskMuzzle
+      id: NWLoadoutNCRClothingMaskGasRiot2
     - type: loadout
-      id: LoadoutMaskSterile
+      id: NWLoadoutUniversalMaskBlackBalaclava
     - type: loadout
-      id: ClothingMaskWhiteBalaclava
+      id: NWLoadoutUniversalMaskBlueMask
     - type: loadout
-      id: ClothingMaskBreather
+      id: NWLoadoutUniversalMaskBrownMask
     - type: loadout
-      id: ClothingMaskGasCaptainsMask
+      id: NWLoadoutUniversalMaskGreenMask
     - type: loadout
-      id: ClothingMaskGasPointer
+      id: NWLoadoutUniversalMaskOrangeMask
     - type: loadout
-      id: ClothingMaskGasMaskHose
+      id: NWLoadoutUniversalMaskPatriotMask
     - type: loadout
-      id: N14ClothingHalfWraps
+      id: NWLoadoutUniversalMaskRedMask
     - type: loadout
-      id: N14ClothingMarksmanMask
+      id: NWClothingMaskBat
     - type: loadout
-      id: N14ClothingMasktribalWar
+      id: NWClothingMaskBat
     - type: loadout
-      id: LoadoutClothingNcrPlateMask
+      id: NWClothingMaskFox
     - type: loadout
-      id: LoadoutClothingNcrGasMask
+      id: NWClothingMaskBee
     - type: loadout
-      id: LoadoutClothingNcrAdvanceGasMask
+      id: NWClothingMaskJackal
+    - type: loadout
+      id: NWClothingMaskRaven
+    - type: loadout
+      id: NWClothingMaskWhiteBalaclava
+    - type: loadout
+      id: NWClothingMaskBreather
+    - type: loadout
+      id: NWClothingMaskGasMinerVault
+    - type: loadout
+      id: NWLoadoutMaskBoSMidwestLiner
+    - type: loadout
+      id: NWLoadoutMaskBoSMidwestLinerBlack
+    - type: loadout
+      id: NWLoadoutMaskBoSMidwestLinerElite
+    - type: loadout
+      id: NWLoadoutMaskSterile
+    - type: loadout
+      id: NWLoadoutMaskMuzzle
+    - type: loadout
+      id: NWLoadoutMaskGas
+    - type: loadout
+      id: NWLoadoutMaskBandWhite
+    - type: loadout
+      id: NWLoadoutMaskBandSkull
+    - type: loadout
+      id: NWLoadoutMaskNeckGaiterWhite
