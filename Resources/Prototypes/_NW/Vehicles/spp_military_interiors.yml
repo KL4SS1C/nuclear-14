@@ -14,12 +14,15 @@
   - HideSpawnMenu
 - type: entity
   id: NWvehicleSPPCabinVehicleExitArea
-  name: exit hatch
+  name: vehicle exit hatch
+  description: Click to leave the vehicle when it is stopped.
   components:
   - type: Sprite
-    sprite: _NW/Vehicles/SPP/Interiors/spptank.rsi
-    state: hatch
-    drawdepth: LowFloors
+    sprite: _Nuclear14/Structures/Misc/laddersms13.rsi
+    state: bunker_open
+    noRot: true
+    offset: 0,0.3125
+    drawdepth: Overdoors
   - type: Clickable
   - type: InteractionOutline
   - type: NWVehicleCabinExit
@@ -40,37 +43,37 @@
   - HideSpawnMenu
 - type: entity
   id: NWvehicleSPPCabinVehicleSPPVanExteriorDoorUnique
-  name: vehicle interior panel
+  name: vehicle exit door
+  description: Click to leave the vehicle when it is stopped.
   components:
   - type: Sprite
     sprite: _NW/Vehicles/SPP/Interiors/sppvan.rsi
-    drawdepth: Walls
+    drawdepth: Overdoors
     state: exterior_door_unique
-    color: '#FFFFFF70'
   - type: Clickable
   - type: InteractionOutline
-  - type: InteractionTransparency
+  - type: NWVehicleCabinExit
   - type: NWVehicleCabinFixture
   categories:
   - HideSpawnMenu
 - type: entity
   id: NWvehicleSPPCabinVehicleSPPVanInteriorDoor
-  name: vehicle interior panel
+  name: vehicle exit door
+  description: Click to leave the vehicle when it is stopped.
   components:
   - type: Transform
     anchored: true
   - type: Sprite
     sprite: _NW/Vehicles/SPP/Interiors/sppvan.rsi
-    drawdepth: Objects
+    drawdepth: Overdoors
     layers:
     - state: interior_door
-    color: '#FFFFFF70'
   - type: Physics
     bodyType: Static
     canCollide: false
   - type: Clickable
   - type: InteractionOutline
-  - type: InteractionTransparency
+  - type: NWVehicleCabinExit
   - type: NWVehicleCabinFixture
   categories:
   - HideSpawnMenu
@@ -362,53 +365,44 @@
   - HideSpawnMenu
 - type: entity
   id: NWvehicleSPPCabinVehicleSPPAPCDoorBack
-  name: vehicle interior panel
+  name: vehicle exit door
+  description: Click to leave the vehicle when it is stopped.
   components:
   - type: Transform
     anchored: false
   - type: Sprite
     sprite: _NW/Vehicles/SPP/Interiors/sppapc.rsi
-    drawdepth: Objects
+    drawdepth: Overdoors
     layers:
     - state: door_back
-    color: '#FFFFFF70'
   - type: Physics
     bodyType: Static
     canCollide: false
   - type: Clickable
   - type: InteractionOutline
-  - type: InteractionTransparency
+  - type: NWVehicleCabinExit
   - type: NWVehicleCabinFixture
   categories:
   - HideSpawnMenu
 - type: entity
   id: NWvehicleSPPCabinVehicleSPPAPCDoorFront
-  name: vehicle interior panel
+  name: vehicle exit door
+  description: Click to leave the vehicle when it is stopped.
   components:
   - type: Sprite
     sprite: _NW/Vehicles/SPP/Interiors/sppapc.rsi
     drawdepth: Overdoors
     state: door_front
-    color: '#FFFFFF70'
   - type: Physics
     bodyType: Static
-    canCollide: true
+    canCollide: false
   - type: Fixtures
-    fixtures:
-      fix1:
-        shape: !type:PhysShapeAabb
-          bounds: -0.49,-0.49,0.49,0.49
-        density: 20000
-        hard: true
-        mask:
-        - FullTileMask
-        layer:
-        - WallLayer
+    fixtures: {}
   - type: Occluder
     enabled: false
   - type: Clickable
   - type: InteractionOutline
-  - type: InteractionTransparency
+  - type: NWVehicleCabinExit
   - type: NWVehicleCabinFixture
   categories:
   - HideSpawnMenu
