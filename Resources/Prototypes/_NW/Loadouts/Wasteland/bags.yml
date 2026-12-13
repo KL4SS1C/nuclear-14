@@ -2,7 +2,8 @@
 # Bags and carrying equipment intended for Wastelanders or factions that aren't an official faction yet.
 # Items may provide additional storage or serve a cosmetic purpose.
 # Backpacks / Duffel Bags / Satchels / Other
-# Backpacks
+
+# MARK: Backpacks
 - type: loadout
   id: NWClothingBackpackTrekker
   category: Backpacks
@@ -118,8 +119,7 @@
   functions:
   - !type:LoadoutFiledStorage
 
-# Duffel Bags
-
+# MARK: Duffel Bags
 - type: loadout
   id: NWClothingBackpackDuffel
   category: DuffelBags
@@ -212,8 +212,7 @@
   functions:
   - !type:LoadoutFiledStorage
 
-# Satchels
-
+# MARK: Satchels
 - type: loadout
   id: NWClothingBackpackSatchelTrekker
   category: Satchels
@@ -351,4 +350,5 @@
     - M14MarchingSatchel
   functions:
   - !type:LoadoutFiledStorage
-# Other
+
+# MARK: Other

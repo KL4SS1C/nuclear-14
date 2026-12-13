@@ -2,9 +2,10 @@
 # All items in this section are restricted to the Caesar's Legion
 # Items may provide additional protection or serve a cosmetic purpose.
 # Dresses / Jumpsuits / Suits / Other
-# Dresses
 
-# Jumpsuits
+# MARK: Dresses
+
+# MARK: Jumpsuits
 
 - type: loadout
   id: NWLoadoutUniformJumpsuitLegionnaireOther
@@ -35,6 +36,6 @@
   items:
     - N14ClothingUniformJumpsuitLegionnaireOther
 
-# Suits
+# MARK: Suits
 
-# Other
+# MARK: Other

@@ -3,15 +3,13 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Dresses / Jumpsuits / Suits / Other
 
-# Dresses
+# MARK: Dresses
 
 - type: loadout
   id: NWLoadoutUniformJumpskirtTribal
   category: FactionMinorUniform
   cost: 0
   exclusive: true
-  items:
-    - N14ClothingUniformJumpskirtTribal
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -19,15 +17,15 @@
       departments:
         - Wastelander
         - Tribe
-# Jumpsuits
+  items:
+    - N14ClothingUniformJumpskirtTribal
+# MARK: Jumpsuits
 
 - type: loadout
   id: NWLoadoutUniformJumpsuitTribal
   category: FactionMinorUniform
   cost: 0
   exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitTribal
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -35,14 +33,14 @@
       departments:
         - Tribe
         - Wastelander
+  items:
+    - N14ClothingUniformJumpsuitTribal
 
 - type: loadout
   id: NWLoadoutUniformJumpsuitWarriorTribal
   category: FactionMinorUniform
   cost: 0
   exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitWarriorTribal
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -50,14 +48,14 @@
       departments:
         - Tribe
         - Wastelander
+  items:
+    - N14ClothingUniformJumpsuitWarriorTribal
 
 - type: loadout
   id: NWClothingUniformJumpsuitdrylanderTribal
   category: FactionMinorUniform
   cost: 0
   exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitdrylanderTribal
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -65,18 +63,17 @@
       departments:
         - Tribe
         - Wastelander
+  items:
+    - N14ClothingUniformJumpsuitdrylanderTribal
 
-# Suits
+# MARK: Suits
 
-# Other
-
+# MARK: Other
 - type: loadout
   id: NWClothingUniformJumpsuittribalpantsm
   category: FactionMinorUniform
   cost: 0
   exclusive: true
-  items:
-    - N14ClothingUniformJumpsuittribalpantsm
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -84,14 +81,14 @@
       departments:
         - Tribe
         - Wastelander
+  items:
+    - N14ClothingUniformJumpsuittribalpantsm
 
 - type: loadout
   id: NWClothingUniformJumpsuittribalpantsf
   category: FactionMinorUniform
   cost: 0
   exclusive: true
-  items:
-    - N14ClothingUniformJumpsuittribalpantsf
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -99,14 +96,14 @@
       departments:
         - Tribe
         - Wastelander
+  items:
+    - N14ClothingUniformJumpsuittribalpantsf
 
 - type: loadout
   id: NWClothingUniformJumpsuittribalpantsnecklace
   category: FactionMinorUniform
   cost: 0
   exclusive: true
-  items:
-    - N14ClothingUniformJumpsuittribalpantsnecklace
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -114,3 +111,5 @@
       departments:
         - Tribe
         - Wastelander
+  items:
+    - N14ClothingUniformJumpsuittribalpantsnecklace

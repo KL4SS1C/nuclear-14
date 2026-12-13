@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Cloaks / Mantles / Scarves / Other
 
-# Cloaks
+# MARK: Cloaks
 - type: loadout
   id: NWLoadoutUniversalNeckCloakBrotherhoodWashington
   category: FactionMajorNeck
@@ -19,7 +19,7 @@
     - N14ClothingNeckCloakBrotherhoodWashington
 
 
-# Mantles
+# MARK: Mantles
 - type: loadout
   id: NWLoadoutUniversalNeckMantleBrotherhoodWashington
   category: FactionMajorNeck
@@ -33,6 +33,6 @@
         - BrotherhoodOfSteelLancers
   items:
     - N14ClothingNeckMantleBrotherhoodWashington
-# Scarves
+# MARK: Scarves
 
-# Other
+# MARK: Other

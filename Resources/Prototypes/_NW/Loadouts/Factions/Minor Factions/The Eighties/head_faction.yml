@@ -3,9 +3,9 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Hats / Helmets / Eyes / Other 
 
-# Hats
+# MARK: Hats
 
-# Helmets
+# MARK: Helmets
 - type: loadout
   id: NWLoadoutHeadEightiesHelmetBlue
   category: FactionMinorHead
@@ -131,6 +131,6 @@
         - EightiesRoadRash
   items:
     - MisfitsClothingHeadBikeHelmetBeige
-# Eyes
+# MARK: Eyes
 
-# Other
+# MARK: Other

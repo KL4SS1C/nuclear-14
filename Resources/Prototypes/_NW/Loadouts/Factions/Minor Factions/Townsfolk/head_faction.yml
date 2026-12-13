@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Hats / Helmets / Eyes / Other
 
-# Hats
+# MARK: Hats
 - type: loadout
   id: NWLoadoutHeadDeputy
   category: FactionMinorHead
@@ -111,8 +111,8 @@
         - Townsfolk
   items:
     - N14ClothingHeadHatVancouver
-# Helmets
+# MARK: Helmets
 
-# Eyes
+# MARK: Eyes
 
-# Other
+# MARK: Other

@@ -49,3 +49,5 @@
       id: NWClothingBackpackSatchelOld
     - type: loadout
       id: NWClothingBackpackSatchelMarching
+    - type: loadout
+      id: NWClothingBackpackRucksackEnclave

@@ -3,9 +3,9 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Dresses / Jumpsuits / Suits / Other
 
-# Dresses
+# MARK: Dresses
 
-# Jumpsuits
+# MARK: Jumpsuits
 - type: loadout
   id: NWLoadoutUniversalMPUniformNCRDesert
   category: FactionMajorUniform
@@ -32,8 +32,6 @@
   items:
     - N14ClothingMPUniformNCRSnow
 
+# MARK: Suits
 
-
-# Suits
-
-# Other
+# MARK: Other

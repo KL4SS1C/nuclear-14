@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Hats / Helmets / Eyes / Other
 
-# Hats
+#  MARK: Hats
 - type: loadout
   id: NWLoadoutHeadHeadMarlowHat
   category: Hats
@@ -264,7 +264,7 @@
   items:
     - N14ClothingHeadHatCowboyBrown
 
-# Helmets
+# MARK: Helmets
 - type: loadout
   id: NWLoadoutHeadHeadAHPhelmet
   category: Helmets
@@ -445,8 +445,7 @@
   items:
     - N14ClothingHeadHatChineseHelmetMk2
 
-# Eyes
-
+# MARK: Eyes
 - type: loadout
   id: NWLoadoutEyesPilotGoggles
   category: Eyes
@@ -559,8 +558,7 @@
   items:
     - ClothingEyesGlassesChemist
 
-# Other
-
+# MARK: Other
 - type: loadout
   id: NWLoadoutHeadAntlerSkull
   category: OtherHead

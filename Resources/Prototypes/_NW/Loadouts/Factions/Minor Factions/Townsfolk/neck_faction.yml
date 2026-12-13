@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Cloaks / Mantles / Scarves / Other
 
-# Cloaks
+# MARK: Cloaks
 
 - type: loadout
   id: NWLoadoutUniversalNeckTownGuardCloak
@@ -18,7 +18,7 @@
   items:
     - N14ClothingNeckTownGuardCloak
 
-# Mantles
+# MARK: Mantles
 
 - type: loadout
   id: NWLoadoutNeckTownGuardMantle
@@ -41,6 +41,6 @@
   items:
     - N14ClothingNeckTownGuardMantle
 
-# Scarves
+# MARK: Scarves
 
-# Other
+# MARK: Other

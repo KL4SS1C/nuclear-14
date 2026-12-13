@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Cloaks / Mantles / Scarves / Other
 
-# Cloaks
+# MARK: Cloaks
 - type: loadout
   id: NWLoadoutOuterCloakWesternPoncho
   category: Cloaks
@@ -101,27 +101,9 @@
   items:
      - N14ClothingNeckTribalCloakBr
 
+# MARK: Mantles
 
-# Mantles
-
-- type: loadout
-  id: NWLoadoutUniversalNeckMantleLeather
-  category: Mantles
-  cost: 0
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: NWLoadoutNeck
-    - !type:CharacterJobRequirement
-      inverted: true
-      jobs:
-        - BoSMidSerf
-        - CaesarLegionSlave
-        - NCRPrisoner
-  items:
-    - N14ClothingNeckMantleLeather
-
-# Scarves
-
+# MARK: Scarves
 - type: loadout
   id: NWLoadoutNeckDesertScarf
   category: ScarvesNeck
@@ -353,8 +335,7 @@
   items:
      - ClothingNeckScarfStripedLightBlue
 
-# Other
-
+#  MARK: Other
 - type: loadout
   id: NWLoadoutUniversalNeckShawl
   category: OtherNeck
@@ -399,3 +380,19 @@
     - Tribe
   items:
      - ClothingNeckCrucifixColor
+
+- type: loadout
+  id: NWLoadoutUniversalNeckMantleLeather
+  category: OtherNeck
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingNeckMantleLeather

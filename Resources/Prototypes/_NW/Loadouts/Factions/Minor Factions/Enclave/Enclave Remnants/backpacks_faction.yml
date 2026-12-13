@@ -1,3 +1,9 @@
+# Bags
+# All items in this section are restricted to the Enclave Remnants
+# Items may provide additional storage or serve a cosmetic purpose.
+# Backpacks / Duffel Bags / Satchels / Other
+
+# MARK: Backpacks
 - type: loadout
   id: NWClothingBackpackRucksackEnclave
   category: Backpacks
@@ -10,8 +16,14 @@
       jobs:
         - EnclaveRemnant
     - !type:CharacterItemGroupRequirement
-      group: N14LodaoutBags
+      group: NWLoadoutBags
   items:
     - NWClothingBackpackRucksackEnclave
   functions:
   - !type:LoadoutFiledStorage
+
+# MARK: Duffel Bags
+
+# MARK: Satchels
+
+# MARK: Other

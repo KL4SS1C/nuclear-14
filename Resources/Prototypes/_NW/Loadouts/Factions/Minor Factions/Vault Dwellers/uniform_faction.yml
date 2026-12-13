@@ -3,9 +3,9 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Dresses / Jumpsuits / Suits / Other
 
-# Dresses
+# MARK: Dresses
 
-# Jumpsuits
+# MARK: Jumpsuits
 - type: loadout
   id: NWLoadoutUniversalUniformJumpsuitVault
   category: FactionMinorUniform
@@ -118,7 +118,7 @@
   items:
   - ClothingUniformJumpsuitOliveSweater
 
-# Suits
+# MARK: Suits
 - type: loadout # This is for Vault Security players that want to act like an detective of sort.
   id: NWLoadoutUniformJumpsuitDetectiveAltVault
   category: FactionMinorUniform
@@ -172,4 +172,4 @@
     - N14ClothingUniformJumpsuitBlueSuit
 
 
-# Other
+# MARK: Other

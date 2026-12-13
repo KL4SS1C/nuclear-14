@@ -3,9 +3,9 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Dresses / Jumpsuits / Suits / Other
 
-# Dresses
+# MARK: Dresses
 
-# Jumpsuits
+# MARK: Jumpsuits
 
 - type: loadout
   id: NWLoadoutNCRuniformV1
@@ -168,7 +168,7 @@
   items:
     - N14ClothingUniformRangerPatrol
 
-# Suits
+# MARK: Suits
 
-# Other
+# MARK: Other
 

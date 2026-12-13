@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Armor / Coats  / Other 
 
-# Armor
+# MARK: Armor
 - type: loadout
   id: NWLoadoutLegionPrincipes
   category: FactionMajorOuter
@@ -55,6 +55,6 @@
   items:
     - MisfitsExplorerAssasin
 
-# Coats
+# MARK: Coats
 
-# Other
+# MARK: Other

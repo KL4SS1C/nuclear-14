@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Armor / Coats / Other
 
-# Armor
+# MARK: Armor
 - type: loadout
   id: NWLoadoutNCRRangerFoxArmor
   category: FactionMajorOuter
@@ -195,6 +195,6 @@
       min: 46800 # 780 minutes
   items:
     - N14ClothingOuterTheDevoutVetRangerRiotArmor
-# Coats
+# MARK: Coats
 
-# Other
+# MARK: Other

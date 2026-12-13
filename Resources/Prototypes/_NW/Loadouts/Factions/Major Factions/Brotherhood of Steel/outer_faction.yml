@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Armor / Coats / Other
 
-# Armor
+# MARK: Armor
 - type: loadout
   id: NWLoadoutBoS509ElderT51BC
   category: FactionMajorOuter
@@ -69,6 +69,6 @@
   items:
     - N14ClothingOuterPowerArmorMidwestSilver
 
-# Coats
+# MARK: Coats
 
-# Other
+# MARK: Other

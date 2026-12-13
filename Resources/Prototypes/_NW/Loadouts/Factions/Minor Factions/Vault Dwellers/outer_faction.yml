@@ -3,9 +3,9 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Armor / Coats / Other
 
-# Armor
+# MARK: Armor
 
-# Coats
+# MARK: Coats
 - type: loadout 
   id: NWClothingOuterCoatInspector
   category: FactionMinorOuter
@@ -71,9 +71,7 @@
   items:
    - ClothingOuterCoatJensen
 
-
-# Other
-
+# MARK: Other
 - type: loadout # I'd like to see a biker gang or something in the Vault, so this is for that.
   id: NWLoadoutOuterCoatLeatherJacketVault
   category: FactionMinorOuter

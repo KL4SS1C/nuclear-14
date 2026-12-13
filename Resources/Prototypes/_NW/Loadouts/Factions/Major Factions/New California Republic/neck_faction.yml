@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Cloaks / Mantles / Scarves / Other
 
-# Cloaks
+# MARK: Cloaks
 - type: loadout
   id: NWLoadoutNeckCloakNCR
   category: FactionMajorNeck
@@ -118,7 +118,7 @@
   items:
     - N14ClothingNeckCloakNCRWoods
 
-# Mantles
+# MARK: Mantles
 - type: loadout
   id: NWLoadoutNeckNCRMantleQM
   category: FactionMajorNeck
@@ -152,6 +152,6 @@
         - NCRMajor
   items:
     - N14ClothingNeckMantleNCR
-# Scarves
+# MARK: Scarves
 
-# Other
+# MARK: Other

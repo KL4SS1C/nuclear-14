@@ -3,11 +3,11 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Animal / Scarves / Other
 
-# Animal
+# MARK: Animal
 
-# Scarves
+# MARK: Scarves
 
-# Other
+# MARK: Other
 - type: loadout
   id: NWLoadoutNCRMaskBalaclava
   category: FactionMajorMask

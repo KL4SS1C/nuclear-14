@@ -3,8 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Armor / Coats / Other
 
-# Armor
-
+# MARK: Armor
 - type: loadout
   id: NWLoadoutClothingOuterNCRVeteranArmorDesert
   category: FactionMajorOuter
@@ -71,7 +70,7 @@
   items:
   - N14ClothingOuterNCRCombatVeteranArmorDesert
 
-# Coats
+# MARK: Coats
 - type: loadout
   id: NWLoadoutUniversalOuterNCRCorrectional
   category: FactionMajorOuter
@@ -85,8 +84,7 @@
   items:
     - N14ClothingOuterNCRCorrectional
 
-# Other
-
+# MARK: Other
 - type: loadout
   id: NWLoadoutUniversalOuterNCRDressJacket
   category: FactionMajorOuter

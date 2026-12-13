@@ -3,17 +3,15 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Dresses / Jumpsuits / Suits / Other
 
-# Dresses
+# MARK: Dresses
 
-# Jumpsuits
+# MARK: Jumpsuits
 
 - type: loadout
   id: NWLoadoutUniformJumpsuitFollowers
   category: FactionMinorUniform
   cost: 0
   exclusive: true
-  items:
-    - N14ClothingUniformJumpsuitFollowers
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -22,7 +20,8 @@
         - Wastelander
         - Townsfolk
        # - Followers
+  items:
+    - N14ClothingUniformJumpsuitFollowers
+# MARK: Suits
 
-# Suits
-
-# Other
+# MARK: Other

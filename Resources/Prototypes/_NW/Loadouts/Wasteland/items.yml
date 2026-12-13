@@ -3,7 +3,7 @@
 # Includes consumables, spraypaints, instruments, and miscellaneous utilities.
 # Consumables / Chems / Cigarettes / Instruments / Lighters / Spraypaints / Pins / Belts /Other
 
-# Consumables
+#  MARK: Consumables
 - type: loadout
   id: NWLoadoutItemCanteen
   category: Consumables
@@ -41,7 +41,7 @@
   items:
   - N14ReagentContainerOliveoil
 
-# Chems
+# MARK: Chems
 - type: loadout
   id: NWLoadoutJet
   category: Chems
@@ -91,8 +91,7 @@
   items:
     - N14Stimpak
 
-# Cigarettes
-
+# MARK: Cigarettes
 - type: loadout
   id: NWLoadoutItemCigsSalem
   category: Smoking
@@ -174,8 +173,7 @@
   items:
   - N14CigarettePackLuckyStrike
 
-# Instruments
-
+# MARK: Instruments
 - type: loadout
   id: NWInstrumentBanjo
   category: Instruments
@@ -306,8 +304,7 @@
   items:
     - N14InstrumentRockGuitar
 
-# Lighters
-
+# MARK: Lighters
 - type: loadout
   id: NWLoadoutItemLighter
   category: Smoking
@@ -358,8 +355,7 @@
   items:
   - FlippoEngravedLighter
 
-# Spraypaints
-
+# MARK: Spraypaints
 - type: loadout
   id: NWLoadoutSprayPaintBlue
   category: Spraypaints
@@ -416,9 +412,9 @@
   items:
     - SprayPaintDesertTan
 
-# Pins
+# MARK: Pins
 
-# Belts
+# MARK: Belts
 - type: loadout
   id: NWLoadoutBeltUtility
   category: Belts
@@ -436,7 +432,8 @@
       - NCRPrisoner
   items:
     - N14ClothingBeltUtilityFilled
-# Other
+
+# MARK: Other
 - type: loadout
   id: NWd6Dice
   category: OtherItems
@@ -465,3 +462,16 @@
     - Vault
   items:
      - GeigerCounter
+
+- type: loadout
+  id: NWCane
+  category: OtherItems
+  cost: 4
+  requirements:
+   - !type:CharacterDepartmentRequirement
+    inverted: true
+    departments:
+    - CaesarLegion
+    - Vault
+  items:
+     - Cane

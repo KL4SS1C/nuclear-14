@@ -3,10 +3,9 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Animal / Scarves / Other
 
-# Animal
+# MARK: Animal
 
-# Scarves
-
+# MARK: Scarves
 - type: loadout
   id: NWLoadoutNCRmaskDesert
   category: FactionMajorMask
@@ -21,7 +20,7 @@
   items:
     - N14ClothingMaskDesertMask
 
-# Other
+# MARK: Other
 - type: loadout
   id: NWLoadoutClothingHatSaltRunnerMask
   category: FactionMajorMask
@@ -160,16 +159,3 @@
   items:
     - ClothingMaskGasRanger
 
-- type: loadout
-  id: NWLoadoutNCRClothingMaskGasRiot2
-  category: FactionMajorMask
-  cost: 2
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: NWLoadoutMask
-    - !type:CharacterJobRequirement
-      jobs:
-        - NCRVeteranRanger
-  items:
-    - ClothingMaskGasRiot

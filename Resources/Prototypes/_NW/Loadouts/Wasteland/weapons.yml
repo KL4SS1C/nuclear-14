@@ -3,7 +3,7 @@
 # Includes firearms, ammunition, and melee weapons. 
 # Ammunition / Melee / Pistols / Rifles / Shotguns / SMGs / Other
 
-# Ammunition
+# MARK: Ammunition
 - type: loadout
   id: NWSpeedLoader9
   category: Ammunition
@@ -512,8 +512,7 @@
   items:
     - MagazineBox308
 
-# Melee
-
+# MARK: Melee
 - type: loadout
   id: NWKitchenKnife
   category: Melee
@@ -724,8 +723,7 @@
   items:
     - ThrowingBrick
 
-# Pistols
-
+# MARK: Pistols
 - type: loadout
   id: NWWeaponPistol22lr
   category: Pistols
@@ -966,8 +964,7 @@
   items:
     - N14WeaponLaserRevolver
 
-# Rifles
-
+# MARK: Rifles
 - type: loadout
   id: NWWeaponRifle556R91
   category: Rifles
@@ -1401,7 +1398,8 @@
       - NCRPrisoner
   items:
     - N14WeaponLaserRifleMakeshift
-# Shotguns
+
+# MARK: Shotguns
 - type: loadout
   id: NWWeaponShotgunDoubleBarrel
   category: Shotguns
@@ -1611,8 +1609,7 @@
   items:
     - N14WeaponShotgunCanadian
 
-# SMGs
-
+# MARK: SMGs
 - type: loadout
   id: NWWeaponSMG9mm
   category: SMGs

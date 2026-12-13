@@ -3,8 +3,7 @@
 # Items may provide additional storage or serve a cosmetic purpose.
 # Backpacks / Duffel Bags / Satchels / Other
 
-# Backpacks
-
+# MARK: Backpacks
 - type: loadout
   id: NWLoadoutLegionBackpackCapeRed
   category: Backpacks
@@ -57,8 +56,8 @@
   functions:
   - !type:LoadoutFiledStorage
 
-# Duffel Bags
+# MARK: Duffel Bags
 
-# Satchels
+# MARK: Satchels
 
-# Other
+# MARK: Other

@@ -3,9 +3,9 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Armor / Coats / Other
 
-# Armor
+# MARK: Armor
 
-# Coats
+# MARK: Coats
 - type: loadout
   id: NWClothingOuterTownCoat
   category: FactionMinorOuter
@@ -49,5 +49,5 @@
       - NCRPrisoner
   items:
     - N14ClothingOuterTownMediumCoat
-# Other
+# MARK: Other
 

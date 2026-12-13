@@ -3,9 +3,9 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Armor / Coats / Other
 
-# Armor
+# MARK: Armor
 
-# Coats
+# MARK: Coats
 - type: loadout
   id: NWClothingOuterCoatFollowerLab
   category: FactionMinorOuter
@@ -88,5 +88,5 @@
   items:
     - MisfitsClothingOuterFollowersResponderDuster
 
-# Other
+# MARK: Other
 

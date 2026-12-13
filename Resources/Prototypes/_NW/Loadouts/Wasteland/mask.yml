@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Animal / Scarves / Other
 
-# Animal
+# MARK: Animal
 - type: loadout
   id: NWClothingMaskBat
   category: AnimalMasks
@@ -99,7 +99,8 @@
       - NCRPrisoner
   items:
     - ClothingMaskRaven
-# Scarves
+
+# MARK: Scarves
 - type: loadout
   id: NWLoadoutUniversalMaskBlueMask
   category: ScarvesMask
@@ -195,8 +196,8 @@
         - NCRPrisoner
   items:
     - N14ClothingMaskRedMask
-# Other
 
+# MARK: Other
 - type: loadout
   id: NWLoadoutUniversalMaskBlackBalaclava
   category: OtherMask

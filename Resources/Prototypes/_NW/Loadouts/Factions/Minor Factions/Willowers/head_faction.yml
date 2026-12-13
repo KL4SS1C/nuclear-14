@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Hats / Helmets / Eyes / Other
 
-# Hats
+# MARK: Hats
 - type: loadout
   id: NWClothingTribalShamanHat
   category: FactionMinorHead
@@ -19,11 +19,11 @@
     - N14ClothingTribalShamanHat
 
 
-# Helmets
+# MARK: Helmets
 
-# Eyes
+# MARK: Eyes
 
-# Other
+# MARK: Other
 - type: loadout
   id: NWClothingDrylanderGoggles
   category: FactionMinorHead

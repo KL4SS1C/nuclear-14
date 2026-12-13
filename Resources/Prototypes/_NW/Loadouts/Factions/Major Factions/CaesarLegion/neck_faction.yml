@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Cloaks / Mantles / Scarves / Other
 
-# Cloaks
+# MARK: Cloaks
 
 - type: loadout
   id: NWLoadoutLegionCloakBlack
@@ -101,12 +101,11 @@
   items:
     - N14ClothingNeckCloakLegionRed
 
-# Mantles
+# MARK: Mantles
 
-# Scarves
+# MARK: Scarves
 
-# Other
-
+# MARK: Other
 - type: loadout
   id: NWLoadoutNeckLegionForgemaster
   category: FactionMajorNeck

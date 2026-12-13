@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Hats / Helmets / Eyes / Other
 
-# Hats
+# MARK: Hats
 - type: loadout
   id: NWLoadoutHeadNCRSidecap
   category: FactionMajorHead
@@ -240,9 +240,9 @@
   items:
     - N14ClothingHeadHatNCRStetson
 
-# Helmets
+# MARK: Helmets
 
-# Eyes
+# MARK: Eyes
 - type: loadout
   id: NWLoadoutClothingEyesGlassesGoggles
   category: FactionMajorHead
@@ -308,4 +308,4 @@
   items:
     - N14ClothingEyesNCRGoggles
 
-# Other
+# MARK: Other

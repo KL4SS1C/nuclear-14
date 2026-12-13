@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Hats / Helmets / Eyes / Other
 
-# Hats
+# MARK: Hats
 
 - type: loadout
   id: NWVaultClothingHeadHatFlatBlack
@@ -81,9 +81,9 @@
       - VaultEngineer
   items:
     - M14ClothingHeadHatVaultCap
-# Helmets
+# MARK: Helmets
 
-# Eyes
+# MARK: Eyes
 
 - type: loadout
   id: NWClothingEyesGlassesHipsterVault

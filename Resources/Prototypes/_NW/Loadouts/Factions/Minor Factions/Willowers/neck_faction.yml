@@ -3,7 +3,7 @@
 # Items may provide additional protection or serve a cosmetic purpose.
 # Cloaks / Mantles / Scarves / Other
 
-# Cloaks
+# MARK: Cloaks
 - type: loadout
   id: NWLoadoutNeckCloakTribal
   category: FactionMinorNeck
@@ -59,8 +59,8 @@
         - Tribe
   items:
     - N14ClothingNeckTribalCloakBr
-# Mantles
+# MARK: Mantles
 
-# Scarves
+# MARK: Scarves
 
-# Other
+# MARK: Other

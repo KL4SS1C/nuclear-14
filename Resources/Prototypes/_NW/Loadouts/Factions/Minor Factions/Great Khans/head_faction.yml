@@ -5,7 +5,7 @@
 
 # Hats
 
-# Helmets
+# MARK: Helmets
 
 - type: loadout
   id: NWLoadoutHeadKhanHelmet
@@ -49,6 +49,6 @@
   items:
     - MisfitsClothingHeadKhanFullHelmet
 
-# Eyes
+# MARK: Eyes
 
-# Other
+# MARK: Other
