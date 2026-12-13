@@ -1,0 +1,23 @@
+- type: characterItemGroup
+  id: NWLoadoutEyes
+  items:
+    - type: loadout
+      id: NWLoadoutEyesPilotGoggles
+    - type: loadout
+      id: NWLoadoutEyesGoggles
+    - type: loadout
+      id: NWLoadoutClothingEyesGlassesGoggles
+    - type: loadout
+      id: NWLoadoutNCRGoggles
+    - type: loadout
+      id: NWClothingEyesGlassesWelding
+    - type: loadout
+      id: NWClothingEyesSunGlasses
+    - type: loadout
+      id: NWClothingEyesGlasses
+    - type: loadout
+      id: NWLoadoutEyesEyepatch
+    - type: loadout
+      id: NWClothingEyesGlassesChemist
+    - type: loadout
+      id: NWClothingEyesGlassesHipsterVault

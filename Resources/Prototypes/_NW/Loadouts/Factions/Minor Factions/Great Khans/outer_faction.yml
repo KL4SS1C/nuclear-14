@@ -1,0 +1,52 @@
+# Outer
+# All items in this section are restricted to the Great Khans.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats / Other
+
+# MARK: Armor
+
+# MARK: Coats
+
+- type: loadout
+  id: NWLoadoutOuterKhansBattlecoatBlack
+  category: FactionMinorOuter
+  cost: 6
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - GreatKhans
+  items:
+    -  MisfitsClothingOuterKhansBattlecoatBlack
+
+# MARK: Other
+
+- type: loadout
+  id: NWLoadoutOuterKhansJacket
+  category: FactionMinorOuter
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - GreatKhans
+  items:
+    -  MisfitsClothingOuterKhansJacket
+
+- type: loadout
+  id: NWLoadoutOuterKhansVest
+  category: FactionMinorOuter
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - GreatKhans
+  items:
+    -  MisfitsClothingOuterKhansVest

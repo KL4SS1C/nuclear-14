@@ -1,0 +1,66 @@
+# Neck
+# All items in this section are restricted to the Willowers.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Cloaks / Mantles / Scarves / Other
+
+# MARK: Cloaks
+- type: loadout
+  id: NWLoadoutNeckCloakTribal
+  category: FactionMinorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - Tribal
+        - TribalFarmer
+        - TribalShaman
+        - TribalElder
+  items:
+    - N14ClothingNeckCloakTribal
+
+- type: loadout
+  id: NWLoadoutUniversalNeckCloakYaoguai
+  category: FactionMinorNeck
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingNeckCloakYaoguai
+
+- type: loadout
+  id: NWLoadoutUniversalNeckTribalCloak
+  category: FactionMinorNeck
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingNeckTribalCloak
+
+- type: loadout
+  id: NWLoadoutUniversalNeckTribalCloakBr
+  category: FactionMinorNeck
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  items:
+    - N14ClothingNeckTribalCloakBr
+# MARK: Mantles
+
+# MARK: Scarves
+
+# MARK: Other

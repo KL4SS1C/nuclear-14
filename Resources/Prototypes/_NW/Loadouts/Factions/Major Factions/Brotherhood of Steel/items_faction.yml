@@ -1,0 +1,33 @@
+# Items
+# All items in this section are restricted to the Brotherhood of Steel.
+# General-purpose items for character customization, roleplay, and everyday use.
+
+# MARK: Belts
+
+- type: loadout
+  id: NWLoadoutSquireWebbingBlack
+  category: Belts
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBelts
+    - !type:CharacterJobRequirement
+      jobs:
+        - BoSMidSquire
+  items:
+    - MisfitsClothingBeltSquireWebbingBlack
+
+- type: loadout
+  id: NWLoadoutSquireWebbingBrown
+  category: Belts
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutBelts
+    - !type:CharacterJobRequirement
+      jobs:
+        - BoSMidSquire
+  items:
+    - MisfitsClothingBeltSquireWebbingBrown

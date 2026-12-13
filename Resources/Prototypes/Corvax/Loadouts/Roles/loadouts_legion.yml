@@ -1,321 +1,321 @@
-# Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
-#- type: loadout
-#  id: LoadoutLegionFrumentariiReconArmor
-#  category: Roles
-#  cost: 8
-#  exclusive: true
-#  requirements:
-#    - !type:CharacterJobRequirement
-#      jobs:
-#        - CaesarLegionFrumentarii
-#  items:
-#    - N14ClothingLegionReconArmor
-#
-# Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
-#- type: loadout
-#  id: LoadoutLegionFrumentariiReconnaissanceArmor
-#  category: Roles
-#  cost: 8
-#  exclusive: true
-#  requirements:
-#    - !type:CharacterJobRequirement
-#      jobs:
-#        - CaesarLegionFrumentarii
-#    - !type:CharacterPlaytimeRequirement
-#      tracker: CaesarLegionFrumentarii
-#      min: 36000 # 10 hours veterancy unlock
-#  items:
-#    - N14ClothingOuterLegionnaireReconnaissanceArmor
-#
-# Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
-#- type: loadout
-#  id: LoadoutLegionDeadVeteranHelmet
-#  category: Roles
-#  cost: 2
-#  exclusive: true
-#  requirements:
-#    - !type:CharacterJobRequirement
-#      jobs:
-#        - CaesarLegionDean
-#    - !type:CharacterPlaytimeRequirement
-#      tracker: CaesarLegionDean
-#      min: 216000 # 60 hours veterancy unlock
-#  items:
-#    - N14ClothingHeadHatDeanVeteranHelmet
-#
-# Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
-#- type: loadout
-#  id: LoadoutLegionDeadPrimeHelmet
-#  category: Roles
-#  cost: 2
-#  exclusive: true
-#  requirements:
-#    - !type:CharacterJobRequirement
-#      jobs:
-#        - CaesarLegionDean
-#    - !type:CharacterPlaytimeRequirement
-#      tracker: CaesarLegionDean
-#      min: 72000 # 20 hours veterancy unlock
-#  items:
-#    - N14ClothingHeadHatDeanPrimeHelmet
-#
-# Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
-#- type: loadout
-#  id: LoadoutLegionDeadRecruitHelmet
-#  category: Roles
-#  cost: 2
-#  exclusive: true
-#  requirements:
-#    - !type:CharacterJobRequirement
-#      jobs:
-#        - CaesarLegionDean
-#  items:
-#    - N14ClothingHeadHatDeanRecruitHelmet
-#
-# Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
-#- type: loadout
-#  id: LoadoutLegionDeadVeteranArmor
-#  category: Roles
-#  cost: 6
-#  exclusive: true
-#  requirements:
-#    - !type:CharacterJobRequirement
-#      jobs:
-#        - CaesarLegionDean
-#    - !type:CharacterPlaytimeRequirement
-#      tracker: CaesarLegionDean
-#      min: 216000 # 60 hours veterancy unlock
-#  items:
-#    - N14ClothingOuterDeanLegionnaireVeteranArmor
-#
-# Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
-#- type: loadout
-#  id: LoadoutLegionDeadPrimeArmor
-#  category: Roles
-#  cost: 6
-#  exclusive: true
-#  requirements:
-#    - !type:CharacterJobRequirement
-#      jobs:
-#        - CaesarLegionDean
-#    - !type:CharacterPlaytimeRequirement
-#      tracker: CaesarLegionDean
-#      min: 72000 # 20 hours veterancy unlock
-#  items:
-#    - N14ClothingOuterDeanLegionnairePrimeArmor
-#
-# Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
-#- type: loadout
-#  id: LoadoutLegionDeadRecruitArmor
-#  category: Roles
-#  cost: 6
-#  exclusive: true
-#  requirements:
-#    - !type:CharacterJobRequirement
-#      jobs:
-#        - CaesarLegionDean
-#  items:
-#    - N14ClothingOuterDeanLegionnaireRecruitArmor
-#
-- type: loadout
-  id: LoadoutLegionCloakBlack
-  category: Roles
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionCenturion
-        - CaesarLegionFrumentarii
-        - CaesarLegionDean
-        # #Misfits Change: CaesarLegionRecruit removed — Legionnaire covers entry-level.
-        - CaesarLegionLegionnaireRecruit
-        - CaesarLegionLegionnaireWarrior
-        - CaesarLegionLegionnaireVeteran
-        - CaesarLegionAuxilia
-        - CaesarLegionVexillarius
-        - CaesarLegionVeteranDecanus
-        - CaesarLegionForgemaster
-        - CaesarLegionPrimeDecanus
-        - CaesarLegionHoundmaster
-        - CaesarLegionExplorer
-        - CaesarLegionOptio
-        - CaesarLegionLegate
-    - !type:CharacterPlaytimeRequirement
-      tracker: CaesarLegionDean
-      min: 72000
-  items:
-    - N14ClothingNeckCloakLegionBlack
+# # Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
+# #- type: loadout
+# #  id: LoadoutLegionFrumentariiReconArmor
+# #  category: Roles
+# #  cost: 8
+# #  exclusive: true
+# #  requirements:
+# #    - !type:CharacterJobRequirement
+# #      jobs:
+# #        - CaesarLegionFrumentarii
+# #  items:
+# #    - N14ClothingLegionReconArmor
+# #
+# # Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
+# #- type: loadout
+# #  id: LoadoutLegionFrumentariiReconnaissanceArmor
+# #  category: Roles
+# #  cost: 8
+# #  exclusive: true
+# #  requirements:
+# #    - !type:CharacterJobRequirement
+# #      jobs:
+# #        - CaesarLegionFrumentarii
+# #    - !type:CharacterPlaytimeRequirement
+# #      tracker: CaesarLegionFrumentarii
+# #      min: 36000 # 10 hours veterancy unlock
+# #  items:
+# #    - N14ClothingOuterLegionnaireReconnaissanceArmor
+# #
+# # Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
+# #- type: loadout
+# #  id: LoadoutLegionDeadVeteranHelmet
+# #  category: Roles
+# #  cost: 2
+# #  exclusive: true
+# #  requirements:
+# #    - !type:CharacterJobRequirement
+# #      jobs:
+# #        - CaesarLegionDean
+# #    - !type:CharacterPlaytimeRequirement
+# #      tracker: CaesarLegionDean
+# #      min: 216000 # 60 hours veterancy unlock
+# #  items:
+# #    - N14ClothingHeadHatDeanVeteranHelmet
+# #
+# # Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
+# #- type: loadout
+# #  id: LoadoutLegionDeadPrimeHelmet
+# #  category: Roles
+# #  cost: 2
+# #  exclusive: true
+# #  requirements:
+# #    - !type:CharacterJobRequirement
+# #      jobs:
+# #        - CaesarLegionDean
+# #    - !type:CharacterPlaytimeRequirement
+# #      tracker: CaesarLegionDean
+# #      min: 72000 # 20 hours veterancy unlock
+# #  items:
+# #    - N14ClothingHeadHatDeanPrimeHelmet
+# #
+# # Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
+# #- type: loadout
+# #  id: LoadoutLegionDeadRecruitHelmet
+# #  category: Roles
+# #  cost: 2
+# #  exclusive: true
+# #  requirements:
+# #    - !type:CharacterJobRequirement
+# #      jobs:
+# #        - CaesarLegionDean
+# #  items:
+# #    - N14ClothingHeadHatDeanRecruitHelmet
+# #
+# # Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
+# #- type: loadout
+# #  id: LoadoutLegionDeadVeteranArmor
+# #  category: Roles
+# #  cost: 6
+# #  exclusive: true
+# #  requirements:
+# #    - !type:CharacterJobRequirement
+# #      jobs:
+# #        - CaesarLegionDean
+# #    - !type:CharacterPlaytimeRequirement
+# #      tracker: CaesarLegionDean
+# #      min: 216000 # 60 hours veterancy unlock
+# #  items:
+# #    - N14ClothingOuterDeanLegionnaireVeteranArmor
+# #
+# # Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
+# #- type: loadout
+# #  id: LoadoutLegionDeadPrimeArmor
+# #  category: Roles
+# #  cost: 6
+# #  exclusive: true
+# #  requirements:
+# #    - !type:CharacterJobRequirement
+# #      jobs:
+# #        - CaesarLegionDean
+# #    - !type:CharacterPlaytimeRequirement
+# #      tracker: CaesarLegionDean
+# #      min: 72000 # 20 hours veterancy unlock
+# #  items:
+# #    - N14ClothingOuterDeanLegionnairePrimeArmor
+# #
+# # Misfits Change - Disabled: armor/weapons removed from roundstart loadout menu
+# #- type: loadout
+# #  id: LoadoutLegionDeadRecruitArmor
+# #  category: Roles
+# #  cost: 6
+# #  exclusive: true
+# #  requirements:
+# #    - !type:CharacterJobRequirement
+# #      jobs:
+# #        - CaesarLegionDean
+# #  items:
+# #    - N14ClothingOuterDeanLegionnaireRecruitArmor
+# #
+# - type: loadout
+#   id: LoadoutLegionCloakBlack
+#   category: Roles
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionCenturion
+#         - CaesarLegionFrumentarii
+#         - CaesarLegionDean
+#         # #Misfits Change: CaesarLegionRecruit removed — Legionnaire covers entry-level.
+#         - CaesarLegionLegionnaireRecruit
+#         - CaesarLegionLegionnaireWarrior
+#         - CaesarLegionLegionnaireVeteran
+#         - CaesarLegionAuxilia
+#         - CaesarLegionVexillarius
+#         - CaesarLegionVeteranDecanus
+#         - CaesarLegionForgemaster
+#         - CaesarLegionPrimeDecanus
+#         - CaesarLegionHoundmaster
+#         - CaesarLegionExplorer
+#         - CaesarLegionOptio
+#         - CaesarLegionLegate
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: CaesarLegionDean
+#       min: 72000
+#   items:
+#     - N14ClothingNeckCloakLegionBlack
 
-- type: loadout
-  id: LoadoutNeckCloakLegionWhite
-  category: Roles
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionCenturion
-        - CaesarLegionFrumentarii
-        # #Misfits Change: CaesarLegionRecruit removed — Legionnaire covers entry-level.
-        - CaesarLegionLegionnaireRecruit
-        - CaesarLegionLegionnaireWarrior
-        - CaesarLegionLegionnaireVeteran
-        - CaesarLegionAuxilia
-        - CaesarLegionVexillarius
-        - CaesarLegionVeteranDecanus
-        - CaesarLegionPrimeDecanus
-        - CaesarLegionDean
-        - CaesarLegionForgemaster
-        - CaesarLegionHoundmaster
-        - CaesarLegionExplorer
-        - CaesarLegionOptio
-        - CaesarLegionLegate
-    - !type:CharacterPlaytimeRequirement
-      tracker: CaesarLegionFrumentarii
-      min: 72000
-  items:
-    - N14ClothingNeckCloakLegionWhite
+# - type: loadout
+#   id: LoadoutNeckCloakLegionWhite
+#   category: Roles
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionCenturion
+#         - CaesarLegionFrumentarii
+#         # #Misfits Change: CaesarLegionRecruit removed — Legionnaire covers entry-level.
+#         - CaesarLegionLegionnaireRecruit
+#         - CaesarLegionLegionnaireWarrior
+#         - CaesarLegionLegionnaireVeteran
+#         - CaesarLegionAuxilia
+#         - CaesarLegionVexillarius
+#         - CaesarLegionVeteranDecanus
+#         - CaesarLegionPrimeDecanus
+#         - CaesarLegionDean
+#         - CaesarLegionForgemaster
+#         - CaesarLegionHoundmaster
+#         - CaesarLegionExplorer
+#         - CaesarLegionOptio
+#         - CaesarLegionLegate
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: CaesarLegionFrumentarii
+#       min: 72000
+#   items:
+#     - N14ClothingNeckCloakLegionWhite
 
-- type: loadout
-  id: LoadoutNeckCloakLegionRed
-  category: Roles
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionCenturion
-        # #Misfits Change: CaesarLegionRecruit removed — Legionnaire covers entry-level.
-        - CaesarLegionLegionnaireRecruit
-        - CaesarLegionLegionnaireWarrior
-        - CaesarLegionLegionnaireVeteran
-        - CaesarLegionAuxilia
-        - CaesarLegionVexillarius
-        - CaesarLegionVeteranDecanus
-        - CaesarLegionPrimeDecanus
-        - CaesarLegionDean
-        - CaesarLegionForgemaster
-        - CaesarLegionFrumentarii
-        - CaesarLegionHoundmaster
-        - CaesarLegionExplorer
-        - CaesarLegionOptio
-        - CaesarLegionLegate
-    - !type:CharacterPlaytimeRequirement
-      tracker: CaesarLegionCenturion
-      min: 72000
-  items:
-    - N14ClothingNeckCloakLegionRed
+# - type: loadout
+#   id: LoadoutNeckCloakLegionRed
+#   category: Roles
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionCenturion
+#         # #Misfits Change: CaesarLegionRecruit removed — Legionnaire covers entry-level.
+#         - CaesarLegionLegionnaireRecruit
+#         - CaesarLegionLegionnaireWarrior
+#         - CaesarLegionLegionnaireVeteran
+#         - CaesarLegionAuxilia
+#         - CaesarLegionVexillarius
+#         - CaesarLegionVeteranDecanus
+#         - CaesarLegionPrimeDecanus
+#         - CaesarLegionDean
+#         - CaesarLegionForgemaster
+#         - CaesarLegionFrumentarii
+#         - CaesarLegionHoundmaster
+#         - CaesarLegionExplorer
+#         - CaesarLegionOptio
+#         - CaesarLegionLegate
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: CaesarLegionCenturion
+#       min: 72000
+#   items:
+#     - N14ClothingNeckCloakLegionRed
 
-- type: loadout
-  id: LoadoutLegionPrimeHeavyArmor
-  category: Outer
-  cost: 14 # EVERY. SINGLE. POINT.
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionPrimeDecanus
-    - !type:CharacterPlaytimeRequirement
-      tracker: CaesarLegionPrimeDecanus
-      min: 72000 # 20 hours
-  items:
-    - N14ClothingOuterPowerArmorLegion
+# - type: loadout
+#   id: LoadoutLegionPrimeHeavyArmor
+#   category: Outer
+#   cost: 14 # EVERY. SINGLE. POINT.
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionPrimeDecanus
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: CaesarLegionPrimeDecanus
+#       min: 72000 # 20 hours
+#   items:
+#     - N14ClothingOuterPowerArmorLegion
 
-- type: loadout
-  id: LoadoutLegionExplorerVeteranArmor
-  category: Outer
-  cost: 6
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionExplorer
-    - !type:CharacterPlaytimeRequirement
-      tracker: CaesarLegionExplorer
-      min: 180000
-  items:
-    - MisfitsExplorerAssasin
+# - type: loadout
+#   id: LoadoutLegionExplorerVeteranArmor
+#   category: Outer
+#   cost: 6
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionExplorer
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: CaesarLegionExplorer
+#       min: 180000
+#   items:
+#     - MisfitsExplorerAssasin
 
-- type: loadout
-  id: LoadoutLegionExplorerVeteranHelmet
-  category: Head
-  cost: 6
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionExplorer
-    - !type:CharacterPlaytimeRequirement
-      tracker: CaesarLegionExplorer
-      min: 30000
-  items:
-    - MisfitsExplorerAssasinHelmet
+# - type: loadout
+#   id: LoadoutLegionExplorerVeteranHelmet
+#   category: Head
+#   cost: 6
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionExplorer
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: CaesarLegionExplorer
+#       min: 30000
+#   items:
+#     - MisfitsExplorerAssasinHelmet
 
-- type: loadout
-  id: LoadoutNeckLegionForgemaster
-  category: Roles
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionAuxilia
-        - CaesarLegionForgemaster
-  items:
-    - M14ClothingNeckLegionForgemaster
+# - type: loadout
+#   id: LoadoutNeckLegionForgemaster
+#   category: Roles
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionAuxilia
+#         - CaesarLegionForgemaster
+#   items:
+#     - M14ClothingNeckLegionForgemaster
 
-- type: loadout
-  id: LoadoutNeckLegionMedicus
-  category: Roles
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionAuxilia
-        - CaesarLegionPriestessOfMars
-        - CaesarLegionAcolyteOfMars
-  items:
-    - M14ClothingNeckLegionMedicus
+# - type: loadout
+#   id: LoadoutNeckLegionMedicus
+#   category: Roles
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionAuxilia
+#         - CaesarLegionPriestessOfMars
+#         - CaesarLegionAcolyteOfMars
+#   items:
+#     - M14ClothingNeckLegionMedicus
 
-- type: loadout
-  id: LoadoutNeckLegionTreasurer
-  category: Roles
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionAuxilia
-        - CaesarLegionPriestessOfMars
-        - CaesarLegionAcolyteOfMars
-  items:
-    - M14ClothingNeckLegionTreasurer
+# - type: loadout
+#   id: LoadoutNeckLegionTreasurer
+#   category: Roles
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionAuxilia
+#         - CaesarLegionPriestessOfMars
+#         - CaesarLegionAcolyteOfMars
+#   items:
+#     - M14ClothingNeckLegionTreasurer
 
-- type: loadout
-  id: LoadoutUniformJumpsuitLegionnaireOther
-  category: Roles
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - CaesarLegionCenturion
-        # #Misfits Change: CaesarLegionRecruit removed — Legionnaire covers entry-level.
-        - CaesarLegionLegionnaireRecruit
-        - CaesarLegionLegionnaireWarrior
-        - CaesarLegionLegionnaireVeteran
-        - CaesarLegionAuxilia
-        - CaesarLegionVexillarius
-        - CaesarLegionVeteranDecanus
-        - CaesarLegionPrimeDecanus
-        - CaesarLegionDean
-        - CaesarLegionForgemaster
-        - CaesarLegionFrumentarii
-        - CaesarLegionHoundmaster
-        - CaesarLegionExplorer
-        - CaesarLegionOptio
-        - CaesarLegionLegate
-  items:
-    - N14ClothingUniformJumpsuitLegionnaireOther
+# - type: loadout
+#   id: LoadoutUniformJumpsuitLegionnaireOther
+#   category: Roles
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - CaesarLegionCenturion
+#         # #Misfits Change: CaesarLegionRecruit removed — Legionnaire covers entry-level.
+#         - CaesarLegionLegionnaireRecruit
+#         - CaesarLegionLegionnaireWarrior
+#         - CaesarLegionLegionnaireVeteran
+#         - CaesarLegionAuxilia
+#         - CaesarLegionVexillarius
+#         - CaesarLegionVeteranDecanus
+#         - CaesarLegionPrimeDecanus
+#         - CaesarLegionDean
+#         - CaesarLegionForgemaster
+#         - CaesarLegionFrumentarii
+#         - CaesarLegionHoundmaster
+#         - CaesarLegionExplorer
+#         - CaesarLegionOptio
+#         - CaesarLegionLegate
+#   items:
+#     - N14ClothingUniformJumpsuitLegionnaireOther

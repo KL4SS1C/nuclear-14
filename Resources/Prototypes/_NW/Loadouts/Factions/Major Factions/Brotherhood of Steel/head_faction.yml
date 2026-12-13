@@ -1,0 +1,101 @@
+# Head
+# All items in this section are restricted to the Brotherhood of Steel.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other
+
+# MARK: Hats
+- type: loadout
+  id: NWLoadoutHeadBrotherhoodCap
+  category: FactionMajorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - BoSInitiate
+        - BoSMidSquire
+        - BoSKnight
+        - BoSScribe
+        - BoSPaladin
+        - BoSMidKnight
+        - BoSLancerKnight
+        - BoSMidPaladin
+        - BoSWestScribe
+        - BoSMidScribe
+        - BoSHeadKnight
+        - BoSMidPaladinCommander
+        - BoSHonorGuard 
+        - BoSWestElderCommander
+  items:
+    - N14ClothingHeadHatBrotherhoodCap
+
+- type: loadout
+  id: NWLoadoutHeadBrotherhoodBeret
+  category: FactionMajorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - BoSInitiate
+        - BoSMidSquire
+        - BoSKnight
+        - BoSScribe
+        - BoSPaladin
+        - BoSMidKnight
+        - BoSMidPaladin
+        - BoSWestScribe
+        - BoSMidScribe
+        - BoSHeadKnight
+        - BoSMidPaladinCommander
+        - BoSHonorGuard 
+        - BoSWestElderCommander
+  items:
+    - N14ClothingHeadHatBrotherhoodBeret
+
+- type: loadout
+  id: NWLoadoutHeadBrotherhoodFieldCap
+  category: FactionMajorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - BoSInitiate
+        - BoSMidSquire
+        - BoSKnight
+        - BoSScribe
+        - BoSPaladin
+        - BoSMidKnight
+        - BoSLancerKnight
+        - BoSMidPaladin
+        - BoSWestScribe
+        - BoSMidScribe
+        - BoSHeadKnight
+        - BoSMidPaladinCommander
+        - BoSWestElderCommander
+  items:
+    - N14ClothingHeadHatBrotherhoodFieldCap
+
+# MARK: Helmets
+
+# MARK: Eyes
+
+# MARK: Other
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatHoodScribeTabard
+  category: FactionMajorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+  items:
+    - N14ClothingHeadHatHoodScribeTabard

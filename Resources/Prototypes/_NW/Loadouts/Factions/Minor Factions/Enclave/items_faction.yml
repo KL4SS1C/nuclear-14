@@ -1,0 +1,436 @@
+# Items
+# All items in this section are restricted to the Enclave.
+# General-purpose items for character customization, roleplay, and everyday use.
+
+# Pins
+
+# === Enlisted Ranks (EnclaveEnlisted) ===
+- type: loadout
+  id: NWLoadoutEnclavePinPrivate
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveEnlisted
+  items:
+    - ClothingNeckPinEnclavePrivate
+
+- type: loadout
+  id: NWLoadoutEnclavePinPFC
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveEnlisted
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveEnlisted
+      min: 72000 # 20 hours
+  items:
+    - ClothingNeckPinEnclavePFC
+
+- type: loadout
+  id: NWLoadoutEnclavePinSpecialist
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveEnlisted
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveEnlisted
+      min: 144000 # 40 hours
+  items:
+    - ClothingNeckPinEnclaveSpecialist
+
+# === NCO Ranks (EnclaveNCO) ===
+
+- type: loadout
+  id: NWLoadoutEnclavePinSergeant
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveNCO
+  items:
+    - ClothingNeckPinEnclaveSergeant
+
+- type: loadout
+  id: NWLoadoutEnclavePinStaffSergeant
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveNCO
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveNCO
+      min: 72000 # 20 hours
+  items:
+    - ClothingNeckPinEnclaveStaffSergeant
+
+- type: loadout
+  id: NWLoadoutEnclavePinSFC
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveNCO
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveNCO
+      min: 144000 # 40 hours
+  items:
+    - ClothingNeckPinEnclaveSFC
+
+- type: loadout
+  id: NWLoadoutEnclavePinMasterSergeant
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveNCO
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveNCO
+      min: 216000 # 60 hours
+  items:
+    - ClothingNeckPinEnclaveMasterSergeant
+
+- type: loadout
+  id: NWLoadoutEnclavePinSergeantMajor
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveNCO
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveNCO
+      min: 288000 # 80 hours
+  items:
+    - ClothingNeckPinEnclaveSergeantMajor
+
+# === Junior Officer Ranks (EnclaveJuniorOfficer) ===
+
+- type: loadout
+  id: NWLoadoutEnclavePinSecondLieutenant
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveJuniorOfficer
+        - EnclaveVertibirdPilot
+  items:
+    - ClothingNeckPinEnclaveSecondLieutenant
+
+- type: loadout
+  id: NWLoadoutEnclavePinFirstLieutenant
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveJuniorOfficer
+        - EnclaveVertibirdPilot
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveJuniorOfficer
+      min: 72000 # 20 hours
+  items:
+    - ClothingNeckPinEnclaveFirstLieutenant
+
+# === Senior Officer Ranks (EnclaveSeniorOfficer) ===
+
+- type: loadout
+  id: NWLoadoutEnclavePinCaptain
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveSeniorOfficer
+  items:
+    - ClothingNeckPinEnclaveCaptain
+
+- type: loadout
+  id: NWLoadoutEnclavePinMajor
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveSeniorOfficer
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveSeniorOfficer
+      min: 72000 # 20 hours
+  items:
+    - ClothingNeckPinEnclaveMajor
+
+# === Commander Ranks (EnclaveCommander) ===
+
+- type: loadout
+  id: NWLoadoutEnclavePinLtColonel
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveCommander
+  items:
+    - ClothingNeckPinEnclaveLtColonel
+
+- type: loadout
+  id: NWLoadoutEnclavePinColonel
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveCommander
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveCommander
+      min: 72000 # 20 hours
+  items:
+    - ClothingNeckPinEnclaveColonel
+
+- type: loadout
+  id: NWLoadoutEnclavePinGeneral
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveCommander
+    - !type:CharacterPlaytimeRequirement
+      tracker: EnclaveCommander
+      min: 144000 # 40 hours
+  items:
+    - ClothingNeckPinEnclaveGeneral
+
+# === Science Ranks ===
+
+- type: loadout
+  id: NWLoadoutEnclavePinJuniorScientist
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveJuniorScientist
+  items:
+    - ClothingNeckPinEnclaveJuniorScientist
+
+- type: loadout
+  id: NWLoadoutEnclavePinScientist
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveScientist
+  items:
+    - ClothingNeckPinEnclaveScientist
+
+- type: loadout
+  id: NWLoadoutEnclavePinHeadScientist
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveHeadScientist
+  items:
+    - ClothingNeckPinEnclaveHeadScientist
+
+# === Supermutant Ranks (SuperMutantEnclave) ===
+# Mirrors SuperMutantEnclavePins in _Misfits/Enclave/enclave_rank_pin_progressions.yml.
+
+- type: loadout
+  id: NWLoadoutEnclaveSMPinPrivate
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantEnclave
+  items:
+    - ClothingNeckPinEnclavePrivate
+
+- type: loadout
+  id: NWLoadoutEnclaveSMPinPFC
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantEnclave
+    - !type:CharacterPlaytimeRequirement
+      tracker: SuperMutantEnclave
+      min: 72000 # 20 hours
+  items:
+    - ClothingNeckPinEnclavePFC
+
+- type: loadout
+  id: NWLoadoutEnclaveSMPinSpecialist
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantEnclave
+    - !type:CharacterPlaytimeRequirement
+      tracker: SuperMutantEnclave
+      min: 144000 # 40 hours
+  items:
+    - ClothingNeckPinEnclaveSpecialist
+
+- type: loadout
+  id: NWLoadoutEnclaveSMPinSergeant
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantEnclave
+    - !type:CharacterPlaytimeRequirement
+      tracker: SuperMutantEnclave
+      min: 216000 # 60 hours
+  items:
+    - ClothingNeckPinEnclaveSergeant
+
+- type: loadout
+  id: NWLoadoutEnclaveSMPinStaffSergeant
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantEnclave
+    - !type:CharacterPlaytimeRequirement
+      tracker: SuperMutantEnclave
+      min: 288000 # 80 hours
+  items:
+    - ClothingNeckPinEnclaveStaffSergeant
+
+- type: loadout
+  id: NWLoadoutEnclaveSMPinSFC
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantEnclave
+    - !type:CharacterPlaytimeRequirement
+      tracker: SuperMutantEnclave
+      min: 360000 # 100 hours
+  items:
+    - ClothingNeckPinEnclaveSFC
+
+- type: loadout
+  id: NWLoadoutEnclaveSMPinMasterSergeant
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantEnclave
+    - !type:CharacterPlaytimeRequirement
+      tracker: SuperMutantEnclave
+      min: 432000 # 120 hours
+  items:
+    - ClothingNeckPinEnclaveMasterSergeant
+
+- type: loadout
+  id: NWLoadoutEnclaveSMPinSergeantMajor
+  category: Pins
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantEnclave
+    - !type:CharacterPlaytimeRequirement
+      tracker: SuperMutantEnclave
+      min: 504000 # 140 hours
+  items:
+    - ClothingNeckPinEnclaveSergeantMajor

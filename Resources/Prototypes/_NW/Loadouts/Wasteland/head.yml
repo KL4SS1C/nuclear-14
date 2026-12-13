@@ -1,0 +1,735 @@
+# Head
+# Headwear and eye equipment intended for Wastelanders or factions that aren't an official faction yet.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other
+
+#  MARK: Hats
+- type: loadout
+  id: NWLoadoutHeadHeadMarlowHat
+  category: Hats
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - MisfitsClothingHeadMarlowHat
+
+- type: loadout
+  id: NWLoadoutHeadHeadSchlimmHat
+  category: Hats
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - MisfitsClothingHeadSchlimmHat
+
+- type: loadout
+  id: NWLoadoutHeadWoodBoonie
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatWoodBoonie
+
+- type: loadout
+  id: NWLoadoutHeadWinterBoonie
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatWinterBoonie
+
+- type: loadout
+  id: NWLoadoutHeadDesertBoonie
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatDesertBoonie
+
+- type: loadout
+  id: NWLoadoutHeadArmyBeret
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatArmyBeret
+
+- type: loadout
+  id: NWLoadoutHeadArmyBeretAirborne
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatArmyBeretAirborne
+
+- type: loadout
+  id: NWLoadoutHeadArmyBeretSpecial
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatArmyBeretSpecial
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatChinese
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatChinese
+
+- type: loadout
+  id: NWLoadoutHeadHatTrucker
+  category: Hats
+  cost: 0 
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingHeadHatTrucker
+
+- type: loadout
+  id: NWLoadoutHeadHatBeanie
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+  items:
+    - N14ClothingHeadHatBeanie
+
+- type: loadout
+  id: NWLoadoutHeadHatBandit
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+  items:
+    - N14ClothingHeadHatBandit
+
+- type: loadout
+  id: NWClothingHeadHatCowboyGrey
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingHeadHatCowboyGrey
+
+- type: loadout
+  id: NWClothingHeadHatCowboyGreyBanded
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingHeadHatCowboyGreyBanded
+
+- type: loadout
+  id: NWClothingHeadHatCowboyBrown
+  category: Hats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingHeadHatCowboyBrown
+
+# MARK: Helmets
+- type: loadout
+  id: NWLoadoutHeadHeadAHPhelmet
+  category: Helmets
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - MisfitsClothingHeadAHPhelmet
+
+- type: loadout
+  id: NWClothingHeadHatCombatHelmet
+  category: Helmets
+  cost: 2 # Its 10% literally nothing (agreed)
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+       - BrotherhoodOfSteel
+       - BrotherhoodOfSteelLancers
+       - NCR
+       - CaesarLegion
+       - Rangers
+  items:
+    - N14ClothingHeadHatCombatHelmet
+
+- type: loadout
+  id: NWClothingHeadHatPressHelmet
+  category: Helmets
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+       - BrotherhoodOfSteel
+       - BrotherhoodOfSteelLancers
+       - NCR
+       - CaesarLegion
+       - Rangers
+  items:
+    - N14ClothingHeadHatPressHelmet
+
+- type: loadout
+  id: NWClothingHeadHatLightBaseballHelmet
+  category: Helmets
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+       - BrotherhoodOfSteel
+       - BrotherhoodOfSteelLancers
+       - NCR
+       - CaesarLegion
+       - Rangers
+  items:
+    - N14ClothingHeadHatLightBaseballHelmet
+
+- type: loadout
+  id: NWClothingHeadHatChineseHelmet
+  category: Helmets
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+      - LanguageChinese
+      - LanguageNerd
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+       - BrotherhoodOfSteel
+       - BrotherhoodOfSteelLancers
+       - NCR
+       - CaesarLegion
+       - Rangers
+  items:
+    - N14ClothingHeadHatChineseHelmet
+
+
+- type: loadout
+  id: NWClothingHeadHatPrewarMilitaryHelmet
+  category: Helmets
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+       - BrotherhoodOfSteel
+       - BrotherhoodOfSteelLancers
+       - NCR
+       - CaesarLegion
+       - Rangers
+  items:
+    - N14ClothingHeadHatPrewarMilitaryHelmet
+
+- type: loadout
+  id: NWClothingHeadHatChineseHelmetMk2
+  category: Helmets
+  cost: 3 # 
+  exclusive: true
+  requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+      - LanguageChinese
+      - LanguageNerd
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+       - BrotherhoodOfSteel
+       - BrotherhoodOfSteelLancers
+       - NCR
+       - CaesarLegion
+       - Rangers
+  items:
+    - N14ClothingHeadHatChineseHelmetMk2
+
+# MARK: Eyes
+- type: loadout
+  id: NWLoadoutEyesPilotGoggles
+  category: Eyes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingEyesGlassesPilot
+
+- type: loadout
+  id: NWLoadoutEyesGoggles
+  category: Eyes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingEyesGlassesGoggles
+
+- type: loadout
+  id: NWClothingEyesGlassesWelding
+  category: Eyes
+  cost: 2
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingEyesGlassesWelding
+
+- type: loadout
+  id: NWClothingEyesSunGlasses
+  category: Eyes
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingEyesSunGlasses
+
+- type: loadout
+  id: NWClothingEyesGlasses
+  category: Eyes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingEyesGlasses
+
+- type: loadout
+  id: NWLoadoutEyesEyepatch
+  category: Eyes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingEyesEyepatch
+
+- type: loadout 
+  id: NWClothingEyesGlassesChemist
+  category: Eyes
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingEyesGlassesChemist
+
+# MARK: Other
+- type: loadout
+  id: NWLoadoutHeadAntlerSkull
+  category: OtherHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+  items:
+    - MisfitsClothingHeadAntlerSkull
+
+- type: loadout
+  id: NWLoadoutHeadRedBandana
+  category: OtherHead
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - MisfitsClothingHeadRedBandana
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatHoodBlackRobe
+  category: OtherHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatHoodBlackRobe
+
+# - type: loadout
+#   id: NWLoadoutUniversalHeadHatHoodGhillieCloak
+#   category: OtherHead
+#   cost: 0
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: NWLoadoutHead
+#     - !type:CharacterJobRequirement
+#       inverted: true
+#       jobs:
+#         - BoSMidSerf
+#         - CaesarLegionSlave
+#         - NCRPrisoner
+#   items:
+#     - N14ClothingHeadHatHoodGhillieCloak
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatHoodLeatherCloak
+  category: OtherHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatHoodLeatherCloak
+
+- type: loadout
+  id: NWLoadoutUniversalHeadHatHoodLeatherRobe
+  category: OtherHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingHeadHatHoodLeatherRobe
+
+- type: loadout
+  id: NWLoadoutHeadHatHeadscarf
+  category: OtherHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+  items:
+    - N14ClothingHeadHatHeadscarf
+
+- type: loadout
+  id: NWLoadoutHeadHatTribalOutcastHood
+  category: OtherHead
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - NCRPrisoner
+  items:
+    - N14ClothingHeadHatTribalOutcastHood
+
+- type: loadout
+  id: NWClothingTribalMuffaloskull
+  category: OtherHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingTribalMuffaloskull
+
+- type: loadout
+  id: NWClothingTribalRadstagSkull
+  category: OtherHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingTribalRadstagSkull

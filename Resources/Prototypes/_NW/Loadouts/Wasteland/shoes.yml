@@ -1,0 +1,193 @@
+# Shoes
+# Shoeswear intended for Wastelanders or factions that aren't an official faction yet.
+# Items may provide additional protection or serve a cosmetic purpose.
+# For now there's no any subcategories for the shoes slot, but in the future there might be some.
+
+- type: loadout
+  id: NWLoadoutShoesJamrock
+  category: Shoes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+        - VaultDoctor
+        - VaultSecurity
+        - VaultEngineer
+  items:
+    - N14ClothingShoesJamrock
+
+- type: loadout
+  id: NWLoadoutShoesLeatherBoots
+  category: Shoes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingBootsLeather
+
+- type: loadout
+  id: NWLoadoutMilitaryCowboyBoots
+  category: Shoes
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - MisfitsMilitaryCowboyBoots
+
+- type: loadout
+  id: NWLoadoutMilitarySteelTippedBoots
+  category: Shoes
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - MisfitsMilitarySteelTippedBoots
+
+- type: loadout
+  id: NWLoadoutUniversalBootsCombatMK2
+  category: Shoes
+  cost: 5
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingBootsCombatMK2
+
+- type: loadout
+  id: NWLoadoutUniversalBootsFire
+  category: Shoes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingBootsFire
+
+- type: loadout
+  id: NWLoadoutShoesBlack
+  category: Shoes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingShoesBlack
+
+- type: loadout
+  id: NWLoadoutShoesRags
+  category: Shoes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+  items:
+    - N14ClothingShoesRags
+
+- type: loadout
+  id: NWLoadoutBootsCowboy
+  category: Shoes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingBootsCowboy
+
+- type: loadout
+  id: NWLoadoutBootsBlack
+  category: Shoes
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingBootsBlack
+
+- type: loadout
+  id: NWClothingBootsCombat
+  category: Shoes
+  cost: 2 # Corvax-Change
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutShoes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingBootsCombat

@@ -1,0 +1,62 @@
+# Uniform
+# All items in this section are restricted to the Enclave.
+# Items may provide additional protection or serve a cosmetic purpose.
+
+- type: loadout
+  id: NWLoadoutUniformEnclaveUniformBlue
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: NWLoadoutUniform
+  - !type:CharacterJobRequirement
+    jobs:
+    - EnclaveEnlisted
+    - EnclaveNCO
+    - EnclaveJuniorOfficer
+    - EnclaveVertibirdPilot
+    - EnclaveSeniorOfficer
+    - EnclaveCommander
+    - EnclaveJuniorScientist
+    - EnclaveScientist
+    - EnclaveHeadScientist
+    - EnclaveRemnant
+  items:
+  - N14ClothingUniformJumpsuitEnclaveBlue
+
+- type: loadout
+  id: NWLoadoutUniformEnclaveUniformGrey
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: NWLoadoutUniform
+  - !type:CharacterJobRequirement
+    jobs:
+    - EnclaveEnlisted
+    - EnclaveNCO
+    - EnclaveJuniorOfficer
+    - EnclaveVertibirdPilot
+    - EnclaveSeniorOfficer
+    - EnclaveCommander
+    - EnclaveJuniorScientist
+    - EnclaveScientist
+    - EnclaveHeadScientist
+    - EnclaveRemnant
+  items:
+  - N14ClothingUniformJumpsuitEnclaveGrey
+
+- type: loadout
+  id: NWLoadoutUniversalUniformJumpsuitEnclave
+  category: FactionMinorUniform
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Enclave
+  items:
+    - N14ClothingUniformJumpsuitEnclave

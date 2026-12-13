@@ -1,0 +1,115 @@
+# Uniform
+# All items in this section are restricted to the Willowers
+# Items may provide additional protection or serve a cosmetic purpose.
+# Dresses / Jumpsuits / Suits / Other
+
+# MARK: Dresses
+
+- type: loadout
+  id: NWLoadoutUniformJumpskirtTribal
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    - N14ClothingUniformJumpskirtTribal
+# MARK: Jumpsuits
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitTribal
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+        - Wastelander
+  items:
+    - N14ClothingUniformJumpsuitTribal
+
+- type: loadout
+  id: NWLoadoutUniformJumpsuitWarriorTribal
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+        - Wastelander
+  items:
+    - N14ClothingUniformJumpsuitWarriorTribal
+
+- type: loadout
+  id: NWClothingUniformJumpsuitdrylanderTribal
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+        - Wastelander
+  items:
+    - N14ClothingUniformJumpsuitdrylanderTribal
+
+# MARK: Suits
+
+# MARK: Other
+- type: loadout
+  id: NWClothingUniformJumpsuittribalpantsm
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+        - Wastelander
+  items:
+    - N14ClothingUniformJumpsuittribalpantsm
+
+- type: loadout
+  id: NWClothingUniformJumpsuittribalpantsf
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+        - Wastelander
+  items:
+    - N14ClothingUniformJumpsuittribalpantsf
+
+- type: loadout
+  id: NWClothingUniformJumpsuittribalpantsnecklace
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutUniform
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+        - Wastelander
+  items:
+    - N14ClothingUniformJumpsuittribalpantsnecklace

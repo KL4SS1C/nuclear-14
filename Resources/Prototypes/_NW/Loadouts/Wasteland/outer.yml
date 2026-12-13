@@ -1,0 +1,1148 @@
+# Outer
+# Outerwear intended for Wastelanders or factions that aren't an official faction yet.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats / Other
+
+# MARK: Armor
+
+- type: loadout
+  id: NWLoadoutOuterMarkedMenCombatTribalArmor
+  category: Armor
+  cost: 6
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Ghoul
+        - GhoulGlowing
+    - !type:CharacterDepartmentTimeRequirement # T6 faction timelock (20h NCR)
+      department: CaesarLegion
+      min: 18000 # 5 hours
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+  items:
+    -  M14ClothingOuterMarkedMenCombatTribalArmor
+
+- type: loadout
+  id: NWLoadoutOuterMarkedMenCombatPatrolArmor
+  category: Armor
+  cost: 6
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Ghoul
+        - GhoulGlowing
+    - !type:CharacterDepartmentTimeRequirement # T6 faction timelock (20h NCR)
+      department: NCR
+      min: 18000 # 5 hours
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+  items:
+    -  M14ClothingOuterMarkedMenCombatPatrolArmor
+
+- type: loadout
+  id: NWLoadoutOuterCombatTalon
+  category: Armor
+  cost: 6
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+  items:
+    -  M14ClothingOuterCombatTalon
+
+- type: loadout
+  id: NWLoadoutOuterCombatTalonDuster
+  category: Armor
+  cost: 6
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+  items:
+    -  M14ClothingOuterCombatTalonDuster
+
+- type: loadout
+  id: NWLoadoutOuterDeadHorsesArmor # If Dead Horses ever becomes a faction, then this should be moved to faction loadouts.
+  category: Armor
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    -  M14ClothingOuterDeadHorsesArmor
+
+- type: loadout
+  id: NWLoadoutOuterDeadHorsesLightArmor # If Dead Horses ever becomes a faction, then this should be moved to faction loadouts.
+  category: Armor
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    -  M14ClothingOuterDeadHorsesLightArmor
+
+- type: loadout
+  id: NWLoadoutOuterSorrowsArmor # If Sorrows ever becomes a faction, then this should be moved to faction loadouts.
+  category: Armor
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    -  M14ClothingOuterSorrowsArmor
+
+- type: loadout
+  id: NWLoadoutOuterRustwalkersArmor
+  category: Armor
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    -  M14ClothingOuterRustwalkersArmor
+
+- type: loadout
+  id: NWLoadoutOuterRustwalkersLightArmor
+  category: Armor
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    -  M14ClothingOuterRustwalkersLightArmor
+
+- type: loadout
+  id: NWLoadoutOuterWesternWayfarerArmor
+  category: Armor
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    -  M14ClothingOuterWesternWayfarerArmor
+
+- type: loadout
+  id: NWLoadoutOuterWesternWayfarerHeavyArmor
+  category: Armor
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    -  M14ClothingOuterWesternWayfarerHeavyArmor
+
+- type: loadout
+  id: NWLoadoutOuterWardenPlate
+  category: Armor
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    -  M14ClothingOuterWardenPlate
+
+- type: loadout
+  id: NWLoadoutOuterWhiteLegsArmor
+  category: Armor
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+  items:
+    -  MisfitsClothingOuterWhiteLegsArmor
+
+- type: loadout
+  id: NWLoadoutOuterArmorKit
+  category: Armor
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    -  M14ClothingOuterArmorKit
+
+- type: loadout
+  id: NWLoadoutOuterArmorKitPunk
+  category: Armor
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    -  M14ClothingOuterArmorKitPunk
+
+- type: loadout
+  id: NWLoadoutOuterArmorKitShoulder
+  category: Armor
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+        inverted: true
+        departments:
+        - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    -  M14ClothingOuterArmorKitShoulder
+
+- type: loadout
+  id: NWLoadoutOuterLeatherArmor
+  category: Armor
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterLeatherArmor
+
+- type: loadout
+  id: NWLoadoutOuterMetalArmor
+  category: Armor
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterMetalArmor
+
+- type: loadout
+  id: NWLoadoutOuterRaiderBadlands
+  category: Armor
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterRaiderBadlands
+
+- type: loadout
+  id: NWLoadoutOuterRaiderBlastmaster
+  category: Armor
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterRaiderBlastmaster
+
+- type: loadout
+  id: NWLoadoutOuterScavengerHeavyArmor
+  category: Armor
+  cost: 3
+  requirements:
+    - !type:CharacterPlaytimeRequirement
+      tracker: Wastelander
+      min: 24000
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingScavengerHeavyArmor
+
+- type: loadout
+  id: NWLoadoutOuterCombatArmorRaider
+  category: Armor
+  cost: 3 # Why cheap, it sucks its a 20% armor despite the name
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterCombatRaider
+
+- type: loadout
+  id: NWLoadoutOuterPoliceCombat
+  category: Armor
+  cost: 4
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterPoliceCombat
+
+- type: loadout
+  id: NWLoadoutOuterPressArmor
+  category: Armor
+  cost: 4
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterPressArmor
+
+- type: loadout
+  id: NWLoadoutOuterCombatArmor
+  category: Armor
+  cost: 6
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterCombatArmor
+
+- type: loadout
+  id: NWLoadoutOuterCombatArmorPainspike
+  category: Armor
+  cost: 6
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterCombatPainspike
+
+- type: loadout
+  id: NWLoadoutOuterRaiderCombat1
+  category: Armor
+  cost: 6
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterRaiderCombat1
+
+- type: loadout
+  id: NWClothingOuterCombatArmorChinese
+  category: Armor
+  cost: 6
+  requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+      - LanguageChinese
+      - LanguageNerd
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterCombatArmorChinese
+
+# MARK: Coats
+- type: loadout
+  id: NWLoadoutOuterMarlowGangOvercoat
+  category: Coats
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    -  M14ClothingOuterMarlowGangOvercoat
+
+- type: loadout
+  id: NWLoadoutOuterGunfightersOvercoat
+  category: Coats
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    -  M14ClothingOuterGunfightersOvercoat
+
+- type: loadout
+  id: NWLoadoutUniversalOuterGhostEchoes
+  category: Coats
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingOuterGhostEchoes
+
+- type: loadout 
+  id: NWLoadoutOuterCoatWinterArmored
+  category: Coats
+  cost: 1
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: NWLoadoutOuter
+  - !type:CharacterDepartmentRequirement # Forge-Change
+       inverted: true
+       departments:
+       - Vault
+       - BrotherhoodOfSteel
+       - BrotherhoodOfSteelLancers
+       - NCR
+       - CaesarLegion
+       - Rangers
+       - Eighties
+       - MilitaryPolice
+       - Tribe
+  - !type:CharacterJobRequirement # Forge-Change
+       inverted: true
+       jobs:
+       - BoSMidSerf
+       - CaesarLegionSlave
+       - NCRPrisoner
+  items:
+     - N14ClothingOuterCoatWinterArmored
+
+- type: loadout
+  id: NWLoadoutOuterCoatBattlecoat
+  category: Coats
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterBattlecoatCoat
+
+- type: loadout
+  id: NWLoadoutOuterCoatBattlecoatTan
+  category: Coats
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterBattlecoatTan
+
+- type: loadout
+  id: NWLoadoutOuterCoatDuster
+  category: Coats
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+  items:
+    - N14ClothingOuterCoatDuster
+
+- type: loadout
+  id: NWLoadoutOuterCoatLeatherDuster
+  category: Coats
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterCoatLeatherDuster
+
+- type: loadout
+  id: NWLoadoutOuterCoatLeatherJacket
+  category: Coats
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+    - !type:CharacterDepartmentRequirement
+       inverted: true
+       departments:
+       - Vault
+  items:
+    - N14ClothingOuterCoatLeatherJacket
+
+- type: loadout
+  id: NWLoadoutOuterCoatLeatherCoat
+  category: Coats
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterCoatLeatherCoat
+
+- type: loadout
+  id: NWLoadoutOuterHarperCoat
+  category: Coats
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterHarperCoat
+
+- type: loadout
+  id: NWLoadoutOuterCoatCombatDuster
+  category: Coats
+  cost: 3
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterCoatCombatDuster
+
+- type: loadout
+  id: NWLoadoutOuterZealotDuster
+  category: Coats
+  cost: 3
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterZealotDuster
+
+- type: loadout
+  id: NWLoadoutOuterSoldierCoat
+  category: Coats
+  cost: 3
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterCoatSoldierCoat
+
+# MARK: Other
+- type: loadout
+  id: NWLoadoutOuterHighwayPatrolJacket
+  category: OtherOuter
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    - M14ClothingOuterHighwayPatrolJacket
+  
+- type: loadout
+  id: NWLoadoutOuterVegabondsVest
+  category: OtherOuter
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  items:
+    -  M14ClothingOuterVegabondsVest
+
+- type: loadout
+  id: NWLoadoutUniversalOuterBlackRobes
+  category: OtherOuter
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingOuterBlackRobes
+
+- type: loadout
+  id: NWLoadoutUniversalOuterLeatherRobes
+  category: OtherOuter
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingOuterLeatherRobes
+
+- type: loadout
+  id: NWLoadoutUniversalOuterRobeHubologist
+  category: OtherOuter
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+  items:
+    - N14ClothingOuterRobeHubologist
+
+- type: loadout
+  id: NWLoadoutOuterGhostSheet
+  category: OtherOuter
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingOuterGhostSheet
+
+- type: loadout
+  id: NWLoadoutOuterJacketLettermanRed
+  category: OtherOuter
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterJacketLettermanRed
+
+- type: loadout
+  id: NWLoadoutOuterJacketLettermanBrown
+  category: OtherOuter
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterJacketLettermanBrown
+
+- type: loadout
+  id: NWClothingOuterFlannelRed
+  category: OtherOuter
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    -  N14ClothingOuterFlannelRed
+
+- type: loadout
+  id: NWClothingOuterFlannelAqua
+  category: OtherOuter
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    -  N14ClothingOuterFlannelAqua 
+
+- type: loadout
+  id: NWClothingOuterFlannelBrown
+  category: OtherOuter
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    -  N14ClothingOuterFlannelBrown
+
+- type: loadout
+  id: NWLoadoutOuterVestChinese
+  category: OtherOuter
+  cost: 5 # a little cheaper since its kinda dog-ass.
+  requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+      - LanguageChinese
+      - LanguageNerd
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterVestChinese
+
+- type: loadout
+  id: NWLoadoutOuterJacketBomber
+  category: OtherOuter
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+      - Vault
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterJacketBomber
+

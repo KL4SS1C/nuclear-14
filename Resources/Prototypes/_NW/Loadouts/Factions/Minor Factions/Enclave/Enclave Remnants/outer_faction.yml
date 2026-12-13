@@ -1,0 +1,57 @@
+# Outer
+# All items in this section are restricted to the Enclave Remnants.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats / Other
+
+# Armor
+- type: loadout
+  id: NWLoadoutOuterEnclaveReconArmor
+  category: FactionMinorOuter
+  cost: 6
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - EnclaveRemnants
+    - !type:CharacterJobRequirement
+      jobs:
+      - EnclaveRemnant
+  items:
+    - NWClothingOuterEnclaveReconArmor
+
+- type: loadout
+  id: NWLoadoutOuterEnclaveZuluReconArmor
+  category: FactionMinorOuter
+  cost: 6
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - EnclaveRemnants
+    - !type:CharacterJobRequirement
+      jobs:
+      - EnclaveRemnant
+  items:
+    - NWClothingOuterEnclaveZuluReconArmor
+
+- type: loadout
+  id: NWLoadoutOuterEnclaveNovemberReconArmor
+  category: FactionMinorOuter
+  cost: 6
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - EnclaveRemnants
+    - !type:CharacterJobRequirement
+      jobs:
+      - EnclaveRemnant
+  items:
+    - NWClothingOuterEnclaveNovemberReconArmor
+
+# Coats
+
+# Other

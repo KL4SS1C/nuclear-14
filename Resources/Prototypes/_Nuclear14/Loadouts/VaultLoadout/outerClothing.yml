@@ -1,144 +1,144 @@
-- type: loadout # I'd like to see a biker gang or something in the Vault, so this is for that.
-  id: N14LoadoutOuterCoatLeatherJacketVault
-  category: Outer
-  cost: 2
-  requirements:
-    - !type:CharacterDepartmentTimeRequirement
-      department: Vault
-      min: 1200 # 20 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-       jobs:
-       - VaultDweller
-  items:
-    - N14ClothingOuterCoatLeatherJacket
+# - type: loadout # I'd like to see a biker gang or something in the Vault, so this is for that.
+#   id: N14LoadoutOuterCoatLeatherJacketVault
+#   category: Outer
+#   cost: 2
+#   requirements:
+#     - !type:CharacterDepartmentTimeRequirement
+#       department: Vault
+#       min: 1200 # 20 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#        jobs:
+#        - VaultDweller
+#   items:
+#     - N14ClothingOuterCoatLeatherJacket
 
-- type: loadout 
-  id: N14ClothingOuterJacketBomberVault
-  category: Outer
-  cost: 2
-  requirements:
-    - !type:CharacterDepartmentTimeRequirement
-      department: Vault
-      min: 900 # 15 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-       jobs:
-       - VaultDweller
-  items:
-    - N14ClothingOuterJacketBomber
+# - type: loadout 
+#   id: N14ClothingOuterJacketBomberVault
+#   category: Outer
+#   cost: 2
+#   requirements:
+#     - !type:CharacterDepartmentTimeRequirement
+#       department: Vault
+#       min: 900 # 15 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#        jobs:
+#        - VaultDweller
+#   items:
+#     - N14ClothingOuterJacketBomber
 
-- type: loadout 
-  id: ClothingOuterCoatInspector
-  category: Outer
-  cost: 2
-  requirements:
-    - !type:CharacterPlaytimeRequirement
-      tracker: VaultSecurity
-      min: 1200 # 20 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-       jobs:
-       - VaultSecurity
-  items:
-    - ClothingOuterCoatInspector
+# - type: loadout 
+#   id: ClothingOuterCoatInspector
+#   category: Outer
+#   cost: 2
+#   requirements:
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: VaultSecurity
+#       min: 1200 # 20 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#        jobs:
+#        - VaultSecurity
+#   items:
+#     - ClothingOuterCoatInspector
 
-- type: loadout 
-  id: ClothingOuterCoatGentleVault
-  category: Outer
-  cost: 2
-  requirements:
-    - !type:CharacterPlaytimeRequirement
-      tracker: Overseer
-      min: 1200 # 20 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-       jobs:
-       - Overseer
-  items:
-    - ClothingOuterCoatGentle
+# - type: loadout 
+#   id: ClothingOuterCoatGentleVault
+#   category: Outer
+#   cost: 2
+#   requirements:
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: Overseer
+#       min: 1200 # 20 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#        jobs:
+#        - Overseer
+#   items:
+#     - ClothingOuterCoatGentle
 
-- type: loadout 
-  id: ClothingOuterDenimJacketVault
-  category: Outer
-  cost: 2
-  requirements:
-    - !type:CharacterPlaytimeRequirement
-      tracker: VaultDweller
-      min: 1200 # 20 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-       jobs:
-       - VaultDweller
-  items:
-   - ClothingOuterDenimJacket
+# - type: loadout 
+#   id: ClothingOuterDenimJacketVault
+#   category: Outer
+#   cost: 2
+#   requirements:
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: VaultDweller
+#       min: 1200 # 20 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#        jobs:
+#        - VaultDweller
+#   items:
+#    - ClothingOuterDenimJacket
 
-- type: loadout 
-  id: ClothingOuterCoatTrenchVault
-  category: Outer
-  cost: 2
-  requirements:
-    - !type:CharacterDepartmentTimeRequirement
-      department: Vault
-      min: 900 # 15 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-       jobs:
-       - VaultDweller
-       - Overseer
-  items:
-   - ClothingOuterCoatTrench
+# - type: loadout 
+#   id: ClothingOuterCoatTrenchVault
+#   category: Outer
+#   cost: 2
+#   requirements:
+#     - !type:CharacterDepartmentTimeRequirement
+#       department: Vault
+#       min: 900 # 15 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#        jobs:
+#        - VaultDweller
+#        - Overseer
+#   items:
+#    - ClothingOuterCoatTrench
 
-- type: loadout 
-  id: ClothingOuterCoatJensenVault
-  category: Outer
-  cost: 2
-  requirements:
-    - !type:CharacterPlaytimeRequirement
-      tracker: VaultDweller
-      min: 1200 # 20 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-       jobs:
-       - VaultDweller
-  items:
-   - ClothingOuterCoatJensen
+# - type: loadout 
+#   id: ClothingOuterCoatJensenVault
+#   category: Outer
+#   cost: 2
+#   requirements:
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: VaultDweller
+#       min: 1200 # 20 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#        jobs:
+#        - VaultDweller
+#   items:
+#    - ClothingOuterCoatJensen
   
-- type: loadout 
-  id: N14ClothingOuterBosScribeVault
-  category: Outer
-  cost: 2
-  requirements:
-    - !type:CharacterPlaytimeRequirement
-      tracker: VaultEngineer
-      min: 900 # 15 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-       jobs:
-       - VaultEngineer
-  items:
-   - N14ClothingOuterBosScribe
+# - type: loadout 
+#   id: N14ClothingOuterBosScribeVault
+#   category: Outer
+#   cost: 2
+#   requirements:
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: VaultEngineer
+#       min: 900 # 15 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#        jobs:
+#        - VaultEngineer
+#   items:
+#    - N14ClothingOuterBosScribe
 
-- type: loadout 
-  id: N14ClothingOuterPoliceVestVault
-  category: Outer
-  cost: 2
-  requirements:
-    - !type:CharacterPlaytimeRequirement
-      tracker: VaultSecurity
-      min: 1200 # 20 hours
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-       jobs:
-       - VaultSecurity
-  items:
-   - N14ClothingOuterPoliceVest
+# - type: loadout 
+#   id: N14ClothingOuterPoliceVestVault
+#   category: Outer
+#   cost: 2
+#   requirements:
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: VaultSecurity
+#       min: 1200 # 20 hours
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#        jobs:
+#        - VaultSecurity
+#   items:
+#    - N14ClothingOuterPoliceVest

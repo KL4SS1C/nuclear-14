@@ -1,0 +1,26 @@
+# Outer
+# All items in this section are restricted to the NCR Military Police
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats / Other
+
+# MARK: Armor
+
+# MARK: Coats
+- type: loadout
+  id: NWLoadoutClothingNeckNCRMPCoat
+  category: FactionMajorOuter
+  cost: 4
+  exclusive: true
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: NWLoadoutOuter
+  - !type:CharacterJobRequirement
+    jobs:
+    - NCRMilitaryPoliceCaptain
+  - !type:CharacterPlaytimeRequirement
+    tracker: NCRMilitaryPoliceCaptain
+    min: 72000 # 20 hours veterancy unlock
+  items:
+  - N14ClothingNeckNCRMPCoat
+
+# MARK: Other

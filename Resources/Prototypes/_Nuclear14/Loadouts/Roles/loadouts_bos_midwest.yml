@@ -62,22 +62,22 @@
 #  items:
 #    - N14ClothingOuterMBoSSeniorKArmor
 #
-- type: loadout
-  id: LoadoutBoSMidwestFieldScribe
-  category: Uniform
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - BoSMidScribe
-        - BoSWestScribe # Misfits Change /Add/: also accessible to West BoS scribes
-        - BoSScribe
-    - !type:CharacterPlaytimeRequirement
-      tracker: BoSMidScribe
-      min: 72000 # 20 hours veterancy unlock
-  items:
-    - N14ClothingUniformJumpsuitBOSFieldScribe
+# - type: loadout
+#   id: LoadoutBoSMidwestFieldScribe
+#   category: Uniform
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - BoSMidScribe
+#         - BoSWestScribe # Misfits Change /Add/: also accessible to West BoS scribes
+#         - BoSScribe
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: BoSMidScribe
+#       min: 72000 # 20 hours veterancy unlock
+#   items:
+#     - N14ClothingUniformJumpsuitBOSFieldScribe
 
 # - type: loadout #! Forge-Change
 #   id: LoadoutBoSMidwestPA
@@ -104,54 +104,54 @@
 #   items:
 #     - N14ClothingOuterPowerArmorMidwestCommander
 
-- type: loadout
-  id: MisfitsLoadoutBoSMidwestCommanderPowerArmor
-  category: Outer
-  cost: 13
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutOuter
-    - !type:CharacterJobRequirement
-      jobs:
-        - BoSMidPaladinCommander
-    - !type:CharacterPlaytimeRequirement
-      tracker: BoSMidPaladinCommander
-      min: 180000 # 50 hours as Head Paladin
-  items:
-    - N14ClothingOuterPowerArmorMidwestCommander
+# - type: loadout
+#   id: MisfitsLoadoutBoSMidwestCommanderPowerArmor
+#   category: Outer
+#   cost: 13
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutOuter
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - BoSMidPaladinCommander
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: BoSMidPaladinCommander
+#       min: 180000 # 50 hours as Head Paladin
+#   items:
+#     - N14ClothingOuterPowerArmorMidwestCommander
 
 
 ## MISFITS RAAAAAAAAAA
 
 # Brotherhood MWBOS PA unlocks made to be 13 points, or 1 point below the 14 of baseline 5 charisma.
 
-- type: loadout
-  id: LoadoutBoSMidwest
-  category: Outer
-  cost: 13
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - BoSPaladin
-    - !type:CharacterPlaytimeRequirement
-      tracker: BoSPaladin
-      min: 72000 # 20 hours as  Paladin
-  items:
-    - N14ClothingOuterPowerArmorMidwest
+# - type: loadout
+#   id: LoadoutBoSMidwest
+#   category: Outer
+#   cost: 13
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - BoSPaladin
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: BoSPaladin
+#       min: 72000 # 20 hours as  Paladin
+#   items:
+#     - N14ClothingOuterPowerArmorMidwest
 
-- type: loadout
-  id: LoadoutBoSMidwestSilver
-  category: Outer
-  cost: 13
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - BoSMidPaladin
-    - !type:CharacterPlaytimeRequirement
-      tracker: BoSMidPaladin
-      min: 144000 # 40 hrs
-  items:
-    - N14ClothingOuterPowerArmorMidwestSilver
+# - type: loadout
+#   id: LoadoutBoSMidwestSilver
+#   category: Outer
+#   cost: 13
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - BoSMidPaladin
+#     - !type:CharacterPlaytimeRequirement
+#       tracker: BoSMidPaladin
+#       min: 144000 # 40 hrs
+#   items:
+#     - N14ClothingOuterPowerArmorMidwestSilver
