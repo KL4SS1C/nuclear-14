@@ -1,0 +1,41 @@
+- type: loadout
+  id: NWLoadoutUniformEnclaveOffDuty
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: NWLoadoutUniform
+  - !type:CharacterJobRequirement
+    jobs:
+    - EnclaveRemnant
+  items:
+  - NWClothingUniformEnclaveOffDuty
+
+- type: loadout
+  id: NWLoadoutUniformEnclaveOffDutyBlue
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: NWLoadoutUniform
+  - !type:CharacterJobRequirement
+    jobs:
+    - EnclaveRemnant
+  items:
+  - NWClothingUniformEnclaveOffDutyBlue
+
+- type: loadout
+  id: NWLoadoutUniformEnclaveOffDutyGrey
+  category: FactionMinorUniform
+  cost: 0
+  exclusive: true
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: NWLoadoutUniform
+  - !type:CharacterJobRequirement
+    jobs:
+    - EnclaveRemnant
+  items:
+  - NWClothingUniformEnclaveOffDutyGrey

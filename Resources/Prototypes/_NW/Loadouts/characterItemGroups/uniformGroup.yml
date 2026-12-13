@@ -243,4 +243,9 @@
       id: NWLoadoutNCRClothingUniformNCRCFUniform
     - type: loadout
       id: NWLoadoutUniformJumpsuitLegionnaireOther
-    
+    - type: loadout
+      id: NWLoadoutUniformEnclaveOffDuty
+    - type: loadout
+      id: NWLoadoutUniformEnclaveOffDutyBlue
+    - type: loadout
+      id: NWLoadoutUniformEnclaveOffDutyGrey

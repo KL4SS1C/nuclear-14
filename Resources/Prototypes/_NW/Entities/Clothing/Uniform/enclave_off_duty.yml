@@ -1,0 +1,32 @@
+- type: entity
+  parent: N14ClothingUniformBase
+  id: NWClothingUniformEnclaveOffDuty
+  name: Enclave Off-Duty Uniform
+  description: A white T-shirt and olive trousers issued to Enclave personnel for wear around the barracks.
+  components:
+  - type: Sprite
+    sprite: _NW/Clothing/Uniforms/NWSuits/EnclaveOffDuty.rsi
+  - type: Clothing
+    sprite: _NW/Clothing/Uniforms/NWSuits/EnclaveOffDuty.rsi
+
+- type: entity
+  parent: N14ClothingUniformBase
+  id: NWClothingUniformEnclaveOffDutyBlue
+  name: Enclave Off-Duty Uniform (Blue)
+  description: A white T-shirt tucked into blue uniform trousers. A familiar sight in the mess hall after the evening shift.
+  components:
+  - type: Sprite
+    sprite: _NW/Clothing/Uniforms/NWSuits/EnclaveOffDutyBlue.rsi
+  - type: Clothing
+    sprite: _NW/Clothing/Uniforms/NWSuits/EnclaveOffDutyBlue.rsi
+
+- type: entity
+  parent: N14ClothingUniformBase
+  id: NWClothingUniformEnclaveOffDutyGrey
+  name: Enclave Off-Duty Uniform (Grey)
+  description: A white T-shirt and grey uniform trousers. The Enclave still expects a sharp crease, even on a day off.
+  components:
+  - type: Sprite
+    sprite: _NW/Clothing/Uniforms/NWSuits/EnclaveOffDutyGrey.rsi
+  - type: Clothing
+    sprite: _NW/Clothing/Uniforms/NWSuits/EnclaveOffDutyGrey.rsi
