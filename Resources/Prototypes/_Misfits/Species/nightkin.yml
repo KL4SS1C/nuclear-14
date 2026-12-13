@@ -15,12 +15,22 @@
   - Duffel
   - Satchel
   - Items
-  - Uniform
-  - Outer
+  - FactionMinorUniform
+  - Jumpsuits
+  - SupermutantUniform
+  - Armor
+  - Coats
+  - FactionMinorOuter
+  - OtherOuter
+  - SupermutantOuter
   - Hands
   - Shoes
-  - Head
-  - Mask
+  - FactionMinorHead
+  - Hats
+  - Helmets
+  - OtherHead
+  - SupermutantHead
+  - OtherMask
   - Accessories
   allowedTraitCategories: # #Misfits Change: allow traits via same mechanism as loadouts
   - Uncategorized

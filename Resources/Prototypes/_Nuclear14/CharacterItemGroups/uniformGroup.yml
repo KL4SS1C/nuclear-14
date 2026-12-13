@@ -158,35 +158,35 @@
     - type: loadout
       id: N14LoadoutUniversalUniformRangerPatrol
     - type: loadout # Misfits 80s
-      id: MisfitsLoadoutUniform80sPants
+      id: NWLoadoutUniform80sPants
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformADPUniform
+      id: NWLoadoutUniformADPUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformMarlowdudsUniform
+      id: NWLoadoutUniformMarlowdudsUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformIkedudsUniform
+      id: NWLoadoutUniformIkedudsUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformHelendudsUniform
+      id: NWLoadoutUniformHelendudsUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformMasondudsUniform
+      id: NWLoadoutUniformMasondudsUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformSchlimmUniform
+      id: NWLoadoutUniformSchlimmUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformKhansUniform
+      id: NWLoadoutUniformKhansUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformKhansUniformShorts
+      id: NWLoadoutUniformKhansUniformShorts
     - type: loadout # Misfits
       id: MisfitsLoadoutUniformEnclaveUniformGrey
     - type: loadout # Misfits
       id: MisfitsLoadoutUniformEnclaveUniformBlue
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformDeadHorsesUniform
+      id: NWLoadoutUniformDeadHorsesUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformSorrowsUniform
+      id: NWLoadoutUniformSorrowsUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformRustwalkersUniform
+      id: NWLoadoutUniformRustwalkersUniform
     - type: loadout # Misfits
-      id: MisfitsLoadoutUniformWhiteLegsUniform
+      id: NWLoadoutUniformWhiteLegsUniform
     - type: loadout
       id: NWLoadoutOuterEnclaveReconArmor
     - type: loadout

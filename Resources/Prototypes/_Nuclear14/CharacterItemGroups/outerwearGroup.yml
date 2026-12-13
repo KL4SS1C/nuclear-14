@@ -90,7 +90,7 @@
     - type: loadout
       id: N14ClothingOuterPoliceVestVault
     - type: loadout #Misfits 80s
-      id: MisfitsLoadoutOuterCoatJacketBiker
+      id: NWLoadoutOuterCoatJacketBiker
     - type: loadout
       id: N14LoadoutUniversalOuterBlackRobes
     - type: loadout
@@ -108,34 +108,34 @@
     - type: loadout
       id: N14LoadoutUniversalOuterRobeHubologist
     - type: loadout
-      id: MisfitsLoadoutOuterHighwayPatrolJacket
+      id: NWLoadoutOuterHighwayPatrolJacket
     - type: loadout
-      id: MisfitsLoadoutOuterMarlowGangOvercoat
+      id: NWLoadoutOuterMarlowGangOvercoat
     - type: loadout
-      id: MisfitsLoadoutOuterGunfightersOvercoat
+      id: NWLoadoutOuterGunfightersOvercoat
     - type: loadout
-      id: MisfitsLoadoutOuterVegabondsVest
+      id: NWLoadoutOuterVegabondsVest
     - type: loadout
-      id: MisfitsLoadoutOuterArmorKit
+      id: NWLoadoutOuterArmorKit
     - type: loadout
-      id: MisfitsLoadoutOuterArmorKitPunk
+      id: NWLoadoutOuterArmorKitPunk
     - type: loadout
-      id: MisfitsLoadoutOuterArmorKitShoulder
+      id: NWLoadoutOuterArmorKitShoulder
     - type: loadout
       id: MisfitsClothingOuterKhansVest
     - type: loadout
-      id: MisfitsLoadoutOuterKhansBattlecoatBlack
+      id: NWLoadoutOuterKhansBattlecoatBlack
     - type: loadout
-      id: MisfitsLoadoutOuterCombatTalon
+      id: NWLoadoutOuterCombatTalon
     - type: loadout
-      id: MisfitsLoadoutOuterCombatTalonDuster
+      id: NWLoadoutOuterCombatTalonDuster
     - type: loadout
-      id: MisfitsLoadoutOuterDeadHorsesArmor
+      id: NWLoadoutOuterDeadHorsesArmor
     - type: loadout
-      id: MisfitsLoadoutOuterSorrowsArmor
+      id: NWLoadoutOuterSorrowsArmor
     - type: loadout
-      id: MisfitsLoadoutOuterRustwalkersArmor
+      id: NWLoadoutOuterRustwalkersArmor
     - type: loadout
-      id: MisfitsLoadoutOuterRustwalkersLightArmor
+      id: NWLoadoutOuterRustwalkersLightArmor
     - type: loadout
-      id: MisfitsLoadoutOuterWhiteLegsArmor
+      id: NWLoadoutOuterWhiteLegsArmor

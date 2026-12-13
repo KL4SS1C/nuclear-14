@@ -14,17 +14,17 @@
     - type: loadout
       id: ClothingMaskRaven
     - type: loadout
-      id: LoadoutMaskNeckGaiterWhite
+      id: NWLoadoutMaskNeckGaiterWhite
     - type: loadout
-      id: LoadoutMaskBandSkull
+      id: NWLoadoutMaskBandSkull
     - type: loadout
-      id: LoadoutMaskBandWhite
+      id: NWLoadoutMaskBandWhite
     - type: loadout
-      id: LoadoutMaskGas
+      id: NWLoadoutMaskGas
     - type: loadout
-      id: LoadoutMaskMuzzle
+      id: NWLoadoutMaskMuzzle
     - type: loadout
-      id: LoadoutMaskSterile
+      id: NWLoadoutMaskSterile
     - type: loadout
       id: ClothingMaskWhiteBalaclava
     - type: loadout

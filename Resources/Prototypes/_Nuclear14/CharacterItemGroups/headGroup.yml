@@ -60,17 +60,17 @@
     - type: loadout # Forge-Add
       id: ClothingHeadHatFedoraChoc
     - type: loadout # #Misfits Add - cosmetic boonies and general berets
-      id: MisfitsLoadoutHeadWoodBoonie
+      id: NWLoadoutHeadWoodBoonie
     - type: loadout
-      id: MisfitsLoadoutHeadWinterBoonie
+      id: NWLoadoutHeadWinterBoonie
     - type: loadout
-      id: MisfitsLoadoutHeadDesertBoonie
+      id: NWLoadoutHeadDesertBoonie
     - type: loadout
-      id: MisfitsLoadoutHeadArmyBeret
+      id: NWLoadoutHeadArmyBeret
     - type: loadout
-      id: MisfitsLoadoutHeadArmyBeretAirborne
+      id: NWLoadoutHeadArmyBeretAirborne
     - type: loadout
-      id: MisfitsLoadoutHeadArmyBeretSpecial
+      id: NWLoadoutHeadArmyBeretSpecial
     - type: loadout # #Misfits Add - NCR soldier headwear
       id: MisfitsLoadoutHeadNCRSidecap
     - type: loadout
@@ -94,19 +94,19 @@
     - type: loadout
       id: MisfitsLoadoutHeadBrotherhoodFieldCap
     - type: loadout # #Misfits Add - Eighties bike helmet color variants
-      id: MisfitsLoadoutHeadEightiesHelmetBlue
+      id: NWLoadoutHeadEightiesHelmetBlue
     - type: loadout
-      id: MisfitsLoadoutHeadEightiesHelmetWhite
+      id: NWLoadoutHeadEightiesHelmetWhite
     - type: loadout
-      id: MisfitsLoadoutHeadEightiesHelmetRed
+      id: NWLoadoutHeadEightiesHelmetRed
     - type: loadout
-      id: MisfitsLoadoutHeadEightiesHelmetBlack
+      id: NWLoadoutHeadEightiesHelmetBlack
     - type: loadout
-      id: MisfitsLoadoutHeadEightiesHelmetYellow
+      id: NWLoadoutHeadEightiesHelmetYellow
     - type: loadout
-      id: MisfitsLoadoutHeadEightiesHelmetOlive
+      id: NWLoadoutHeadEightiesHelmetOlive
     - type: loadout
-      id: MisfitsLoadoutHeadEightiesHelmetBeige
+      id: NWLoadoutHeadEightiesHelmetBeige
     - type: loadout # #Misfits Add - Enclave headwear
       id: MisfitsLoadoutHeadEnclaveIntel
     - type: loadout
@@ -154,17 +154,17 @@
     - type: loadout
       id: MisfitsClothingHeadRedBandana
     - type: loadout
-      id: MisfitsLoadoutHeadHeadMarlowHat
+      id: NWLoadoutHeadHeadMarlowHat
     - type: loadout
-      id: MisfitsLoadoutHeadHeadSchlimmHat
+      id: NWLoadoutHeadHeadSchlimmHat
     - type: loadout
-      id: MisfitsLoadoutHeadHeadAHPhelmet
+      id: NWLoadoutHeadHeadAHPhelmet
     - type: loadout
-      id: MisfitsLoadoutHeadKhanHelmet
+      id: NWLoadoutHeadKhanHelmet
     - type: loadout
-      id: MisfitsLoadoutHeadKhanFurHelmet
+      id: NWLoadoutHeadKhanFurHelmet
     - type: loadout
-      id: MisfitsLoadoutHeadKhanFullHelmet
+      id: NWLoadoutHeadKhanFullHelmet
     - type: loadout
       id: NWClothingHeadHatEnclaveReconHelmet
     - type: loadout
