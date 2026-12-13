@@ -444,7 +444,7 @@ entities:
     components:
     - type: Transform
       parent: 2
-      pos: -0.5,0.5
+      pos: 0.5,0.5
     - type: NWVehicleCabinExit
       entryIndex: 0
     - type: Clickable
