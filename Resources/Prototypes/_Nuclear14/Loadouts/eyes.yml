@@ -1,79 +1,79 @@
-# - type: loadout
-#   id: N14ClothingEyesGlassesWelding
-#   category: Accessories
-#   cost: 2
-#   requirements:
-#     - !type:CharacterItemGroupRequirement
-#       group: N14LoadoutEyes
-#     - !type:CharacterJobRequirement # Forge-Change
-#       inverted: true
-#       jobs:
-#       - BoSMidSerf
-#       - CaesarLegionSlave
-#       - NCRPrisoner
-#   items:
-#     - N14ClothingEyesGlassesWelding
+- type: loadout
+  id: N14ClothingEyesGlassesWelding
+  category: Accessories
+  cost: 2
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingEyesGlassesWelding
 
-# - type: loadout
-#   id: N14ClothingEyesSunGlasses
-#   category: Accessories
-#   cost: 1
-#   requirements:
-#     - !type:CharacterItemGroupRequirement
-#       group: N14LoadoutEyes
-#     - !type:CharacterJobRequirement # Forge-Change
-#       inverted: true
-#       jobs:
-#       - BoSMidSerf
-#       - CaesarLegionSlave
-#       - NCRPrisoner
-#   items:
-#     - N14ClothingEyesSunGlasses
+- type: loadout
+  id: N14ClothingEyesSunGlasses
+  category: Accessories
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingEyesSunGlasses
 
-# - type: loadout
-#   id: N14ClothingEyesGlasses
-#   category: Accessories
-#   cost: 0
-#   requirements:
-#     - !type:CharacterItemGroupRequirement
-#       group: N14LoadoutEyes
-#     - !type:CharacterJobRequirement # Forge-Change
-#       inverted: true
-#       jobs:
-#       - BoSMidSerf
-#       - CaesarLegionSlave
-#       - NCRPrisoner
-#   items:
-#     - N14ClothingEyesGlasses
+- type: loadout
+  id: N14ClothingEyesGlasses
+  category: Accessories
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingEyesGlasses
 
-# - type: loadout
-#   id: N14LoadoutEyesEyepatch
-#   category: Accessories
-#   cost: 0
-#   requirements:
-#     - !type:CharacterItemGroupRequirement
-#       group: N14LoadoutEyes
-#     - !type:CharacterJobRequirement # Forge-Change
-#       inverted: true
-#       jobs:
-#       - BoSMidSerf
-#       - CaesarLegionSlave
-#       - NCRPrisoner
-#   items:
-#     - ClothingEyesEyepatch
+- type: loadout
+  id: N14LoadoutEyesEyepatch
+  category: Accessories
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingEyesEyepatch
 
-# - type: loadout # Corvax-Change
-#   id: ClothingEyesGlassesChemist
-#   category: Accessories
-#   cost: 1
-#   requirements:
-#     - !type:CharacterItemGroupRequirement
-#       group: N14LoadoutEyes
-#     - !type:CharacterJobRequirement # Forge-Change
-#       inverted: true
-#       jobs:
-#       - BoSMidSerf
-#       - CaesarLegionSlave
-#       - NCRPrisoner
-#   items:
-#     - ClothingEyesGlassesChemist
+- type: loadout # Corvax-Change
+  id: ClothingEyesGlassesChemist
+  category: Accessories
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutEyes
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - ClothingEyesGlassesChemist
