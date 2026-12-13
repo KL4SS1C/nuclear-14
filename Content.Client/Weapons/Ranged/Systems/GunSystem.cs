@@ -182,7 +182,9 @@ public sealed partial class GunSystem : SharedGunSystem
         }
         //if(Inputting really fast ignore)
         // Define target coordinates relative to gun entity, so that network latency on moving grids doesn't fuck up the target location.
-        var coordinates = _xform.ToCoordinates(entity, mousePos);
+        var coordinateOwner = HasComp<Content.Shared._NW.Vehicles.NWVehicleComponent>(gunUid) ? gunUid : entity;
+        if (Transform(coordinateOwner).MapID != mousePos.MapId) return;
+        var coordinates = _xform.ToCoordinates(coordinateOwner, mousePos);
 
         NetEntity? target = null;
         if (_state.CurrentState is GameplayStateBase screen)
@@ -428,6 +430,13 @@ public sealed partial class GunSystem : SharedGunSystem
         else
         {
             return;
+        }
+
+        if (HasComp<Content.Shared._NW.HMG.RMC.NWHMGWeaponComponent>(gunUid))
+        {
+            coordinates = EntityManager.System<Content.Shared._NW.HMG.RMC.NWHMGWeaponSystem>().GetMuzzleCoordinates(gunUid);
+            // A mounted gun's flash must never follow the operator's hand or body.
+            tracked = null;
         }
 
         var ent = Spawn(message.Prototype, coordinates);

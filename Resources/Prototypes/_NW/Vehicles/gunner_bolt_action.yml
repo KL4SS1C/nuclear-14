@@ -1,0 +1,12 @@
+- type: entity
+  id: ActionNWVehicleReadyGun
+  name: Close weapon bolt
+  description: Manually close the mounted weapon's bolt and chamber a round. Loading ammunition does not close the bolt. Requires the gunner's seat.
+  categories: [HideSpawnMenu]
+  components:
+  - type: InstantAction
+    itemIconStyle: NoItem
+    checkCanInteract: false
+    useDelay: 1
+    icon: _NW/Vehicles/Actions/cycle.png
+    event: !type:NWVehicleReadyGunActionEvent {}

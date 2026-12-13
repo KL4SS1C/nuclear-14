@@ -5,4 +5,4 @@
   description: Enclave field rucksack for longer patrols or surving in the wastes.
   components:
   - type: Sprite
-    sprite: _NW\Clothing\Back\Backpacks\enclaverucksack.rsi
+    sprite: _NW/Clothing/Back/Backpacks/enclaverucksack.rsi
