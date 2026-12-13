@@ -804,76 +804,11 @@
   items:
     - MisfitsClothingBeltSquireWebbingBrown
 
-# === Head: Enclave ===
+# Enclave caps and uniforms are defined in _NW/Loadouts/Factions.
 
-- type: loadout
-  id: MisfitsLoadoutHeadEnclaveIntel
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - EnclaveEnlisted
-        - EnclaveNCO
-        - EnclaveJuniorOfficer
-        - EnclaveVertibirdPilot
-        - EnclaveSeniorOfficer
-        - EnclaveCommander
-        - EnclaveReformer
-        - EnclaveScientist
-        - EnclaveJuniorScientist
-        - EnclaveHeadScientist
-        - EnclaveRemnant
-  items:
-    - N14ClothingHeadHatEnclaveIntel
 
-- type: loadout
-  id: MisfitsLoadoutHeadEnclavePeacekeeperCap
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - EnclaveEnlisted
-        - EnclaveNCO
-        - EnclaveJuniorOfficer
-        - EnclaveVertibirdPilot
-        - EnclaveSeniorOfficer
-        - EnclaveCommander
-        - EnclaveReformer
-        - EnclaveRemnant
-  items:
-    - N14ClothingHeadHatEnclavePeacekeeperCap
 
-- type: loadout
-  id: MisfitsLoadoutHeadEnclaveOfficer
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - EnclaveJuniorOfficer
-        - EnclaveVertibirdPilot
-        - EnclaveSeniorOfficer
-        - EnclaveCommander
-        - EnclaveReformer
-        - EnclaveRemnant
-  items:
-    - N14ClothingHeadHatEnclaveOfficer
 
-- type: loadout
-  id: MisfitsLoadoutHeadEnclaveScientist
-  category: Accessories
-  cost: 0
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - EnclaveScientist
-        - EnclaveJuniorScientist
-        - EnclaveHeadScientist
-        - EnclaveRemnant
-  items:
-    - N14ClothingHeadHatEnclaveScientist
 
 # === Head: Townsfolk ===
 
@@ -1229,51 +1164,7 @@
     -  M14ClothingOuterArmorKitShoulder
 
 
-- type: loadout
-  id: MisfitsLoadoutUniformEnclaveUniformBlue
-  category: Uniform
-  cost: 0
-  exclusive: true
-  requirements:
-  - !type:CharacterItemGroupRequirement
-    group: N14LoadoutUniform
-  - !type:CharacterJobRequirement
-    jobs:
-    - EnclaveEnlisted
-    - EnclaveNCO
-    - EnclaveJuniorOfficer
-    - EnclaveVertibirdPilot
-    - EnclaveSeniorOfficer
-    - EnclaveCommander
-    - EnclaveJuniorScientist
-    - EnclaveScientist
-    - EnclaveHeadScientist
-    - EnclaveRemnant
-  items:
-  - N14ClothingUniformJumpsuitEnclaveBlue
 
-- type: loadout
-  id: MisfitsLoadoutUniformEnclaveUniformGrey
-  category: Uniform
-  cost: 0
-  exclusive: true
-  requirements:
-  - !type:CharacterItemGroupRequirement
-    group: N14LoadoutUniform
-  - !type:CharacterJobRequirement
-    jobs:
-    - EnclaveEnlisted
-    - EnclaveNCO
-    - EnclaveJuniorOfficer
-    - EnclaveVertibirdPilot
-    - EnclaveSeniorOfficer
-    - EnclaveCommander
-    - EnclaveJuniorScientist
-    - EnclaveScientist
-    - EnclaveHeadScientist
-    - EnclaveRemnant
-  items:
-  - N14ClothingUniformJumpsuitEnclaveGrey
 
 # === Neck: NCR faction cloaks and mantles ===
 

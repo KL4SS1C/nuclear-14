@@ -1,0 +1,150 @@
+# Neck
+# All items in this section are restricted to the NCR Rangers.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Cloaks / Mantles / Scarves / Other
+
+# MARK: Cloaks
+- type: loadout
+  id: NWLoadoutNeckCloakNCRWoods
+  category: FactionMajorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRPatrolRanger
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRVeteranRanger
+        - NCRChiefRanger
+  items:
+    - N14ClothingNeckCloakNCRWoods
+
+- type: loadout
+  id: NWLoadoutNCRClothingNeckCloakRanger
+  category: FactionMajorNeck
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRFieldRanger # #Misfits Fix - renamed from NCRRanger
+  items:
+    - N14ClothingNeckCloakRanger
+
+# MARK: Mantles
+- type: loadout
+  id: NWLoadoutNCRClothingNeckOldMantle
+  category: FactionMajorNeck
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - ClothingNeckOldMantle
+
+# MARK: Scarves
+
+# MARK: Other
+- type: loadout
+  id: NWLoadoutNCRClothingNeckSaltRunnerDuster
+  category: FactionMajorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+        - NCRFieldRanger # Purely cosmetic, goes over armor
+        - NCRCitizen
+    - !type:CharacterDepartmentTimeRequirement
+      department: Rangers
+      min: 72000 # 1200 minutes
+  items:
+    - N14ClothingNeckSaltRunnerDuster
+
+- type: loadout
+  id: NWLoadoutNCRClothingNeckHighlandRangerDuster
+  category: FactionMajorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+        - NCRFieldRanger
+        - NCRCitizen
+    - !type:CharacterDepartmentTimeRequirement
+      department: Rangers
+      min: 72000 # 1200 minutes
+  items:
+    - N14ClothingNeckHighlandRangerDuster
+
+- type: loadout
+  id: NWLoadoutClothingNeckFourLeafDuster
+  category: FactionMajorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+        - NCRFieldRanger
+        - NCRCitizen
+    - !type:CharacterDepartmentTimeRequirement
+      department: Rangers
+      min: 72000 # 1200 minutes
+  items:
+    - N14ClothingNeckFourLeafDuster
+
+- type: loadout
+  id: NWLoadoutClothingNeckCaliforniaGirlDuster
+  category: FactionMajorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRVeteranRanger
+        - NCRFieldRanger
+        - NCRCitizen
+    - !type:CharacterDepartmentTimeRequirement
+      department: Rangers
+      min: 72000 # 1200 minutes
+  items:
+    - N14ClothingNeckCaliforniaGirlDuster
+
+- type: loadout
+  id: NWLoadoutNCRNeckCloakRangerPoncho
+  category: FactionMajorNeck
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingNeckCloakRangerPoncho

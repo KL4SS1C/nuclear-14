@@ -1,0 +1,136 @@
+# Head
+# All items in this section are restricted to the Eighties.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other 
+
+# MARK: Hats
+
+# MARK: Helmets
+- type: loadout
+  id: NWLoadoutHeadEightiesHelmetBlue
+  category: FactionMinorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EightiesTheBlock
+        - EightiesCylinders
+        - EightiesPistons
+        - EightiesOilers
+        - EightiesRoadRash
+  items:
+    - MisfitsClothingHeadBikeHelmet
+
+- type: loadout
+  id: NWLoadoutHeadEightiesHelmetWhite
+  category: FactionMinorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EightiesTheBlock
+        - EightiesCylinders
+        - EightiesPistons
+        - EightiesOilers
+        - EightiesRoadRash
+  items:
+    - MisfitsClothingHeadBikeHelmetWhite
+
+- type: loadout
+  id: NWLoadoutHeadEightiesHelmetRed
+  category: FactionMinorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EightiesTheBlock
+        - EightiesCylinders
+        - EightiesPistons
+        - EightiesOilers
+        - EightiesRoadRash
+  items:
+    - MisfitsClothingHeadBikeHelmetRed
+
+- type: loadout
+  id: NWLoadoutHeadEightiesHelmetBlack
+  category: FactionMinorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EightiesTheBlock
+        - EightiesCylinders
+        - EightiesPistons
+        - EightiesOilers
+        - EightiesRoadRash
+  items:
+    - MisfitsClothingHeadBikeHelmetBlack
+
+- type: loadout
+  id: NWLoadoutHeadEightiesHelmetYellow
+  category: FactionMinorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EightiesTheBlock
+        - EightiesCylinders
+        - EightiesPistons
+        - EightiesOilers
+        - EightiesRoadRash
+  items:
+    - MisfitsClothingHeadBikeHelmetYellow
+
+- type: loadout
+  id: NWLoadoutHeadEightiesHelmetOlive
+  category: FactionMinorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EightiesTheBlock
+        - EightiesCylinders
+        - EightiesPistons
+        - EightiesOilers
+        - EightiesRoadRash
+  items:
+    - MisfitsClothingHeadBikeHelmetOlive
+
+- type: loadout
+  id: NWLoadoutHeadEightiesHelmetBeige
+  category: FactionMinorHead
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EightiesTheBlock
+        - EightiesCylinders
+        - EightiesPistons
+        - EightiesOilers
+        - EightiesRoadRash
+  items:
+    - MisfitsClothingHeadBikeHelmetBeige
+# MARK: Eyes
+
+# MARK: Other

@@ -1,0 +1,274 @@
+# See the following file for existing categories: Resources\Prototypes\Loadouts\categories.yml
+# Resources/Prototypes/Loadouts/Categories/categories.yml
+# Resources\Locale\en-US\_Misfits\character-editor.ftl
+
+# Categories
+
+- type: loadoutCategory
+  id: NWHead
+  root: true
+  subCategories:
+  - Head
+  - Hats
+  - Helmets
+  - FactionMajorHead
+  - FactionMinorHead
+  - SupermutantHead
+  - OtherHead
+
+- type: loadoutCategory
+  id: NWItems
+  root: true
+  subCategories:
+  - Consumables
+  - Chems
+  - Instruments
+  - Smoking
+  - Spraypaints
+  - Belts
+  - Pins
+  - OtherItems
+  - Items
+
+- type: loadoutCategory
+  id: Weapons
+  root: true
+  subCategories:
+  - Ammunition
+  - Melee
+  - Pistols
+  - Rifles
+  - Shotguns
+  - SMGs
+  - OtherWeapons
+
+- type: loadoutCategory
+  id: NWMask
+  root: true
+  subCategories:
+  - Mask
+  - AnimalMasks
+  - ScarvesMask
+  - FactionMajorMask
+  - FactionMinorMask
+  - SupermutantMask
+  - OtherMask
+
+- type: loadoutCategory
+  id: NWNeck
+  root: true
+  subCategories:
+  - Neck
+  - Cloaks
+  - Mantles
+  - ScarvesNeck
+  - FactionMajorNeck
+  - FactionMinorNeck
+  - SupermutantNeck
+  - OtherNeck
+
+- type: loadoutCategory
+  id: NWOuter
+  root: true
+  subCategories:
+  - Outer
+  - Armor
+  - Coats
+  - FactionMajorOuter
+  - FactionMinorOuter
+  - SupermutantOuter
+  - OtherOuter
+
+- type: loadoutCategory
+  id: NWUniform
+  root: true
+  subCategories:
+  - Uniform
+  - Dresses
+  - Jumpsuits
+  - Suits
+  - FactionMajorUniform
+  - FactionMinorUniform
+  - SupermutantUniform
+  - OtherUniform
+
+- type: loadoutCategory
+  id: Bags
+  root: true
+  subCategories:
+  - Backpacks
+  - DuffelBags
+  - Satchels
+  - OtherBags
+
+# Subcategories
+
+## Head
+
+- type: loadoutCategory
+  id: OtherHead
+
+
+- type: loadoutCategory
+  id: FactionMajorHead
+
+- type: loadoutCategory
+  id: FactionMinorHead
+
+- type: loadoutCategory
+  id: Hats
+
+- type: loadoutCategory
+  id: Helmets
+
+- type: loadoutCategory
+  id: SupermutantHead
+
+## Items
+
+- type: loadoutCategory
+  id: OtherItems
+
+- type: loadoutCategory
+  id: Consumables
+
+- type: loadoutCategory
+  id: Chems
+
+- type: loadoutCategory
+  id: Instruments
+
+- type: loadoutCategory
+  id: Smoking
+
+- type: loadoutCategory
+  id: Spraypaints
+
+- type: loadoutCategory
+  id: Belts
+
+- type: loadoutCategory
+  id: Pins
+
+## Weapons
+
+- type: loadoutCategory
+  id: OtherWeapons
+
+- type: loadoutCategory
+  id: Ammunition
+
+- type: loadoutCategory
+  id: Melee
+
+- type: loadoutCategory
+  id: Pistols
+
+- type: loadoutCategory
+  id: Rifles
+
+- type: loadoutCategory
+  id: Shotguns
+
+- type: loadoutCategory
+  id: SMGs
+
+## Mask
+
+- type: loadoutCategory
+  id: OtherMask
+
+- type: loadoutCategory
+  id: AnimalMasks
+
+- type: loadoutCategory
+  id: FactionMajorMask
+
+- type: loadoutCategory
+  id: FactionMinorMask
+
+- type: loadoutCategory
+  id: ScarvesMask
+
+- type: loadoutCategory
+  id: SupermutantMask
+
+## Neck
+
+- type: loadoutCategory
+  id: OtherNeck
+
+- type: loadoutCategory
+  id: Cloaks
+
+- type: loadoutCategory
+  id: FactionMajorNeck
+
+- type: loadoutCategory
+  id: FactionMinorNeck
+
+- type: loadoutCategory
+  id: Mantles
+
+- type: loadoutCategory
+  id: ScarvesNeck
+
+- type: loadoutCategory
+  id: SupermutantNeck
+
+## Outer
+
+- type: loadoutCategory
+  id: OtherOuter
+
+- type: loadoutCategory
+  id: Armor
+
+- type: loadoutCategory
+  id: Coats
+
+- type: loadoutCategory
+  id: FactionMajorOuter
+
+- type: loadoutCategory
+  id: FactionMinorOuter
+
+- type: loadoutCategory
+  id: SupermutantOuter
+
+## Uniform
+
+- type: loadoutCategory
+  id: OtherUniform
+
+- type: loadoutCategory
+  id: Dresses
+
+- type: loadoutCategory
+  id: Jumpsuits
+
+- type: loadoutCategory
+  id: FactionMajorUniform
+
+- type: loadoutCategory
+  id: FactionMinorUniform
+
+- type: loadoutCategory
+  id: Suits
+
+- type: loadoutCategory
+  id: SupermutantUniform
+
+## Bags
+
+- type: loadoutCategory
+  id: OtherBags
+
+- type: loadoutCategory
+  id: Backpacks
+
+- type: loadoutCategory
+  id: DuffelBags
+  
+- type: loadoutCategory
+  id: Satchels

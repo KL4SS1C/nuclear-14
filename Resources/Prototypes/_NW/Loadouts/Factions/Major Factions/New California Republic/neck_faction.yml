@@ -1,0 +1,157 @@
+# Neck
+# All items in this section are restricted to the New California Republic.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Cloaks / Mantles / Scarves / Other
+
+# MARK: Cloaks
+- type: loadout
+  id: NWLoadoutNeckCloakNCR
+  category: FactionMajorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCadet
+        - NCRSoldier
+        - NCRPrivateFirstClass
+        - NCRWS
+        - NCREngineer
+        - NCRMedic
+        - NCRNCO
+        - NCRFirstSergeant
+        - NCRHeavyTrooper
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRCommander
+        - NCRMajor
+        - NCRDoctor
+        - NCRRO
+  items:
+    - N14ClothingNeckCloakNCR
+
+- type: loadout
+  id: NWLoadoutNeckCloakNCRSnow
+  category: FactionMajorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCadet
+        - NCRSoldier
+        - NCRPrivateFirstClass
+        - NCRWS
+        - NCREngineer
+        - NCRMedic
+        - NCRNCO
+        - NCRFirstSergeant
+        - NCRHeavyTrooper
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRCommander
+        - NCRMajor
+        - NCRDoctor
+        - NCRRO
+  items:
+    - N14ClothingNeckCloakNCRSnow
+
+- type: loadout
+  id: NWLoadoutNCRCloakNCRGhillie
+  category: FactionMajorNeck
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingNeckCloakGhillie
+
+- type: loadout
+  id: NWLoadoutNCRCloakNCRWoods
+  category: FactionMajorNeck
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRangerRecruit
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRVeteranRanger
+  items:
+    - N14ClothingNeckCloakNCRWoods
+
+# MARK: Mantles
+- type: loadout
+  id: NWLoadoutNeckNCRMantleQM
+  category: FactionMajorNeck
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRRO
+  items:
+    - N14ClothingNeckROmantleNCR
+
+- type: loadout
+  id: NWLoadoutNeckMantleNCR
+  category: FactionMajorNeck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutNeck
+    - !type:CharacterJobRequirement
+      jobs:
+        - NCRNCO
+        - NCRFirstSergeant
+        - NCRHeavyTrooper
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRCommander
+        - NCRMajor
+  items:
+    - N14ClothingNeckMantleNCR
+# MARK: Scarves
+
+# MARK: Other

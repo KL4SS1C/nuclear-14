@@ -1,0 +1,246 @@
+- type: characterItemGroup
+  id: NWLoadoutUniform
+  items:
+    - type: loadout
+      id: NWLoadoutUniformADPUniform
+    - type: loadout
+      id: NWLoadoutUniformMarlowdudsUniform
+    - type: loadout
+      id: NWLoadoutUniformIkedudsUniform
+    - type: loadout
+      id: NWLoadoutUniformHelendudsUniform
+    - type: loadout
+      id: NWLoadoutUniformMasondudsUniform
+    - type: loadout
+      id: NWLoadoutUniformDeadHorsesUniform
+    - type: loadout
+      id: NWLoadoutUniformSchlimmUniform
+    - type: loadout
+      id: NWLoadoutUniformSorrowsUniform
+    - type: loadout
+      id: NWLoadoutUniformRustwalkersUniform
+    - type: loadout
+      id: NWLoadoutUniformWhiteLegsUniform
+    - type: loadout
+      id: NWLoadoutSuperMutantGladiatorLoincloth
+    - type: loadout
+      id: NWClothingSuperMutantZootSuit
+    - type: loadout
+      id: NWLoadoutSuperMutantVaultSuit
+    - type: loadout
+      id: NWLoadoutSuperMutantTribalLoincloth
+    - type: loadout
+      id: NWLoadoutUniformKhansUniform
+    - type: loadout
+      id: NWLoadoutUniformKhansUniformShorts
+    - type: loadout
+      id: NWLoadoutUniform80sPants
+    - type: loadout
+      id: MisfitsLoadoutUniformEnclaveUniformBlue
+    - type: loadout
+      id: MisfitsLoadoutUniformEnclaveUniformGrey
+    - type: loadout
+      id: NWLoadoutBoSMidwestFieldScribe
+    - type: loadout
+      id: NWLoadoutNCRuniformPants
+    - type: loadout
+      id: NWLoadoutNCRuniformDesertPantsFull
+    - type: loadout
+      id: NWLoadoutNCRUniformNCRRecon
+    - type: loadout
+      id: NWLoadoutNCRUniformNCRReconLongSleeve
+    - type: loadout
+      id: NWLoadoutNCRUniformNCRShorts
+    - type: loadout
+      id: NWLoadoutNCRUniformNCRUtilityShirt
+    - type: loadout
+      id: NWLoadoutNCRUniformNCRFatigueShirt
+    - type: loadout
+      id: NWLoadoutNCRUniformNCRFatiguePants
+    - type: loadout
+      id: NWLoadoutNCRuniformV1
+    - type: loadout
+      id: NWLoadoutNCRuniformV2
+    - type: loadout
+      id: NWLoadoutNCRuniformV3
+    - type: loadout
+      id: NWLoadoutNCRClothingUniformRangerVeteranRed
+    - type: loadout
+      id: NWLoadoutNCRClothingUniformRangerVeteran
+    - type: loadout
+      id: NWLoadoutNCRClothingUniformRangerVeteranBlack
+    - type: loadout
+      id: NWLoadoutNCRClothingUniformRangerBlue
+    - type: loadout
+      id: NWLoadoutNCRClothingUniformRangerModif
+    - type: loadout
+      id: NWLoadoutNCRRangerRoman
+    - type: loadout
+      id: NWLoadoutUniversalMPUniformNCRDesert
+    - type: loadout
+      id: NWLoadoutUniversalMPUniformNCRSnow
+    - type: loadout
+      id: NWLoadoutUniversalOfficerUniformNCRDesert
+    - type: loadout
+      id:  NWLoadoutUniversalOfficerUniformNCRSnow
+    - type: loadout
+      id: NWLoadoutUniversalUniformBosRecon
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpskirtBOSBlack
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpskirtBOSGold
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpskirtBOSSilver
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpskirtRDFormal
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitBOSBlack
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitBOSGreen
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitBOSRed
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitBOSScribe
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitBOSSilver
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitBOSWashingtonFieldScribe
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitCaravanOveralls
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitCaravanShirt
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitCaravanSuit
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitEnclave
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitFudd
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitMilUniform
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitRCMP
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitRDFormal
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitTownGuard
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitTownGuardLight
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitVancouver
+    - type: loadout
+      id: NWLoadoutUniversalUniformJumpsuitVault
+    - type: loadout
+      id: NWLoadoutUniversalUniformNCRDesert
+    - type: loadout
+      id: NWLoadoutUniversalUniformNCRSnow
+    - type: loadout
+      id: NWLoadoutUniversalUniformRangerPatrol
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitVault14
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitAsylumDress
+    - type: loadout
+      id:  NWLoadoutUniformJumpsuitDetectiveAlt
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitBartenderAlt
+    - type: loadout
+      id:  NWLoadoutUniformJumpsuitRags
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitSettlerRags
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitCheckered
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitWastelandDoc
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitMerc
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitTrader
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitMerchant
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitMechanic
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitPreWarRelaxed
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitPreWarCasual
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitManagerSuit
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitPreWarManager
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitBlueSuit
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitPreWarLumberjack
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitCombat
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitBrahminFarmer
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitFollowers
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitCowboyBrown
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitCowboyGrey
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitTribal
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitWarriorTribal
+    - type: loadout
+      id: NWClothingUniformJumpsuittribalpantsm
+    - type: loadout
+      id: NWClothingUniformJumpsuittribalpantsf
+    - type: loadout
+      id: NWClothingUniformJumpsuittribalpantsnecklace
+    - type: loadout
+      id: NWClothingUniformJumpsuitdrylanderTribal
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtFalloutBlack
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtFalloutBlue
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtDressBlack
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtDressBlue
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtSundress
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtWastelandDoc
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtMerc
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtTribal
+    - type: loadout
+      id: NWLoadoutUniformDressAsymmetric
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitChinese
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtDressLongSleeve
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtDressVictorianRed
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtDressBlackTango
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtDressBlackTangoAlt
+    - type: loadout
+      id: NWLoadoutUniformJumpskirtDressFormalRed
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitDetectiveAltVault
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitCheckeredVault
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitPreWarRelaxedVault
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitPreWarCasualVault
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitPreWarManagerVault
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitBlueSuitVault
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitPreWarLumberjackVault
+    - type: loadout
+      id: NWClothingUniformJumpsuitOliveSweaterVault
+    - type: loadout
+      id: NWLoadoutNCRClothingUniformNCRCFUniform
+    - type: loadout
+      id: NWLoadoutUniformJumpsuitLegionnaireOther
+    

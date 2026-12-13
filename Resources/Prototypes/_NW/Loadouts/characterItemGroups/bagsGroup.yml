@@ -1,0 +1,53 @@
+- type: characterItemGroup
+  id: NWLoadoutBags
+  items:
+    - type: loadout
+      id: NWClothingBackpackTrekker
+    - type: loadout
+      id: NWClothingBackpackHiking
+    - type: loadout
+      id: NWClothingBackpackExplorer
+    - type: loadout
+      id: NWClothingBackpackMilitary
+    - type: loadout
+      id: NWClothingBackpackTribal
+    - type: loadout
+      id: NWClothingBackpackVaultBlueDark
+    - type: loadout
+      id: NWClothingBackpackVaultOrange
+    - type: loadout
+      id: NWClothingBackpackVaultGreen
+    - type: loadout
+      id: NWClothingBackpackVaultGreenDark
+    - type: loadout
+      id: NWClothingBackpackVaultPurple
+    - type: loadout
+      id: NWClothingBackpackVaultRed
+    - type: loadout
+      id: NWClothingBackpackRadioNCR
+    - type: loadout
+      id: NWLoadoutLegionBackpackCapeRed
+    - type: loadout
+      id: NWLoadoutLegionBackpackCapeBlack
+    - type: loadout
+      id: NWClothingBackpackDuffel
+    - type: loadout
+      id: NWClothingBackpackDuffelSalvage
+    - type: loadout
+      id: NWClothingBackpackDuffelMilitary
+    - type: loadout
+      id: NWClothingBackpackDuffelMilitaryMedical
+    - type: loadout
+      id: NWClothingBackpackSatchelTrekker
+    - type: loadout
+      id: NWClothingBackpackSatchelExplorer
+    - type: loadout
+      id: NWClothingBackpackSatchelTribal
+    - type: loadout
+      id: NWClothingBackpackSatchelMilitary
+    - type: loadout
+      id: NWClothingBackpackSatchelOld
+    - type: loadout
+      id: NWClothingBackpackSatchelMarching
+    - type: loadout
+      id: NWClothingBackpackRucksackEnclave

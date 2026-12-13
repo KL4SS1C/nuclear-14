@@ -1,0 +1,87 @@
+# Head
+# All items in this section are restricted to the Enclave.
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other
+
+# MARK: Hats
+- type: loadout
+  id: MisfitsLoadoutHeadEnclaveIntel
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveEnlisted
+        - EnclaveNCO
+        - EnclaveJuniorOfficer
+        - EnclaveVertibirdPilot
+        - EnclaveSeniorOfficer
+        - EnclaveCommander
+        - EnclaveReformer
+        - EnclaveScientist
+        - EnclaveJuniorScientist
+        - EnclaveHeadScientist
+        - EnclaveRemnant
+  items:
+    - N14ClothingHeadHatEnclaveIntel
+
+- type: loadout
+  id: MisfitsLoadoutHeadEnclavePeacekeeperCap
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveEnlisted
+        - EnclaveNCO
+        - EnclaveJuniorOfficer
+        - EnclaveVertibirdPilot
+        - EnclaveSeniorOfficer
+        - EnclaveCommander
+        - EnclaveReformer
+        - EnclaveRemnant
+  items:
+    - N14ClothingHeadHatEnclavePeacekeeperCap
+
+- type: loadout
+  id: MisfitsLoadoutHeadEnclaveOfficer
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveJuniorOfficer
+        - EnclaveVertibirdPilot
+        - EnclaveSeniorOfficer
+        - EnclaveCommander
+        - EnclaveReformer
+        - EnclaveRemnant
+  items:
+    - N14ClothingHeadHatEnclaveOfficer
+
+- type: loadout
+  id: MisfitsLoadoutHeadEnclaveScientist
+  category: FactionMinorHead
+  cost: 0
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveScientist
+        - EnclaveJuniorScientist
+        - EnclaveHeadScientist
+        - EnclaveRemnant
+  items:
+    - N14ClothingHeadHatEnclaveScientist
+# MARK: Helmets
+
+# MARK: Eyes
+
+# MARK: Other

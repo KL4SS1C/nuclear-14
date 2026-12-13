@@ -20,11 +20,11 @@
 
 - type: loadoutCategory
   id: Head
-  root: true
+  root: false # Nested in NWHead
 
 - type: loadoutCategory
   id: Items
-  root: true
+  root: false # Nested in NWItems
 
 #- type: loadoutCategory
 #  id: Jobs
@@ -295,15 +295,15 @@
 
 - type: loadoutCategory
   id: Mask
-  root: true
+  root: false # Nested in NWMask
 
 - type: loadoutCategory
   id: Neck
-  root: true
+  root: false # Nested in NWNeck
 
 - type: loadoutCategory
   id: Outer
-  root: true
+  root: false # Nested in NWOuter
 
 - type: loadoutCategory
   id: Shoes
@@ -315,4 +315,4 @@
 
 - type: loadoutCategory
   id: Uniform
-  root: true
+  root: false # Nested in NWUniform

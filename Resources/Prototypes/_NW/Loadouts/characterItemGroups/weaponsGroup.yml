@@ -1,0 +1,221 @@
+- type: characterItemGroup
+  id: NWLoadoutHandGuns
+  items:
+    - type: loadout
+      id: NWWeaponPistol22lr
+    - type: loadout
+      id: NWWeaponRevolver9mm
+    - type: loadout
+      id: NWWeaponPistol10mmPipe
+    - type: loadout
+      id: NWWeaponPistol9mm
+    - type: loadout
+      id: NWWeaponPistol45Colt
+    - type: loadout
+      id: NWWeaponPistol10mm
+    - type: loadout
+      id: NWWeaponPistol12mm
+    - type: loadout
+      id: NWWeaponPistol9mmChinese
+    - type: loadout
+      id: NWWeaponPistolWebley
+    - type: loadout
+      id: NWWeaponRevolver44Magnum
+    - type: loadout
+      id: NWWeaponLaserRevolver
+    - type: loadout
+      id: NWWeaponLaserPistol
+    - type: loadout
+      id: NWWeaponPistolEnclaveRemnants10mm
+
+- type: characterItemGroup
+  id: NWLoadoutAmmo
+  items:
+    - type: loadout
+      id: NWSpeedLoader9
+    - type: loadout
+      id: NWSpeedLoader44
+    - type: loadout
+      id: NWMagazinePistol9mm
+    - type: loadout
+      id: NWMagazinePistol22lr
+    - type: loadout
+      id: NWMagazinePistol10mm
+    - type: loadout
+      id: NWMagazinePistol45
+    - type: loadout
+      id: NWMagazinePistol12mm
+    - type: loadout
+      id: NWPowerCellSmall
+ 
+- type: characterItemGroup
+  id: NWLoadoutAmmoBig
+  items:
+    - type: loadout
+      id: NWMagazineShotgun12
+    - type: loadout
+      id: NWMagazineShotgun20
+    - type: loadout
+      id: NWMagazineSMG9mm
+    - type: loadout
+      id: NWMagazineSMG10mm
+    - type: loadout
+      id: NWMagazine45SubMachineGun
+    - type: loadout
+      id: NWMagazine762AmmoShort
+    - type: loadout
+      id: NWMagazineSMG12mm
+    - type: loadout
+      id: NWMagazine762Rifle
+    - type: loadout
+      id: NWMagazine556Rifle
+    - type: loadout
+      id: NWLongMagazine556Rifle
+    - type: loadout
+      id: NWClipMagazine308Rifle
+
+- type: characterItemGroup
+  id: NWLoadoutHeavyWeapons
+  items:
+    - type: loadout
+      id: NWWeaponShotgunDoubleBarrel
+    - type: loadout
+      id: NWWeaponShotgunCaravan
+    - type: loadout
+      id: NWWeaponShotgunLever
+    - type: loadout
+      id: NWWeaponShotgun
+    - type: loadout
+      id: NWWeaponShotgunRiot
+    - type: loadout
+      id: NWWeaponShotgunAuto
+    - type: loadout
+      id: NWWeaponShotgunBlowback
+    - type: loadout
+      id: NWWeaponShotgunChinese
+    - type: loadout
+      id: NWWeaponShotgunCanadian
+    - type: loadout
+      id: NWWeaponSMG9mm
+    - type: loadout
+      id: NWWeaponSMG9mmCanadian
+    - type: loadout
+      id: NWWeaponSMG10mm
+    - type: loadout
+      id: NWWeaponSMG10mmSuppressed
+    - type: loadout
+      id: NWWeaponSMG10mmChinese
+    - type: loadout
+      id: NWWeaponSMG45
+    - type: loadout
+      id: NWWeaponSMG12mm
+    - type: loadout
+      id: NWTribalClub
+    - type: loadout
+      id: NWWeaponRifle556R91
+    - type: loadout
+      id: NWWeaponRifle556Service
+    - type: loadout
+      id: NWWeaponRifle556CarbineOld
+    - type: loadout
+      id: NWWeaponRifle762M14
+    - type: loadout
+      id: NWWeaponRifle762SKS
+    - type: loadout
+      id: NWWeaponRifle762Fal
+    - type: loadout
+      id: NWWeaponRifle762Canadian
+    - type: loadout
+      id: NWWeaponRifle762Chinese
+    - type: loadout
+      id: NWWeaponRifle762Marksman
+    - type: loadout
+      id: NWWeaponRifle556Carbine
+    - type: loadout
+      id: NWWeaponRifle556EM2
+    - type: loadout
+      id: NWWeaponSniper556VarmintRifle
+    - type: loadout
+      id: NWWeaponSniperHunting
+    - type: loadout
+      id: NWWeaponSniper44LeverCarbine
+    - type: loadout
+      id: NWWeaponRifle308Battle
+    - type: loadout
+      id: NWWeaponRifle556Pipe
+    - type: loadout
+      id: NWWeaponSMG10mmPipe
+    - type: loadout
+      id: NWWeaponSMG12mmPipe
+    - type: loadout
+      id: NWWeaponLaserRifleMakeshift
+    - type: loadout
+      id: NWTrenchClub
+    - type: loadout
+      id: NWWLoadoutWeaponRifleM1GarandNewGlory
+
+- type: characterItemGroup
+  id: NWLoadoutAmmoBox
+  items:
+   - type: loadout
+     id: NWMagazineBox12gauge
+   - type: loadout
+     id: NWMagazineBox20gauge
+   - type: loadout
+     id: NWMagazineBox9mm
+   - type: loadout
+     id: NWMagazineBox10mm
+   - type: loadout
+     id: NWMagazineBox22
+   - type: loadout
+     id: NWMagazineBox45
+   - type: loadout
+     id: NWMagazineBox556
+   - type: loadout
+     id: NWMagazineBox12
+   - type: loadout
+     id: NWMagazineBox44
+   - type: loadout
+     id: NWMagazineBox762
+   - type: loadout
+     id: NWMagazineBox308
+
+- type: characterItemGroup 
+  id: NWLoadoutMelee
+  items:
+    - type: loadout
+      id: NWTribalHatchet
+    - type: loadout
+      id: NWTribalMachete
+    - type: loadout
+      id: NWKitchenKnife
+    - type: loadout
+      id: NWBrassKnife
+    - type: loadout
+      id: NWWastelandTribalSpear
+    - type: loadout
+      id: NWHatchet
+    - type: loadout
+      id: NWPoliceBaton
+    - type: loadout
+      id: NWMachete
+    - type: loadout
+      id: NWTribalSword
+    - type: loadout
+      id: NWGladiusLegion
+    - type: loadout
+      id: NWLongSword
+    - type: loadout
+      id: NWGladius
+    - type: loadout
+      id: NWChineseSword
+    - type: loadout
+      id: NWCeremonialSwordCent
+    - type: loadout
+      id: NWCaneBlade
+    - type: loadout
+      id: NWThrowingKnife
+    - type: loadout
+      id: NWThrowingKnivesKit
+    - type: loadout
+      id: NWThrowingBrick

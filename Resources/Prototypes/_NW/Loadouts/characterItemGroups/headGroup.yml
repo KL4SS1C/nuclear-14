@@ -1,0 +1,211 @@
+- type: characterItemGroup
+  id: NWLoadoutHead
+  items:
+    - type: loadout
+      id: NWLoadoutHeadHeadAHPhelmet
+    - type: loadout
+      id: NWLoadoutHeadHeadSchlimmHat
+    - type: loadout
+      id: NWLoadoutHeadHeadMarlowHat
+    - type: loadout
+      id: NWClothingSuperMutantSkullHelmetTribal
+    - type: loadout
+      id: NWClothingSuperMutantZootHat
+    - type: loadout
+      id: NWLoadoutSuperMutantRangerHatAlt
+    - type: loadout
+      id: NWLoadoutSuperMutantGladiatorHelmet
+    - type: loadout
+      id: NWLoadoutSuperMutantScavengedHelmet
+    - type: loadout
+      id: NWLoadoutHeadKhanHelmet
+    - type: loadout
+      id: NWLoadoutHeadKhanFurHelmet
+    - type: loadout
+      id: NWLoadoutHeadKhanFullHelmet
+    - type: loadout
+      id: NWLoadoutHeadWoodBoonie
+    - type: loadout
+      id: NWLoadoutHeadWinterBoonie
+    - type: loadout
+      id: NWLoadoutHeadDesertBoonie
+    - type: loadout
+      id: NWLoadoutHeadArmyBeret
+    - type: loadout
+      id: NWLoadoutHeadArmyBeretAirborne
+    - type: loadout
+      id: NWLoadoutHeadArmyBeretSpecial
+    - type: loadout
+      id: NWLoadoutHeadAntlerSkull
+    - type: loadout
+      id: NWLoadoutHeadRedBandana
+    - type: loadout
+      id: NWLoadoutHeadNCRSidecap
+    - type: loadout
+      id: NWLoadoutHeadNCRBeretOfficer
+    - type: loadout
+      id: NWLoadoutHeadNCRBeretMedic
+    - type: loadout
+      id: NWLoadoutHeadNCRBeretQM
+    - type: loadout
+      id: NWLoadoutHeadNCRSlouch
+    - type: loadout
+      id: NWLoadoutHeadArmyBeretRanger
+    - type: loadout
+      id: NWLoadoutHeadNCRBeretRecon
+    - type: loadout
+      id: NWLoadoutHeadRanger
+    - type: loadout
+      id: NWLoadoutHeadRangerB
+    - type: loadout
+      id: NWLoadoutHeadBrotherhoodCap
+    - type: loadout
+      id: NWLoadoutHeadBrotherhoodBeret
+    - type: loadout
+      id: NWLoadoutHeadBrotherhoodFieldCap
+    - type: loadout
+      id: MisfitsLoadoutHeadEnclaveIntel
+    - type: loadout
+      id: MisfitsLoadoutHeadEnclavePeacekeeperCap
+    - type: loadout
+      id: MisfitsLoadoutHeadEnclaveOfficer
+    - type: loadout
+      id: MisfitsLoadoutHeadEnclaveScientist
+    - type: loadout
+      id: NWLoadoutHeadDeputy
+    - type: loadout
+      id: NWLoadoutHeadSheriff
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetBlue
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetWhite
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetRed
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetBlack
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetYellow
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetOlive
+    - type: loadout
+      id: NWLoadoutHeadEightiesHelmetBeige
+    - type: loadout
+      id: NWLoadoutNCRWhiteBoonie
+    - type: loadout
+      id: NWLoadoutNCRGreenBoonie
+    - type: loadout
+      id: NWLoadoutNCRBrownBoonie
+    - type: loadout
+      id: NWLoadoutNCRStetson
+    - type: loadout
+      id: NWLoadoutNCRClothingHeadHatRangerHelmetFox2
+    - type: loadout
+      id: NWLoadoutNCRClothingHeadHatRangerHelmetPrice2
+    - type: loadout
+      id: NWLoadoutNCRClothingHeadHatSaltRunnerHelmet
+    - type: loadout
+      id: NWLoadoutClothingHeadFourLeafRangerHelmet
+    - type: loadout
+      id: NWLoadoutClothingHeadHighlandRangerHelmet
+    - type: loadout
+      id: NWLoadoutClothingHeadCanOpenerRangerHelmet
+    - type: loadout
+      id: NWLoadoutClothingHeadTheDevoutRangerHelmet
+    - type: loadout
+      id: NWLoadoutClothingHeadDemoExpertRangerHelmet
+    - type: loadout
+      id: NWLoadoutClothingHeadHardCaseRangerHelmet
+    - type: loadout
+      id: NWClothingDrylanderGoggles
+    - type: loadout
+      id: NWClothingHeadTakerwraps
+    - type: loadout
+      id: NWClothingTribalHeadWraps
+    - type: loadout
+      id: NWClothingTribalHood
+    - type: loadout
+      id: NWClothingTribalShamanHat
+    - type: loadout
+      id: NWClothingTribalShemagh
+    - type: loadout
+      id: NWClothingTribalHunterHood
+    - type: loadout
+      id: NWClothingTribalShamanHeadband
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatCaravanRailwayman
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatCaravanBoss
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatCaravanEmployee
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatChinese
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatHoodBlackRobe
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatHoodLeatherCloak
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatHoodLeatherRobe
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatHoodScribeTabard
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatMountie
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatTownGuard
+    - type: loadout
+      id: NWLoadoutUniversalHeadHatVancouver
+    - type: loadout
+      id: NWLoadoutUniversalHeadTribalCloakHood
+    - type: loadout
+      id: NWLoadoutUniversalHeadTribalCloakHoodBr
+    - type: loadout
+      id: NWLoadoutHeadHatTrucker
+    - type: loadout
+      id: NWLoadoutHeadHatBeanie
+    - type: loadout
+      id: NWLoadoutHeadHatHeadscarf
+    - type: loadout
+      id: NWLoadoutHeadHatBandit
+    - type: loadout
+      id: NWLoadoutHeadHatTribalOutcastHood
+    - type: loadout
+      id: NWClothingHeadHatCowboyGrey
+    - type: loadout
+      id: NWClothingHeadHatCowboyGreyBanded
+    - type: loadout
+      id: NWClothingHeadHatCowboyBrown
+    - type: loadout
+      id: NWClothingTribalMuffaloskull
+    - type: loadout
+      id: NWClothingTribalRadstagSkull
+    - type: loadout
+      id: NWClothingHeadHatCombatHelmet
+    - type: loadout
+      id: NWClothingHeadHatPressHelmet
+    - type: loadout
+      id: NWClothingHeadHatLightBaseballHelmet
+    - type: loadout
+      id: NWClothingHeadHatChineseHelmet
+    - type: loadout
+      id: NWClothingHeadHatPrewarMilitaryHelmet
+    - type: loadout
+      id: NWClothingHeadHatChineseHelmetMk2
+    - type: loadout
+      id: NWVaultClothingHeadHatFlatBlack
+    - type: loadout
+      id: NWVaultClothingHeadHatFlatBrown
+    - type: loadout
+      id: NWVaultClothingHeadHatFedoraBlack
+    - type: loadout
+      id: NWVaultClothingHeadHatFedoraChoc
+    - type: loadout
+      id: NWClothingHeadHatVaultCap
+    - type: loadout
+      id: NWClothingHeadHatEnclaveReconHelmet
+    - type: loadout
+      id: NWClothingHeadHatEnclaveZuluReconHelmet
+    - type: loadout
+      id: NWClothingHeadHatEnclaveNovemberReconHelmet
+    - type: loadout
+      id: NWLoadoutLegionExplorerVeteranHelmet
+    - type: loadout
+      id: NWLoadoutClothingNeckNCRMPBeret

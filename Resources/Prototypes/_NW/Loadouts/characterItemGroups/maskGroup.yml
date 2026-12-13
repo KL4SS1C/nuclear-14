@@ -1,0 +1,75 @@
+- type: characterItemGroup
+  id: NWLoadoutMask
+  items:
+    - type: loadout
+      id: NWLoadoutNCRMaskBalaclava
+    - type: loadout
+      id: NWLoadoutClothingHatSaltRunnerMask
+    - type: loadout
+      id: NWLoadoutClothingHatTheDevoutMask
+    - type: loadout
+      id: NWLoadoutClothingMaskWeatheredGasMask
+    - type: loadout
+      id: NWLoadoutClothingMaskGasRangerBroken
+    - type: loadout
+      id: NWLoadoutNCRmaskDesert
+    - type: loadout
+      id: NWLoadoutNCRGasMaskDesert
+    - type: loadout
+      id: NWLoadoutNCRClothingMaskGasRangerPrice2
+    - type: loadout
+      id: NWLoadoutNCRClothingMaskGasRangerModif2
+    - type: loadout
+      id: NWLoadoutNCRClothingMaskGasRanger2
+    - type: loadout
+      id: NWLoadoutUniversalMaskBlackBalaclava
+    - type: loadout
+      id: NWLoadoutUniversalMaskBlueMask
+    - type: loadout
+      id: NWLoadoutUniversalMaskBrownMask
+    - type: loadout
+      id: NWLoadoutUniversalMaskGreenMask
+    - type: loadout
+      id: NWLoadoutUniversalMaskOrangeMask
+    - type: loadout
+      id: NWLoadoutUniversalMaskPatriotMask
+    - type: loadout
+      id: NWLoadoutUniversalMaskRedMask
+    - type: loadout
+      id: NWClothingMaskBat
+    - type: loadout
+      id: NWClothingMaskBat
+    - type: loadout
+      id: NWClothingMaskFox
+    - type: loadout
+      id: NWClothingMaskBee
+    - type: loadout
+      id: NWClothingMaskJackal
+    - type: loadout
+      id: NWClothingMaskRaven
+    - type: loadout
+      id: NWClothingMaskWhiteBalaclava
+    - type: loadout
+      id: NWClothingMaskBreather
+    - type: loadout
+      id: NWClothingMaskGasMinerVault
+    - type: loadout
+      id: NWLoadoutMaskBoSMidwestLiner
+    - type: loadout
+      id: NWLoadoutMaskBoSMidwestLinerBlack
+    - type: loadout
+      id: NWLoadoutMaskBoSMidwestLinerElite
+    - type: loadout
+      id: NWLoadoutMaskSterile
+    - type: loadout
+      id: NWLoadoutMaskMuzzle
+    - type: loadout
+      id: NWLoadoutMaskGas
+    - type: loadout
+      id: NWLoadoutMaskBandWhite
+    - type: loadout
+      id: NWLoadoutMaskBandSkull
+    - type: loadout
+      id: NWLoadoutMaskNeckGaiterWhite
+    - type: loadout
+      id: NWClothingMaskBear

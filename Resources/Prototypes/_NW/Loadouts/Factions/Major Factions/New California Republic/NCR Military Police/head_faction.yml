@@ -1,0 +1,28 @@
+# Head
+# All items in this section are restricted to the NCR Military Police
+# Items may provide additional protection or serve a cosmetic purpose.
+# Hats / Helmets / Eyes / Other
+
+# MARK: Hats
+- type: loadout
+  id: NWLoadoutClothingNeckNCRMPBeret
+  category: FactionMajorHead
+  cost: 2
+  exclusive: true
+  requirements:
+  - !type:CharacterItemGroupRequirement
+      group: NWLoadoutHead
+  - !type:CharacterJobRequirement
+    jobs:
+    - NCRMilitaryPoliceCaptain
+  - !type:CharacterPlaytimeRequirement
+    tracker: NCRMilitaryPoliceCaptain
+    min: 72000 # 20 hours veterancy unlock
+  items:
+  - N14ClothingHeadHatNCRMPBeret
+
+# MARK: Helmets
+
+# MARK: Eyes
+
+# MARK: Other

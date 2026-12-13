@@ -1,0 +1,53 @@
+# Outer
+# All items in this section are restricted to the Townsfolk
+# Items may provide additional protection or serve a cosmetic purpose.
+# Armor / Coats / Other
+
+# MARK: Armor
+
+# MARK: Coats
+- type: loadout
+  id: NWClothingOuterTownCoat
+  category: FactionMinorOuter
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+   - N14ClothingOuterTownCoat
+
+- type: loadout
+  id: NWClothingOuterTownMediumCoat
+  category: FactionMinorOuter
+  cost: 1
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: NWLoadoutOuter
+    - !type:CharacterDepartmentRequirement # Forge-Change
+      inverted: true
+      departments:
+      - Vault
+      - BrotherhoodOfSteel
+      - BrotherhoodOfSteelLancers
+      - NCR
+      - CaesarLegion
+      - Rangers
+      - Eighties
+      - MilitaryPolice
+      - Tribe
+    - !type:CharacterJobRequirement # Forge-Change
+      inverted: true
+      jobs:
+      - BoSMidSerf
+      - CaesarLegionSlave
+      - NCRPrisoner
+  items:
+    - N14ClothingOuterTownMediumCoat
+# MARK: Other
+
