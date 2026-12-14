@@ -106,6 +106,11 @@ namespace Content.YAMLLinter
                 }
 
                 fieldErrors = protoMan.ValidateStaticFields(prototypes);
+                foreach (var type in instance.ResolveDependency<IReflectionManager>().FindAllTypes())
+                {
+                    if (!type.IsAbstract)
+                        fieldErrors.AddRange(Content.Server._NW.Compatibility.NWLegacyPrototypeValidation.Validate(type, prototypes));
+                }
             });
 
             return (yamlErrors, fieldErrors);
