@@ -216,6 +216,9 @@
         whitelist:
           tags:
           - NWvehicleSnowplow
+  - type: ContainerContainer
+    containers:
+      nw_plow: !type:ContainerSlot {}
   - type: ItemMapper
     containerWhitelist:
     - nw_plow

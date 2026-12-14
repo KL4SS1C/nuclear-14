@@ -1,6 +1,7 @@
 using System.Numerics;
 using Content.Shared._NW.Vehicles;
 using Content.Shared.ActionBlocker;
+using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Damage;
 using Content.Shared.Interaction;
 using Content.Shared.Verbs;
@@ -116,6 +117,13 @@ public sealed partial class NWVehicleSystem
             Armed = vehicle.GunnerSeat >= 0,
             Overlights = vehicle.HasOverlights,
         };
+        // A vehicle can have an inspection panel without any equipment slots.
+        if (!HasComp<ItemSlotsComponent>(hull))
+        {
+            _ui.SetUiState(target, NWVehicleInspectionUiKey.Key, state);
+            return;
+        }
+
         if (_equipmentSlots.TryGetSlot(hull, "nw_plow", out var plow))
         {
             state.HasPlowSlot = true;
@@ -148,6 +156,9 @@ public sealed partial class NWVehicleSystem
             _ui.CloseUi(ent.Owner, NWVehicleInspectionUiKey.Key, user);
             return;
         }
+        if (args.Command != NWVehicleInspectionCommand.Repair && !HasComp<ItemSlotsComponent>(hull))
+            return;
+
         var ok = false;
         switch (args.Command)
         {
