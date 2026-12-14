@@ -86,7 +86,7 @@ public sealed class WarcrySystem : EntitySystem
         _actions.AddAction(uid, ref component.ActionEntity, component.Action);
     }
 
-    private void OnWarcryShutdown(EntityUid uid, WarcryComponent component, ComponentShutdown args)
+    private void OnWarcryShutdown(EntityUid uid, WarcryComponent component, ref ComponentShutdown args)
     {
         _actions.RemoveAction(uid, component.ActionEntity);
     }

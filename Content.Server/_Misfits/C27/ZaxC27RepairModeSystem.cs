@@ -134,7 +134,7 @@ public sealed class ZaxC27RepairModeSystem : EntitySystem
         args.Handled = true;
     }
 
-    private void OnActiveShutdown(EntityUid uid, ZaxC27RepairModeActiveComponent component, ComponentShutdown args)
+    private void OnActiveShutdown(EntityUid uid, ZaxC27RepairModeActiveComponent component, ref ComponentShutdown args)
     {
         if (TerminatingOrDeleted(uid))
             return;
@@ -148,7 +148,7 @@ public sealed class ZaxC27RepairModeSystem : EntitySystem
         _movement.RefreshMovementSpeedModifiers(uid);
     }
 
-    private void OnTransitionShutdown(EntityUid uid, ZaxC27RepairModeTransitionComponent component, ComponentShutdown args)
+    private void OnTransitionShutdown(EntityUid uid, ZaxC27RepairModeTransitionComponent component, ref ComponentShutdown args)
     {
         if (!TerminatingOrDeleted(uid))
             _movement.RefreshMovementSpeedModifiers(uid);

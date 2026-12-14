@@ -251,7 +251,7 @@ public sealed class ThrusterSystem : EntitySystem
         }
     }
 
-    private void OnThrusterShutdown(EntityUid uid, ThrusterComponent component, ComponentShutdown args)
+    private void OnThrusterShutdown(EntityUid uid, ThrusterComponent component, ref ComponentShutdown args)
     {
         DisableThruster(uid, component);
     }

@@ -115,7 +115,7 @@ public abstract class SwitchableOverlaySystem<TComp, TEvent> : EntitySystem
             args.AddAction(ref ent.Comp.ToggleActionEntity, ent.Comp.ToggleAction);
     }
 
-    private void OnShutdown(EntityUid uid, TComp component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, TComp component, ref ComponentShutdown args)
     {
         if (component.IsEquipment)
             return;

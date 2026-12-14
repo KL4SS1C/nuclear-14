@@ -119,7 +119,7 @@ public sealed class RespawnSpawnerSystem : EntitySystem
             EnsureSpawned(uid, comp);
     }
 
-    private void OnSpawnerShutdown(EntityUid uid, RespawnSpawnerComponent comp, ComponentShutdown args)
+    private void OnSpawnerShutdown(EntityUid uid, RespawnSpawnerComponent comp, ref ComponentShutdown args)
     {
         RemovePending(comp);
 

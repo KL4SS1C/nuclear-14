@@ -83,13 +83,13 @@ public abstract class SharedActionsSystem : EntitySystem
         Dirty(uid, component);
     }
 
-    private void OnActionShutdown(EntityUid uid, BaseActionComponent component, ComponentShutdown args)
+    private void OnActionShutdown(EntityUid uid, BaseActionComponent component, ref ComponentShutdown args)
     {
         if (component.AttachedEntity != null && !TerminatingOrDeleted(component.AttachedEntity.Value))
             RemoveAction(component.AttachedEntity.Value, uid, action: component);
     }
 
-    private void OnShutdown(EntityUid uid, ActionsComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, ActionsComponent component, ref ComponentShutdown args)
     {
         foreach (var act in component.Actions)
         {

@@ -104,7 +104,7 @@ public sealed class NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
         }
     }
 
-    private void OnShutdown(EntityUid uid, NetworkConfiguratorComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, NetworkConfiguratorComponent component, ref ComponentShutdown args)
     {
         ClearDevices(uid, component);
 

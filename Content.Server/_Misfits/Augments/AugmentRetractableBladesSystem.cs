@@ -77,7 +77,7 @@ public sealed class AugmentRetractableBladesSystem : EntitySystem
         _popup.PopupEntity(Loc.GetString("augment-retractable-blades-retract"), performer, performer);
     }
 
-    private void OnShutdown(EntityUid uid, AugmentRetractableBladesComponent comp, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, AugmentRetractableBladesComponent comp, ref ComponentShutdown args)
     {
         // If removed while deployed, clean up the blade entity
         if (comp.BladeEntity is { } blade && !Deleted(blade))

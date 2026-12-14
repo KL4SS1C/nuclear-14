@@ -59,7 +59,7 @@ namespace Content.Server.Psionics
             SetCanSeePsionicInvisiblity(uid, true);
         }
 
-        private void OnInsulShutdown(EntityUid uid, PsionicInsulationComponent component, ComponentShutdown args)
+        private void OnInsulShutdown(EntityUid uid, PsionicInsulationComponent component, ref ComponentShutdown args)
         {
             SetCanSeePsionicInvisiblity(uid, false);
 
@@ -86,7 +86,7 @@ namespace Content.Server.Psionics
         }
 
 
-        private void OnInvisShutdown(EntityUid uid, PsionicallyInvisibleComponent component, ComponentShutdown args)
+        private void OnInvisShutdown(EntityUid uid, PsionicallyInvisibleComponent component, ref ComponentShutdown args)
         {
             if (TryComp<VisibilityComponent>(uid, out var visibility))
             {

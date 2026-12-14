@@ -52,7 +52,6 @@ namespace Content.Server.Shuttles.Systems
             SubscribeLocalEvent<DockingComponent, ComponentStartup>(OnStartup);
             SubscribeLocalEvent<DockingComponent, ComponentShutdown>(OnShutdown);
             SubscribeLocalEvent<DockingComponent, AnchorStateChangedEvent>(OnAnchorChange);
-            SubscribeLocalEvent<DockingComponent, ReAnchorEvent>(OnDockingReAnchor);
 
             SubscribeLocalEvent<DockingComponent, BeforeDoorAutoCloseEvent>(OnAutoClose);
 
@@ -92,7 +91,7 @@ namespace Content.Server.Shuttles.Systems
                 args.Cancel();
         }
 
-        private void OnShutdown(EntityUid uid, DockingComponent component, ComponentShutdown args)
+        private void OnShutdown(EntityUid uid, DockingComponent component, ref ComponentShutdown args)
         {
             if (component.DockedWith == null ||
                 EntityManager.GetComponent<MetaDataComponent>(uid).EntityLifeStage > EntityLifeStage.MapInitialized)
@@ -180,14 +179,15 @@ namespace Content.Server.Shuttles.Systems
 
         private void OnAnchorChange(Entity<DockingComponent> entity, ref AnchorStateChangedEvent args)
         {
+            if (args.Reanchoring)
+                return;
+
             if (!args.Anchored)
             {
                 Undock(entity);
+                return;
             }
-        }
 
-        private void OnDockingReAnchor(Entity<DockingComponent> entity, ref ReAnchorEvent args)
-        {
             var uid = entity.Owner;
             var component = entity.Comp;
 

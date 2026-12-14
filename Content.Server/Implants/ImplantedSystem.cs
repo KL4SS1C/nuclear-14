@@ -17,7 +17,7 @@ public sealed partial class ImplanterSystem
         component.ImplantContainer.OccludesLight = false;
     }
 
-    private void OnShutdown(EntityUid uid, ImplantedComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, ImplantedComponent component, ref ComponentShutdown args)
     {
         //If the entity is deleted, get rid of the implants
         _container.CleanContainer(component.ImplantContainer);

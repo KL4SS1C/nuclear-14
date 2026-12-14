@@ -65,7 +65,7 @@ namespace Content.Server.Abilities.Psionics
 
         }
 
-        private void OnEnd(EntityUid uid, PsionicInvisibilityUsedComponent component, ComponentShutdown args)
+        private void OnEnd(EntityUid uid, PsionicInvisibilityUsedComponent component, ref ComponentShutdown args)
         {
             if (Terminating(uid))
                 return;

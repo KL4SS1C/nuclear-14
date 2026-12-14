@@ -152,7 +152,7 @@ public sealed class TribalHuntSystem : EntitySystem
         _actions.AddAction(uid, ref component.StartActionEntity, component.StartAction);
     }
 
-    private void OnLeaderShutdown(EntityUid uid, TribalHuntLeaderComponent component, ComponentShutdown args)
+    private void OnLeaderShutdown(EntityUid uid, TribalHuntLeaderComponent component, ref ComponentShutdown args)
     {
         _actions.RemoveAction(uid, component.StartActionEntity);
     }
@@ -166,7 +166,7 @@ public sealed class TribalHuntSystem : EntitySystem
             SendUiUpdate(uid, BuildStatusText());
     }
 
-    private void OnParticipantShutdown(EntityUid uid, TribalHuntParticipantComponent component, ComponentShutdown args)
+    private void OnParticipantShutdown(EntityUid uid, TribalHuntParticipantComponent component, ref ComponentShutdown args)
     {
         _actions.RemoveAction(uid, component.OpenTrackerActionEntity);
         _actions.RemoveAction(uid, component.StartMinorHuntActionEntity);
@@ -590,7 +590,7 @@ public sealed class TribalHuntSystem : EntitySystem
         CompleteHunt();
     }
 
-    private void OnLegendaryCreatureShutdown(EntityUid uid, LegendaryCreatureComponent component, ComponentShutdown args)
+    private void OnLegendaryCreatureShutdown(EntityUid uid, LegendaryCreatureComponent component, ref ComponentShutdown args)
     {
         if (_stage != TribalHuntStage.Active || _huntType != TribalHuntType.Legendary || !_activeHuntTargets.Contains(uid))
             return;
@@ -620,7 +620,7 @@ public sealed class TribalHuntSystem : EntitySystem
         BroadcastUiToDepartment(_targetDepartment, BuildStatusText());
     }
 
-    private void OnMinorHuntCreatureShutdown(EntityUid uid, MinorHuntCreatureComponent component, ComponentShutdown args)
+    private void OnMinorHuntCreatureShutdown(EntityUid uid, MinorHuntCreatureComponent component, ref ComponentShutdown args)
     {
         if (_stage != TribalHuntStage.Active || _huntType != TribalHuntType.Minor || !_activeHuntTargets.Contains(uid))
             return;

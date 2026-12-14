@@ -44,7 +44,7 @@ public sealed class AugmentTargetingHudSystem : EntitySystem
         _popup.PopupEntity(Loc.GetString("augment-targeting-hud-online"), body, body);
     }
 
-    private void OnShutdown(EntityUid uid, AugmentTargetingHudComponent comp, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, AugmentTargetingHudComponent comp, ref ComponentShutdown args)
     {
         // Find the body this implant was in and remove the marker
         if (!TryComp<SubdermalImplantComponent>(uid, out var implant)

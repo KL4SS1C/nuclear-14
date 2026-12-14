@@ -164,7 +164,7 @@ public sealed class MysteriousStrangerSystem : EntitySystem
         QueueDel(uid);
     }
 
-    private void OnStrangerShutdown(EntityUid uid, MysteriousStrangerComponent component, ComponentShutdown args)
+    private void OnStrangerShutdown(EntityUid uid, MysteriousStrangerComponent component, ref ComponentShutdown args)
     {
         if (!TryComp<MysteriousStrangerVisionComponent>(component.Target, out var vision))
             return;
@@ -174,7 +174,7 @@ public sealed class MysteriousStrangerSystem : EntitySystem
             RemCompDeferred<MysteriousStrangerVisionComponent>(component.Target);
     }
 
-    private void OnVisionShutdown(EntityUid uid, MysteriousStrangerVisionComponent component, ComponentShutdown args)
+    private void OnVisionShutdown(EntityUid uid, MysteriousStrangerVisionComponent component, ref ComponentShutdown args)
     {
         if (TryComp<EyeComponent>(uid, out var eye))
             _eye.SetVisibilityMask(uid, eye.VisibilityMask & ~(int) VisibilityFlags.MysteriousStranger, eye);

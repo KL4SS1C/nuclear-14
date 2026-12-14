@@ -23,10 +23,8 @@ namespace Content.Server.Power.EntitySystems
 
             //Anchoring
             SubscribeLocalEvent<ExtensionCableReceiverComponent, AnchorStateChangedEvent>(OnReceiverAnchorStateChanged);
-            SubscribeLocalEvent<ExtensionCableReceiverComponent, ReAnchorEvent>(OnReceiverReAnchor);
 
             SubscribeLocalEvent<ExtensionCableProviderComponent, AnchorStateChangedEvent>(OnProviderAnchorStateChanged);
-            SubscribeLocalEvent<ExtensionCableProviderComponent, ReAnchorEvent>(OnProviderReAnchor);
         }
 
         #region Provider
@@ -45,7 +43,7 @@ namespace Content.Server.Power.EntitySystems
             Connect(uid, provider);
         }
 
-        private void OnProviderShutdown(EntityUid uid, ExtensionCableProviderComponent provider, ComponentShutdown args)
+        private void OnProviderShutdown(EntityUid uid, ExtensionCableProviderComponent provider, ref ComponentShutdown args)
         {
             var xform = Transform(uid);
 
@@ -86,12 +84,6 @@ namespace Content.Server.Power.EntitySystems
             // same as OnProviderShutdown
             provider.Connectable = false;
             ResetReceivers(provider);
-        }
-
-        private void OnProviderReAnchor(EntityUid uid, ExtensionCableProviderComponent component, ref ReAnchorEvent args)
-        {
-            Disconnect(uid, component);
-            Connect(uid, component);
         }
 
         private void ResetReceivers(ExtensionCableProviderComponent provider)
@@ -186,7 +178,7 @@ namespace Content.Server.Power.EntitySystems
             }
         }
 
-        private void OnReceiverShutdown(EntityUid uid, ExtensionCableReceiverComponent receiver, ComponentShutdown args)
+        private void OnReceiverShutdown(EntityUid uid, ExtensionCableReceiverComponent receiver, ref ComponentShutdown args)
         {
             Disconnect(uid, receiver);
         }
@@ -201,12 +193,6 @@ namespace Content.Server.Power.EntitySystems
             {
                 Disconnect(uid, receiver);
             }
-        }
-
-        private void OnReceiverReAnchor(EntityUid uid, ExtensionCableReceiverComponent receiver, ref ReAnchorEvent args)
-        {
-            Disconnect(uid, receiver);
-            Connect(uid, receiver);
         }
 
         private void Connect(EntityUid uid, ExtensionCableReceiverComponent receiver)

@@ -71,7 +71,7 @@ public abstract class SharedEtherealSystem : EntitySystem
         _physics.SetCollisionLayer(uid, fixture.Key, fixture.Value, (int) CollisionGroup.FlyingMobLayer, fixtures);
     }
 
-    public virtual void OnShutdown(EntityUid uid, EtherealComponent component, ComponentShutdown args)
+    public virtual void OnShutdown(EntityUid uid, EtherealComponent component, ref ComponentShutdown args)
     {
         if (!TryComp<FixturesComponent>(uid, out var fixtures))
             return;

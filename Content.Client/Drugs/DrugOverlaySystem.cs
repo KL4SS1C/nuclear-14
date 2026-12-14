@@ -48,7 +48,7 @@ public sealed class DrugOverlaySystem : EntitySystem
             _overlayMan.AddOverlay(_overlay);
     }
 
-    private void OnShutdown(EntityUid uid, SeeingRainbowsComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, SeeingRainbowsComponent component, ref ComponentShutdown args)
     {
         if (_player.LocalEntity == uid)
         {

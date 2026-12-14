@@ -507,7 +507,7 @@ public sealed class ArtifactAnalyzerSystem : EntitySystem
         _ambientSound.SetAmbience(uid, true);
     }
 
-    private void OnAnalyzeEnd(EntityUid uid, ActiveArtifactAnalyzerComponent component, ComponentShutdown args)
+    private void OnAnalyzeEnd(EntityUid uid, ActiveArtifactAnalyzerComponent component, ref ComponentShutdown args)
     {
         if (TryComp<ApcPowerReceiverComponent>(uid, out var powa))
             powa.NeedsPower = false;

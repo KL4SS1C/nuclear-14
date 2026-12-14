@@ -44,7 +44,7 @@ public sealed class BloodCultistSystem : EntitySystem
         sprite.LayerSetOffset(layer, new(0.0f, adj));
     }
 
-    private void OnPentagramRemoved(EntityUid uid, PentagramComponent component, ComponentShutdown args)
+    private void OnPentagramRemoved(EntityUid uid, PentagramComponent component, ref ComponentShutdown args)
     {
         if (!TryComp<SpriteComponent>(uid, out var sprite) || !sprite.LayerMapTryGet(PentagramKey.Key, out var layer))
             return;

@@ -24,7 +24,7 @@ public sealed class InfantSystem : EntitySystem
         sprite.Scale = component.VisualScale;
     }
 
-    private void OnShutdown(EntityUid uid, InfantComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, InfantComponent component, ref ComponentShutdown args)
     {
         if (!TryComp<SpriteComponent>(uid, out var sprite))
             return;

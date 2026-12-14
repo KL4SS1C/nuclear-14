@@ -46,7 +46,7 @@ public sealed class MoodSystem : EntitySystem
         SubscribeLocalEvent<MoodComponent, MoodRemoveEffectEvent>(OnRemoveEffect);
     }
 
-    private void OnShutdown(EntityUid uid, MoodComponent component, ComponentShutdown args) =>
+    private void OnShutdown(EntityUid uid, MoodComponent component, ref ComponentShutdown args) =>
         _alerts.ClearAlertCategory(uid, component.MoodCategory);
 
     private void OnRemoveEffect(EntityUid uid, MoodComponent component, MoodRemoveEffectEvent args)

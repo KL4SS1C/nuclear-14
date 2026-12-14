@@ -155,7 +155,7 @@ public sealed partial class ParticleAcceleratorSystem
         return false;
     }
 
-    private void OnComponentShutdown(EntityUid uid, ParticleAcceleratorPartComponent comp, ComponentShutdown args)
+    private void OnComponentShutdown(EntityUid uid, ParticleAcceleratorPartComponent comp, ref ComponentShutdown args)
     {
         if (EntityManager.EntityExists(comp.Master))
             RescanParts(comp.Master!.Value);

@@ -62,7 +62,7 @@ public sealed class SentryBotOverloadLightSystem : EntitySystem
             ignoreActionBlocker: true);
     }
 
-    private void OnShutdown(EntityUid uid, SentryBotOverloadLightComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, SentryBotOverloadLightComponent component, ref ComponentShutdown args)
     {
         foreach (var emitter in component.OverloadLightEmitters)
         {

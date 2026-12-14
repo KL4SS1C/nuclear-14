@@ -73,7 +73,7 @@ public sealed partial class SalvageSystem
         component.SelectedSong = new SoundPathSpecifier(selectedFile, component.Sound.Params);
     }
 
-    private void OnExpeditionShutdown(EntityUid uid, SalvageExpeditionComponent component, ComponentShutdown args)
+    private void OnExpeditionShutdown(EntityUid uid, SalvageExpeditionComponent component, ref ComponentShutdown args)
     {
         component.Stream = _audio.Stop(component.Stream);
 

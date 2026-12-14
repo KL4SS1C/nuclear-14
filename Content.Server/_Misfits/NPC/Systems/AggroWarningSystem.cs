@@ -26,7 +26,7 @@
 //         SubscribeLocalEvent<AggroWarningComponent, ComponentShutdown>(OnWarningShutdown);
 //     }
 //
-//     private void OnWarningShutdown(EntityUid uid, AggroWarningComponent comp, ComponentShutdown args) { }
+//     private void OnWarningShutdown(EntityUid uid, AggroWarningComponent comp, ref ComponentShutdown args) { }
 //
 //     private void AttachWarning(EntityUid uid)
 //     {

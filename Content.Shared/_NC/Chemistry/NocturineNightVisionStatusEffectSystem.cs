@@ -51,7 +51,7 @@ public sealed class NocturineNightVisionStatusEffectSystem : EntitySystem
         Reconcile(uid, comp);
     }
 
-    private void OnShutdown(EntityUid uid, NocturineNightVisionStatusEffectComponent comp, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, NocturineNightVisionStatusEffectComponent comp, ref ComponentShutdown args)
     {
         Restore(uid, comp);
     }

@@ -39,7 +39,7 @@ public sealed class FarGunshotSystem : EntitySystem
         SubscribeLocalEvent<FarGunshotComponent, ComponentShutdown>(OnFarGunshotShutdown);
     }
 
-    private void OnFarGunshotShutdown(EntityUid uid, FarGunshotComponent _, ComponentShutdown args)
+    private void OnFarGunshotShutdown(EntityUid uid, FarGunshotComponent _, ref ComponentShutdown args)
     {
         _lastFarSoundTime.Remove(uid);
     }

@@ -24,7 +24,7 @@ public sealed class DamageMarkerSystem : SharedDamageMarkerSystem
         sprite.LayerSetState(layer, component.Effect.RsiState, component.Effect.RsiPath);
     }
 
-    private void OnMarkerShutdown(EntityUid uid, DamageMarkerComponent component, ComponentShutdown args)
+    private void OnMarkerShutdown(EntityUid uid, DamageMarkerComponent component, ref ComponentShutdown args)
     {
         if (!_timing.ApplyingState || !TryComp<SpriteComponent>(uid, out var sprite) || !sprite.LayerMapTryGet(DamageMarkerKey.Key, out var weh))
             return;

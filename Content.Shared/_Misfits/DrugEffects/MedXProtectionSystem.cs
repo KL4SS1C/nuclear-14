@@ -29,7 +29,7 @@ public sealed class MedXProtectionSystem : EntitySystem
             buff.Modifiers.Add(component.Modifier, modifier);
     }
 
-    private void OnShutdown(EntityUid uid, MedXProtectionComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, MedXProtectionComponent component, ref ComponentShutdown args)
     {
         if (!TryComp<DamageProtectionBuffComponent>(uid, out var buff))
             return;

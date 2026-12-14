@@ -27,7 +27,7 @@ public sealed class FootPrintsVisualizerSystem : VisualizerSystem<FootPrintCompo
         UpdateAppearance(uid, comp, sprite);
     }
 
-    private void OnShutdown(EntityUid uid, FootPrintComponent comp, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, FootPrintComponent comp, ref ComponentShutdown args)
     {
         if (TryComp<SpriteComponent>(uid, out var sprite)
             && sprite.LayerMapTryGet(FootPrintVisualLayers.Print, out var layer))

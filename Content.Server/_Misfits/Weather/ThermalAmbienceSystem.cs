@@ -187,7 +187,7 @@ public sealed partial class ThermalAmbienceSystem : EntitySystem
         _lastMapTier.Remove(uid);
     }
 
-    private void OnTemperatureShutdown(EntityUid uid, TemperatureComponent _, ComponentShutdown args)
+    private void OnTemperatureShutdown(EntityUid uid, TemperatureComponent _, ref ComponentShutdown args)
     {
         _nextAmbientAt.Remove(uid);
         _nextOutdoorFlavorAt.Remove(uid);

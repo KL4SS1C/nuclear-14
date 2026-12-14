@@ -94,7 +94,7 @@ public sealed partial class PsionicFamiliarSystem : EntitySystem
         _psionics.LogPowerUsed(uid, args.PowerName, minGlimmer, maxGlimmer);
     }
 
-    private void OnFamiliarShutdown(EntityUid uid, PsionicFamiliarComponent component, ComponentShutdown args)
+    private void OnFamiliarShutdown(EntityUid uid, PsionicFamiliarComponent component, ref ComponentShutdown args)
     {
         if (!Exists(component.Master)
             || !TryComp<PsionicComponent>(component.Master, out var psionicComponent)

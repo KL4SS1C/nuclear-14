@@ -36,7 +36,7 @@ public sealed class AggroSoundSystem : EntitySystem
         SubscribeLocalEvent<AggroSoundComponent, ComponentShutdown>(OnAggroShutdown);
     }
 
-    private void OnAggroShutdown(EntityUid uid, AggroSoundComponent _, ComponentShutdown args)
+    private void OnAggroShutdown(EntityUid uid, AggroSoundComponent _, ref ComponentShutdown args)
     {
         _activeCooldowns.Remove(uid);
     }

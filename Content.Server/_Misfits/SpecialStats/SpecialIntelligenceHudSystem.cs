@@ -115,7 +115,7 @@ public sealed class SpecialIntelligenceHudSystem : EntitySystem
         }
     }
 
-    private void OnMedicalHudShutdown(EntityUid uid, SpecialAppliedMedicalHudComponent component, ComponentShutdown args)
+    private void OnMedicalHudShutdown(EntityUid uid, SpecialAppliedMedicalHudComponent component, ref ComponentShutdown args)
     {
         _actions.RemoveAction(uid, component.ActionEntity);
     }

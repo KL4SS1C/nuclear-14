@@ -148,7 +148,7 @@ public sealed partial class StoreStructuredSystem : EntitySystem
             RefreshStoresAffectedBy(uid);
     }
 
-    private void OnStoreShutdown(EntityUid uid, NcStoreComponent comp, ComponentShutdown args)
+    private void OnStoreShutdown(EntityUid uid, NcStoreComponent comp, ref ComponentShutdown args)
     {
         _catalogCache.Remove(uid);
         _dynamicScratchByStore.Remove(uid);

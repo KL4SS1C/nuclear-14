@@ -39,7 +39,7 @@ public sealed class HologramSystem : SharedHologramSystem
             _occluder.SetEnabled(uid, false);
     }
 
-    private void OnShutdown(EntityUid uid, HologramComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, HologramComponent component, ref ComponentShutdown args)
     {
         SetShader(uid, false, component);
         if (component.Occludes)

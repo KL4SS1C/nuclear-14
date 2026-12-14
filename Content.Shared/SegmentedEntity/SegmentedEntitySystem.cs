@@ -99,7 +99,7 @@ public sealed partial class LamiaSystem : EntitySystem
         SpawnSegments(uid, component);
     }
 
-    private void OnShutdown(EntityUid uid, SegmentedEntityComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, SegmentedEntityComponent component, ref ComponentShutdown args)
     {
         if (_net.IsClient)
             return;

@@ -34,7 +34,7 @@ public sealed class ExpeditionBossVisualsSystem : EntitySystem
         ApplyScale(uid, component);
     }
 
-    private void OnShutdown(EntityUid uid, ExpeditionBossVisualsComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, ExpeditionBossVisualsComponent component, ref ComponentShutdown args)
     {
         if (_baseScales.Remove(uid, out var baseScale) && TryComp<SpriteComponent>(uid, out var sprite))
             _sprite.SetScale((uid, sprite), baseScale);

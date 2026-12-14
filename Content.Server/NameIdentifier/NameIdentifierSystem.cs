@@ -33,7 +33,7 @@ public sealed class NameIdentifierSystem : EntitySystem
         InitialSetupPrototypes();
     }
 
-    private void OnComponentShutdown(EntityUid uid, NameIdentifierComponent component, ComponentShutdown args)
+    private void OnComponentShutdown(EntityUid uid, NameIdentifierComponent component, ref ComponentShutdown args)
     {
         if (CurrentIds.TryGetValue(component.Group, out var ids))
         {

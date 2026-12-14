@@ -122,7 +122,7 @@ public sealed class ReverseEngineeringSystem : EntitySystem
         _ambientSoundSystem.SetAmbience(uid, true);
     }
 
-    private void OnShutdown(EntityUid uid,ActiveReverseEngineeringMachineComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid,ActiveReverseEngineeringMachineComponent component, ref ComponentShutdown args)
     {
         _ambientSoundSystem.SetAmbience(uid, false);
     }

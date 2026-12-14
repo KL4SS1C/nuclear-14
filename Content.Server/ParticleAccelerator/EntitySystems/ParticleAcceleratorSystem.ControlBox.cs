@@ -328,7 +328,7 @@ public sealed partial class ParticleAcceleratorSystem
             part.Master = uid;
     }
 
-    private void OnComponentShutdown(EntityUid uid, ParticleAcceleratorControlBoxComponent comp, ComponentShutdown args)
+    private void OnComponentShutdown(EntityUid uid, ParticleAcceleratorControlBoxComponent comp, ref ComponentShutdown args)
     {
         if (TryComp<ParticleAcceleratorPartComponent>(uid, out var partStatus))
             partStatus.Master = null;

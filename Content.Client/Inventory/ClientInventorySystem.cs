@@ -142,7 +142,7 @@ namespace Content.Client.Inventory
             return true;
         }
 
-        private void OnShutdown(EntityUid uid, InventoryComponent component, ComponentShutdown args)
+        private void OnShutdown(EntityUid uid, InventoryComponent component, ref ComponentShutdown args)
         {
             if (uid == _playerManager.LocalEntity)
                 OnUnlinkInventory?.Invoke();

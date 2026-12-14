@@ -56,7 +56,7 @@ public sealed class MisfitsDrugOverlaySystem : EntitySystem
             _overlayManager.AddOverlay(_healingPowderHaze);
     }
 
-    private void OnHealingPowderShutdown(EntityUid uid, HealingPowderHazeComponent component, ComponentShutdown args)
+    private void OnHealingPowderShutdown(EntityUid uid, HealingPowderHazeComponent component, ref ComponentShutdown args)
     {
         if (_player.LocalEntity != uid)
             return;
@@ -82,7 +82,7 @@ public sealed class MisfitsDrugOverlaySystem : EntitySystem
             _overlayManager.AddOverlay(_hydraTint);
     }
 
-    private void OnHydraShutdown(EntityUid uid, HydraTintComponent component, ComponentShutdown args)
+    private void OnHydraShutdown(EntityUid uid, HydraTintComponent component, ref ComponentShutdown args)
     {
         if (_player.LocalEntity != uid)
             return;

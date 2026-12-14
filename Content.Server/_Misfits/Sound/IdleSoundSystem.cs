@@ -33,7 +33,7 @@ public sealed class IdleSoundSystem : EntitySystem
         SubscribeLocalEvent<IdleSoundComponent, ComponentShutdown>(OnIdleShutdown);
     }
 
-    private void OnIdleShutdown(EntityUid uid, IdleSoundComponent _, ComponentShutdown args)
+    private void OnIdleShutdown(EntityUid uid, IdleSoundComponent _, ref ComponentShutdown args)
     {
         _suppressedEntities.Remove(uid);
     }

@@ -30,7 +30,7 @@ public sealed class HeartSystem : EntitySystem
         _speedModifier.RefreshMovementSpeedModifiers(uid);
     }
 
-    private void OnShutdown(EntityUid uid, HeartAttackComponent component, ComponentShutdown args)
+    private void OnShutdown(EntityUid uid, HeartAttackComponent component, ref ComponentShutdown args)
     {
         component.WalkSpeed /= 0.35f;
         component.SprintSpeed /= 0.35f;

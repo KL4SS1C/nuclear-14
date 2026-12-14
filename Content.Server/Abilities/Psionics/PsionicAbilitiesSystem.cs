@@ -54,7 +54,7 @@ public sealed class PsionicAbilitiesSystem : EntitySystem
                 InitializePsionicPower(uid, _prototypeManager.Index(proto), psionic, false);
     }
 
-    private void OnPsionicShutdown(EntityUid uid, PsionicComponent component, ComponentShutdown args)
+    private void OnPsionicShutdown(EntityUid uid, PsionicComponent component, ref ComponentShutdown args)
     {
         if (!EntityManager.EntityExists(uid)
             || HasComp<MindbrokenComponent>(uid))

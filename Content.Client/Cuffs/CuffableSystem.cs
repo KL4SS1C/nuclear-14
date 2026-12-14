@@ -19,7 +19,7 @@ public sealed class CuffableSystem : SharedCuffableSystem
         SubscribeLocalEvent<CuffableComponent, ComponentHandleState>(OnCuffableHandleState);
     }
 
-    private void OnCuffableShutdown(EntityUid uid, CuffableComponent component, ComponentShutdown args)
+    private void OnCuffableShutdown(EntityUid uid, CuffableComponent component, ref ComponentShutdown args)
     {
         if (TryComp<SpriteComponent>(uid, out var sprite))
             sprite.LayerSetVisible(HumanoidVisualLayers.Handcuffs, false);

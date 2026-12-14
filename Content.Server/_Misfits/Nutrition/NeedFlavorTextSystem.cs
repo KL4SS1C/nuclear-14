@@ -102,7 +102,7 @@ public sealed class NeedFlavorTextSystem : EntitySystem
         _nextHungerFlavorAt.Remove(uid);
     }
 
-    private void OnThirstShutdown(EntityUid uid, ThirstComponent component, ComponentShutdown args)
+    private void OnThirstShutdown(EntityUid uid, ThirstComponent component, ref ComponentShutdown args)
     {
         _lastThirstThresholds.Remove(uid);
         _nextCollapseAttemptAt.Remove(uid);
