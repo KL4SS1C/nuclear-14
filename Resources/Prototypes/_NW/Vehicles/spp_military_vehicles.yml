@@ -698,6 +698,11 @@
         layer:
         - LargeMobLayer
         - Impassable
+  - type: NWVehicleRideSurface
+    bounds:
+    - -1.30,-1.90,1.30,1.90
+    climbBounds:
+    - -1.55,1.55,1.55,2.65
   - type: NWVehicle
     seatCount: 2
     gunnerSeat: 1
@@ -844,6 +849,11 @@
         layer:
         - LargeMobLayer
         - Impassable
+  - type: NWVehicleRideSurface
+    bounds:
+    - -1.30,-1.90,1.30,1.90
+    climbBounds:
+    - -1.55,1.55,1.55,2.65
   - type: NWVehicle
     seatCount: 3
     gunnerSeat: 1

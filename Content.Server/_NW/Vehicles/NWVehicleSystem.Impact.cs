@@ -145,6 +145,7 @@ public sealed partial class NWVehicleSystem
     {
         if (speed < ground.RunOverMinimumSpeed || victim == ent.Owner || !Exists(victim) ||
             _mobState.IsDead(victim) || !HasComp<DamageableComponent>(victim) ||
+            TryComp<NWVehicleRideSurfaceRiderComponent>(victim, out var rider) && rider.Vehicle == ent.Owner ||
             ent.Comp.SeatOccupants.Contains(victim) ||
             TryComp<BuckleComponent>(victim, out var buckle) && buckle.BuckledTo == ent.Owner ||
             ground.NextRunOver.TryGetValue(victim, out var next) && _timing.CurTime < next)
