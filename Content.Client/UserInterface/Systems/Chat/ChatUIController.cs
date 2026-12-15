@@ -487,8 +487,10 @@ public sealed class ChatUIController : UIController
 
     private void EnqueueSpeechBubble(EntityUid entity, ChatMessage message, SpeechBubble.SpeechType speechType)
     {
-        // Don't enqueue speech bubbles for other maps. TODO: Support multiple viewports/maps?
-        if (EntityManager.GetComponent<TransformComponent>(entity).MapID != _eye.CurrentMap)
+        // A Humvee occupant can look outside while the speaker remains in the same cabin.
+        if (EntityManager.GetComponent<TransformComponent>(entity).MapID != _eye.CurrentMap &&
+            (speechType != SpeechBubble.SpeechType.Say ||
+             SpeechBubble.CabinAnchor(EntityManager, _player.LocalEntity, entity, _eye.CurrentMap) == null))
             return;
 
         if (!_queuedSpeechBubbles.TryGetValue(entity, out var queueData))

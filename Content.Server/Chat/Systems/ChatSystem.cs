@@ -15,6 +15,7 @@ using Content.Shared.Administration;
 using Content.Shared.ActionBlocker;
 using Content.Shared.CCVar;
 using Content.Shared.Chat;
+using Content.Shared._NW.Vehicles;
 using Content.Shared._Misfits.Common.Speech;
 using Content.Shared._Misfits.Genetics.Abilities;
 using Content.Shared.Database;
@@ -848,20 +849,32 @@ public sealed partial class ChatSystem : SharedChatSystem
     private void SendInVoiceRange(ChatChannel channel, string name, string message, string wrappedMessage, string obfuscated, string obfuscatedWrappedMessage, EntityUid source, ChatTransmitRange range, NetUserId? author = null, LanguagePrototype? languageOverride = null)
     {
         var language = languageOverride ?? _language.GetLanguage(source);
-        foreach (var (session, data) in GetRecipients(source, Transform(source).GridUid == null ? 0.3f : VoiceRange))
+        var origin = Transform(source);
+        // A cabin is a dedicated map. Seats can parent a speaker to the map instead
+        // of its floor grid. Use the actual cabin, never the active camera's map.
+        var cabinSpeech = channel == ChatChannel.Local && IsHumveeCabin(origin.MapUid);
+        var radius = cabinSpeech || origin.GridUid != null ? VoiceRange : 0.3f;
+        foreach (var (session, data) in GetRecipients(source, radius))
         {
-            if (session.AttachedEntity != null
-                && Transform(session.AttachedEntity.Value).GridUid != Transform(source).GridUid
-                && !CheckAttachedGrids(source, session.AttachedEntity.Value))
+            if (session.AttachedEntity is not { Valid: true } body)
+                continue;
+
+            var target = Transform(body);
+            if (cabinSpeech)
+            {
+                if (target.MapUid != origin.MapUid || HasComp<GhostComponent>(body) ||
+                    !origin.Coordinates.TryDistance(EntityManager, target.Coordinates, out var distance) ||
+                    distance >= radius)
+                    continue;
+            }
+            else if (target.GridUid != origin.GridUid && !CheckAttachedGrids(source, body))
                 continue;
 
             var entRange = MessageRangeCheck(session, data, range);
             if (entRange == MessageRangeCheckResult.Disallowed)
                 continue;
             var entHideChat = entRange == MessageRangeCheckResult.HideChat;
-            if (session.AttachedEntity is not { Valid: true } playerEntity)
-                continue;
-            EntityUid listener = session.AttachedEntity.Value;
+            var listener = body;
 
             // Genetics: deaf entities cannot receive spoken local chat. Emotes and LOOC remain visible.
             if (HasComp<DeafComponent>(listener) && channel != ChatChannel.Emotes && channel != ChatChannel.LOOC)
@@ -1120,6 +1133,16 @@ public sealed partial class ChatSystem : SharedChatSystem
 
     public readonly record struct ICChatRecipientData(float Range, bool Observer, bool? HideChatOverride = null)
     {
+    }
+
+    private bool IsHumveeCabin(EntityUid? map)
+    {
+        return map is { } interior &&
+               TryComp<NWVehicleCabinLinkComponent>(interior, out var link) &&
+               link.Exterior is { } hull &&
+               TryComp<NWVehicleCabinComponent>(hull, out var cabin) && cabin.Map == interior &&
+               MetaData(hull).EntityPrototype?.ID is ("NWvehicleHumvee" or "NWvehicleHumveeM60" or
+                   "NWvehicleHumveeTransport" or "NWvehicleHumveeEnclave");
     }
 
     public string ObfuscateMessageReadability(string message, float chance = DefaultObfuscationFactor)
