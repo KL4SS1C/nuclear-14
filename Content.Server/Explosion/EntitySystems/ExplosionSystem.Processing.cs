@@ -1,4 +1,5 @@
 using System.Numerics;
+using Content.Shared._NW.Vehicles;
 using Content.Server.Atmos.EntitySystems;
 using Content.Shared.CCVar;
 using Content.Shared.Damage;
@@ -27,6 +28,9 @@ namespace Content.Server.Explosion.EntitySystems;
 
 public sealed partial class ExplosionSystem
 {
+    [Dependency] private readonly NWVehicleRideSurfaceSystem _rideSurfaces = default!;
+    private readonly HashSet<EntityUid> _blastRiders = new();
+
     [Dependency] private readonly FlammableSystem _flammableSystem = default!;
     [Dependency] private readonly EntityLookupSystem _entityLookup = default!;
     [Dependency] private readonly SharedStunSystem _stunSystem = default!; // #Misfits Add - Explosion knockdown: stun system dependency
@@ -138,7 +142,13 @@ public sealed partial class ExplosionSystem
             try
             {
 #endif
+            // Resolve falls after the tile queries so moving a rider cannot change
+            // which entities take damage during this pass.
+            _blastRiders.Clear();
             var processed = _activeExplosion.Process(tilesRemaining);
+            foreach (var rider in _blastRiders)
+                _rideSurfaces.TryBlastFall(rider);
+            _blastRiders.Clear();
             tilesRemaining -= processed;
 
             // has the explosion finished processing?
@@ -482,8 +492,19 @@ public sealed partial class ExplosionSystem
             }
         }
 
+        // NW hulls keep their existing motion. This also covers the second
+        // (throw-only) pass. Occupants in a separate interior are not deck riders.
+        var hull = HasComp<NWGroundVehicleComponent>(uid);
+        if (originalDamage != null && throwForce >= 15f)
+        {
+            if (hull && HasComp<NWVehicleRideSurfaceComponent>(uid))
+                _rideSurfaces.CollectBlastRiders(uid, _blastRiders);
+            if (HasComp<NWVehicleRideSurfaceRiderComponent>(uid))
+                _blastRiders.Add(uid);
+        }
+
         // throw
-        if (xform != null // null implies anchored or in a container
+        if (!hull && !_blastRiders.Contains(uid) && xform != null // null implies anchored or in a container
             && !xform.Anchored
             && throwForce > 0
             && !EntityManager.IsQueuedForDeletion(uid)

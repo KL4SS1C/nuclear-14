@@ -1,0 +1,683 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Pixel-art military jeep drawn for CMU. CMU contributors, https://github.com/KL4SS1C/ColonialMarinesUniverse-for-import at 775820ba259ec827bfec864d15ef9a1185e431e6. NW subset, original frames unchanged.",
+  "size": {
+    "x": 96,
+    "y": 96
+  },
+  "states": [
+    {
+      "name": "jeep_base",
+      "directions": 4
+    },
+    {
+      "name": "jeep_overlay",
+      "directions": 4
+    },
+    {
+      "name": "hood_closed",
+      "directions": 4
+    },
+    {
+      "name": "hood_closed_overlay",
+      "directions": 4
+    },
+    {
+      "name": "fuel_door_closed",
+      "directions": 4
+    },
+    {
+      "name": "fuel_door_closed_overlay",
+      "directions": 4
+    },
+    {
+      "name": "door_driver_closed",
+      "directions": 4
+    },
+    {
+      "name": "door_driver_closed_overlay",
+      "directions": 4
+    },
+    {
+      "name": "door_driver_open",
+      "directions": 4
+    },
+    {
+      "name": "door_driver_open_overlay",
+      "directions": 4
+    },
+    {
+      "name": "door_driver_opening",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "door_driver_opening_overlay",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "door_driver_closing",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "door_driver_closing_overlay",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "door_passenger_closed",
+      "directions": 4
+    },
+    {
+      "name": "door_passenger_closed_overlay",
+      "directions": 4
+    },
+    {
+      "name": "door_passenger_open",
+      "directions": 4
+    },
+    {
+      "name": "door_passenger_open_overlay",
+      "directions": 4
+    },
+    {
+      "name": "door_passenger_opening",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "door_passenger_opening_overlay",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "door_passenger_closing",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "door_passenger_closing_overlay",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "tailgate_closed",
+      "directions": 4
+    },
+    {
+      "name": "tailgate_closed_overlay",
+      "directions": 4
+    },
+    {
+      "name": "tailgate_open",
+      "directions": 4
+    },
+    {
+      "name": "tailgate_open_overlay",
+      "directions": 4
+    },
+    {
+      "name": "tailgate_opening",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "tailgate_opening_overlay",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "tailgate_closing",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "tailgate_closing_overlay",
+      "directions": 4,
+      "delays": [
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ],
+        [
+          0.07,
+          0.07,
+          0.07,
+          0.07,
+          0.07
+        ]
+      ]
+    },
+    {
+      "name": "headlight_left_on",
+      "directions": 4
+    },
+    {
+      "name": "taillight_left_on",
+      "directions": 4
+    },
+    {
+      "name": "headlight_right_on",
+      "directions": 4
+    },
+    {
+      "name": "taillight_right_on",
+      "directions": 4
+    },
+    {
+      "name": "wheels_0",
+      "directions": 4,
+      "delays": [
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "wheels_overlay_0",
+      "directions": 4,
+      "delays": [
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "windshield_up_0",
+      "directions": 4
+    },
+    {
+      "name": "windshield_up_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "spare_0",
+      "directions": 4
+    },
+    {
+      "name": "spare_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "jerrycan_0",
+      "directions": 4
+    },
+    {
+      "name": "jerrycan_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "shovel_0",
+      "directions": 4
+    },
+    {
+      "name": "shovel_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "axe_0",
+      "directions": 4
+    },
+    {
+      "name": "axe_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "jack_0",
+      "directions": 4
+    },
+    {
+      "name": "jack_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "engine_0",
+      "directions": 4
+    },
+    {
+      "name": "extinguisher_0",
+      "directions": 4
+    },
+    {
+      "name": "extinguisher_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "headlight_left_0",
+      "directions": 4
+    },
+    {
+      "name": "headlight_left_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "headlight_right_0",
+      "directions": 4
+    },
+    {
+      "name": "headlight_right_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "turn_signal_left_0",
+      "directions": 4
+    },
+    {
+      "name": "turn_signal_left_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "turn_signal_right_0",
+      "directions": 4
+    },
+    {
+      "name": "turn_signal_right_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "taillight_left_0",
+      "directions": 4
+    },
+    {
+      "name": "taillight_left_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "taillight_right_0",
+      "directions": 4
+    },
+    {
+      "name": "taillight_right_overlay_0",
+      "directions": 4
+    },
+    {
+      "name": "searchlight_left_0",
+      "directions": 4
+    },
+    {
+      "name": "searchlight_left_overlay_0",
+      "directions": 4
+    }
+  ]
+}

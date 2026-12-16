@@ -439,8 +439,22 @@ public sealed partial class GunSystem : SharedGunSystem
             tracked = null;
         }
 
-        var ent = Spawn(message.Prototype, coordinates);
-        _xform.SetWorldRotationNoLerp(ent, message.Angle);
+        EntityUid ent;
+        var lightOwner = gunUid;
+        if (TryComp<Content.Shared._NW.Vehicles.NWVehicleTurretComponent>(gunUid, out var turret) &&
+            turret.Visual.Id == "NWJeepMountVisual")
+        {
+            ent = EntityManager.System<Content.Client._NW.Vehicles.NWVehicleTurretSystem>()
+                .SpawnJeepFlash(gunUid, turret, message.Prototype);
+            tracked = null;
+            // Keep the transient light separate from the Jeep's headlights.
+            lightOwner = ent;
+        }
+        else
+        {
+            ent = Spawn(message.Prototype, coordinates);
+            _xform.SetWorldRotationNoLerp(ent, message.Angle);
+        }
 
         if (tracked != null)
         {
@@ -476,17 +490,17 @@ public sealed partial class GunSystem : SharedGunSystem
         };
 
         _animPlayer.Play(ent, anim, "muzzle-flash");
-        if (!TryComp(gunUid, out PointLightComponent? light))
+        if (!TryComp(lightOwner, out PointLightComponent? light))
         {
             light = (PointLightComponent) _factory.GetComponent(typeof(PointLightComponent));
             light.NetSyncEnabled = false;
-            AddComp(gunUid, light);
+            AddComp(lightOwner, light);
         }
 
-        Lights.SetEnabled(gunUid, true, light);
-        Lights.SetRadius(gunUid, 2f, light);
-        Lights.SetColor(gunUid, Color.FromHex("#cc8e2b"), light);
-        Lights.SetEnergy(gunUid, 5f, light);
+        Lights.SetEnabled(lightOwner, true, light);
+        Lights.SetRadius(lightOwner, 2f, light);
+        Lights.SetColor(lightOwner, Color.FromHex("#cc8e2b"), light);
+        Lights.SetEnergy(lightOwner, 5f, light);
 
         var animTwo = new Animation()
         {
@@ -518,10 +532,10 @@ public sealed partial class GunSystem : SharedGunSystem
             }
         };
 
-        var uidPlayer = EnsureComp<AnimationPlayerComponent>(gunUid);
+        var uidPlayer = EnsureComp<AnimationPlayerComponent>(lightOwner);
 
-        _animPlayer.Stop(gunUid, uidPlayer, "muzzle-flash-light");
-        _animPlayer.Play((gunUid, uidPlayer), animTwo, "muzzle-flash-light");
+        _animPlayer.Stop(lightOwner, uidPlayer, "muzzle-flash-light");
+        _animPlayer.Play((lightOwner, uidPlayer), animTwo, "muzzle-flash-light");
     }
 
     public override void ShootProjectile(EntityUid uid,

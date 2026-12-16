@@ -1,0 +1,364 @@
+- type: entity
+  parent: BaseStructureDynamic
+  id: NWvehicleJeep
+  name: cargo jeep
+  description: An open two-seat jeep with room for one crate. Use the sides to board and the hood for maintenance.
+  suffix: Ground vehicle
+  components:
+  - type: NWGroundVehicle
+    maxReverseSpeed: 4
+    braking: 12
+    rollingResistance: 12
+    turnDelay: 0.08
+    wreckPrototype: NWvehicleJeepWreck
+    fragileBarriers:
+    - N14BarricadeRazorwire
+    breakableObstacles:
+    - N14SignStreetInterstate
+    - N14SignStreetInterstateShot
+    - N14SignStreetStop
+    - N14SignStreetNoturning
+    - N14SignStreetNoparking
+    - N14SignStreetSign
+    - N14SignStreetOneway
+    - N14SignStreetBusstop
+    - N14SignStreetRailcrossing
+    - N14SignStreetOnedirection
+    - N14SignStreetSpeedlimit
+    - N14SignStreetWarning
+    - N14SignStreetTurn
+    - N14SignStreetExit
+    - N14SignStreetNopedestrians
+    - N14SignStreetMerge
+    - N14SignStreetSnake
+    - N14FloraDesertTree1
+    - N14FloraDesertTree2
+    - N14FloraDesertTree3
+    - N14FloraDesertTree4
+    - N14FloraTreeBald
+    - N14FloraTreePine
+    - N14FloraTreeDead1
+    - N14FloraTreeDead2
+    - FloraTree01
+    - FloraTree02
+    - FloraTree03
+    - FloraTree04
+    - FloraTree05
+    - FloraTree06
+    - FloraTreeSnow01
+    - FloraTreeSnow02
+    - FloraTreeSnow03
+    - FloraTreeSnow04
+    - FloraTreeSnow05
+    - FloraTreeSnow06
+    - FloraTreeStump
+    - FloraTreeLarge01
+    - FloraTreeLarge02
+    - FloraTreeLarge03
+    - FloraTreeLarge04
+    - FloraTreeLarge05
+    - FloraTreeLarge06
+    - FloraTreeConifer01
+    - FloraTreeConifer02
+    - FloraTreeConifer03
+    - FloraTreeChristmas01
+    - FloraTreeChristmas02
+    - FloraTreeStumpConifer
+    maxIntegrity: 250
+    runOverMinimumSpeed: 2
+    runOverRadius: 0.9
+    runOverDamagePerSpeed: 5
+    runOverMaxDamage: 60
+    runOverCooldown: 1
+  - type: NWOpenVehicle
+  - type: Strap
+    size: 200
+    position: Stand
+    buckleOnInteractHand: false
+    allowOthersToUnbuckle: false
+  - type: PointLight
+    enabled: false
+    radius: 5
+    energy: 2
+    color: "#FFE6BB"
+  - type: NWVehicle
+    hasOverlights: true
+    startupDuration: 3
+    seatCount: 2
+    cargoCapacity: 1
+    thrustAcceleration: 6
+    reverseAcceleration: 4
+    maxSpeed: 9
+    fuelSolution: groundVehicleFuel
+    fuelUsePerSecond: 0.2
+    minimumStartFuel: 1
+    startAction: ActionNWVehicleStart
+    stopAction: ActionNWVehicleStop
+    windowTitleLocId: ground-vehicle-console
+    startupSound: null
+    engineLoopSound:
+      path: /Audio/_NW/Vehicles/vehicleengineidle.ogg
+      params:
+        loop: true
+        volume: -6
+        maxDistance: 15
+  - type: SolutionContainerManager
+    solutions:
+      groundVehicleFuel:
+        maxVol: 300
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 300
+  - type: RefillableSolution
+    solution: groundVehicleFuel
+  - type: ExaminableSolution
+    solution: groundVehicleFuel
+  - type: Physics
+    bodyType: Dynamic
+    canCollide: true
+    fixedRotation: true
+  - type: MZPhysics
+    bounciness: 0
+  - type: NWVehicleInspection
+  - type: NWVehicleRepair
+    doAfterDelay: 5
+    fuelCost: 5
+    repairPerPass: 40
+  - type: Appearance
+  - type: InteractionOutline
+  - type: UserInterface
+    interfaces:
+      enum.NWVehicleUiKey.Key:
+        type: NWVehicleBoundUserInterface
+      enum.NWVehicleInspectionUiKey.Key:
+        type: NWVehicleInspectionBoundUserInterface
+  - type: Sprite
+    sprite: _NW/Vehicles/cmu_jeep.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: jeep_base
+    - state: wheels_0
+    - state: engine_0
+    - state: hood_closed
+    - state: extinguisher_0
+    - state: door_driver_closed
+      map: [ door_driver ]
+    - state: door_passenger_closed
+      map: [ door_passenger ]
+    - state: tailgate_closed
+      map: [ tailgate ]
+    - state: fuel_door_closed
+    - state: headlight_left_0
+    - state: headlight_right_0
+    - state: turn_signal_left_0
+    - state: turn_signal_right_0
+    - state: windshield_up_0
+    - state: searchlight_left_0
+    - state: spare_0
+    - state: taillight_left_0
+    - state: taillight_right_0
+    - state: jerrycan_0
+    - state: shovel_0
+    - state: axe_0
+    - state: jack_0
+  - type: MovementSpeedModifier
+    acceleration: 0
+    friction: 5
+    baseWalkSpeed: 0
+    baseSprintSpeed: 0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: -0.9,-0.9,0.9,0.9
+        density: 166.4
+        hard: true
+        mask:
+        - LargeMobMask
+        - BulletImpassable
+        layer:
+        - LargeMobLayer
+        - Impassable
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 250
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts:
+        - Destruction
+
+- type: entity
+  parent: NWvehicleWreckBase
+  id: NWvehicleJeepWreck
+  name: wrecked cargo jeep
+  description: A scorched jeep with a buckled frame and a gutted engine bay.
+  components:
+  - type: Clickable
+  - type: Sprite
+    sprite: _NW/Vehicles/cmu_jeep_wreck.rsi
+    drawdepth: Objects
+    state: jeep
+
+- type: entity
+  id: NWJeepForeground
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    drawdepth: OverMobs
+    sprite: _NW/Vehicles/cmu_jeep.rsi
+    layers:
+    - state: jeep_overlay
+    - state: wheels_overlay_0
+    - state: door_driver_closed_overlay
+      map: [ door_driver ]
+    - state: door_passenger_closed_overlay
+      map: [ door_passenger ]
+    - state: tailgate_closed_overlay
+      map: [ tailgate ]
+    - state: taillight_left_overlay_0
+    - state: taillight_right_overlay_0
+    - state: hood_closed_overlay
+    - state: headlight_left_overlay_0
+    - state: headlight_right_overlay_0
+    - state: turn_signal_left_overlay_0
+    - state: turn_signal_right_overlay_0
+    - state: extinguisher_overlay_0
+    - state: windshield_up_overlay_0
+    - state: searchlight_left_overlay_0
+    - state: spare_overlay_0
+    - state: jerrycan_overlay_0
+    - state: shovel_overlay_0
+    - state: axe_overlay_0
+    - state: jack_overlay_0
+    - state: fuel_door_closed_overlay
+    - state: headlight_left_on
+      visible: false
+      shader: unshaded
+      map: [ headlight_left_on ]
+    - state: headlight_right_on
+      visible: false
+      shader: unshaded
+      map: [ headlight_right_on ]
+    - state: taillight_left_on
+      visible: false
+      shader: unshaded
+      map: [ taillight_left_on ]
+    - state: taillight_right_on
+      visible: false
+      shader: unshaded
+      map: [ taillight_right_on ]
+
+- type: entity
+  parent: NWvehicleJeep
+  id: NWvehicleJeepGunner
+  name: gunner jeep
+  description: An open jeep with two front seats and a rear station. Open the tailgate to climb into the back.
+  components:
+  - type: Strap
+    size: 300
+  - type: NWVehicle
+    seatCount: 3
+    gunnerSeat: 2
+    cargoCapacity: 0
+    maxSpeed: 7
+  - type: Sprite
+    sprite: _NW/Vehicles/cmu_jeep_gunner.rsi
+    drawdepth: Objects
+    noRot: false
+    layers:
+    - state: jeep_base
+    - state: wheels_0
+    - state: engine_0
+    - state: hood_closed
+    - state: extinguisher_0
+    - state: door_driver_closed
+      map: [ door_driver ]
+    - state: door_passenger_closed
+      map: [ door_passenger ]
+    - state: tailgate_closed
+      map: [ tailgate ]
+    - state: fuel_door_closed
+    - state: headlight_left_0
+    - state: headlight_right_0
+    - state: turn_signal_left_0
+    - state: turn_signal_right_0
+    - state: windshield_up_0
+    - state: searchlight_left_0
+    - state: spare_0
+    - state: taillight_left_0
+    - state: taillight_right_0
+    - state: jerrycan_0
+    - state: shovel_0
+    - state: axe_0
+    - state: jack_0
+  - type: Gun
+    minAngle: 1
+    maxAngle: 10
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 4
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    soundGunshot:
+      collection: N14AutoRifleGunshot
+  - type: ChamberMagazineAmmoProvider
+    soundRack:
+      path: /Audio/Weapons/Guns/Cock/sf_rifle_cock.ogg
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: Magazine308M60Box
+        insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - Magazine308M60Box
+      gun_chamber:
+        name: Chamber
+        startingItem: N14Cartridge308Rifle
+        priority: 1
+        whitelist:
+          tags:
+          - N14Cartridge308Rifle
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot {}
+      gun_chamber: !type:ContainerSlot {}
+  - type: NWVehicleTurret
+    visual: NWJeepMountVisual
+
+- type: entity
+  parent: NWJeepForeground
+  id: NWJeepGunnerForeground
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/cmu_jeep_gunner.rsi
+
+- type: entity
+  id: NWJeepMountVisual
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NW/Vehicles/cmu_jeep_gunner.rsi
+    drawdepth: OverMobs
+    noRot: false
+    state: mgturret_0
+
+- type: shader
+  id: NWJeepClip
+  kind: source
+  path: /Textures/_NW/Vehicles/cmu_jeep_clip.swsl
+  params:
+    clip_enabled: false

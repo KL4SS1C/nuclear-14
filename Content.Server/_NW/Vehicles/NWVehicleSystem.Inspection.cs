@@ -40,6 +40,12 @@ public sealed partial class NWVehicleSystem
             return;
         }
 
+        if (HasComp<NWOpenVehicleComponent>(ent.Owner))
+        {
+            args.Handled = UseJeepDoor(ent.Owner, args.User);
+            return;
+        }
+
         // Side/rear clicks enter the cabin instead of opening maintenance.
         if (!_inspectionBlocker.CanInteract(args.User, ent.Owner) ||
             !_inspectionInteraction.InRangeAndAccessible(args.User, ent.Owner) ||

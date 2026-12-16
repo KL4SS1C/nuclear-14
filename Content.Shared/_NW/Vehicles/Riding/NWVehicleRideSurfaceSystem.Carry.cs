@@ -1,9 +1,5 @@
 // Adapted from RMC-14 VehicleRideSurface, Copyright (c) 2023-2026 RMC-14, MIT.
 using System.Numerics;
-using Content.Shared.Movement.Components;
-using Content.Shared.Movement.Systems;
-using Content.Shared.CCVar;
-using Robust.Shared.Configuration;
 using Robust.Shared.Timing;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
@@ -12,45 +8,26 @@ namespace Content.Shared._NW.Vehicles;
 
 public sealed partial class NWVehicleRideSurfaceSystem
 {
-    [Dependency] private readonly SharedMoverController _mover = default!;
     [Dependency] private readonly IGameTiming _clock = default!;
-    [Dependency] private readonly IConfigurationManager _config = default!;
 
-    // Use movement keys in hull coordinates. Vehicle motion alone must never start a dismount.
-    private Vector2 ExitDirection(EntityUid uid, NWVehicleRideSurfaceComponent surface,
-        RideSurfaceTransform current, Vector2 local)
-    {
-        if (!TryComp<InputMoverComponent>(uid, out var input) ||
-            !TryGetClosestSurfaceLocal(surface, local, out _, out var box))
-            return Vector2.Zero;
-        var (walk, sprint) = _mover.GetVelocityInput(input);
-        var world = walk + sprint;
-        if (_config.GetCVar(CCVars.RelativeMovement))
-            world = _mover.GetParentGridAngle(input).RotateVec(world);
-        var direction = (-current.Rotation).RotateVec(world);
-        const float epsilon = 0.025f;
-        if (local.X >= box.Right - epsilon && direction.X > 0.4f) return Vector2.UnitX;
-        if (local.X <= box.Left + epsilon && direction.X < -0.4f) return -Vector2.UnitX;
-        if (local.Y >= box.Top - epsilon && direction.Y > 0.4f) return Vector2.UnitY;
-        if (local.Y <= box.Bottom + epsilon && direction.Y < -0.4f) return -Vector2.UnitY;
-        return Vector2.Zero;
-    }
-
+    // A rider may walk freely across the lip. Never snap them back every tick.
     private void UpdateAutoExit(EntityUid uid, NWVehicleRideSurfaceRiderComponent rider,
-        NWVehicleRideSurfaceComponent surface, RideSurfaceTransform current, Vector2 local)
+        NWVehicleRideSurfaceComponent surface, Vector2 local)
     {
-        var edge = ExitDirection(uid, surface, current, local);
-        if (edge != rider.ExitEdge)
+        if (Contains(surface, local, 0f))
         {
-            if (rider.AutoExit && rider.ClimbDownDoAfter is { } active)
-                _doAfter.Cancel(active);
-            rider.ExitEdge = edge;
+            rider.ExitAt = null;
             rider.WaitForRelease = false;
-            rider.ExitAt = _clock.CurTime + TimeSpan.FromSeconds(0.35);
+            if (rider.AutoExit && rider.ClimbDownDoAfter is { } active)
+            {
+                _doAfter.Cancel(active);
+                ClearClimbDownDoAfter(uid, active);
+            }
+            return;
         }
 
-        if (edge == Vector2.Zero || rider.WaitForRelease || rider.ClimbDownDoAfter != null ||
-            rider.ExitAt is not { } at || _clock.CurTime < at)
+        rider.ExitAt ??= _clock.CurTime + TimeSpan.FromSeconds(0.15);
+        if (rider.WaitForRelease || rider.ClimbDownDoAfter != null || _clock.CurTime < rider.ExitAt.Value)
             return;
 
         rider.WaitForRelease = true;
@@ -97,7 +74,7 @@ public sealed partial class NWVehicleRideSurfaceSystem
         Entity<NWVehicleRideSurfaceRiderComponent> rider,
         TransformComponent riderXform)
     {
-        if (_movedRiders.Contains(rider.Owner))
+        if (_movedRiders.Contains(rider.Owner) || _justMounted.Contains(rider.Owner))
             return false;
 
         if (!CanRide(vehicle, surface, rider.Owner, current.MapId, out _))
@@ -156,25 +133,14 @@ public sealed partial class NWVehicleRideSurfaceSystem
 
             var riderMap = _transform.GetMapCoordinates((uid, riderXform));
             var local = WorldToLocal(riderMap.Position, current);
-            // Hold the rider on the deck while the exit action is pending.
-            // A large external displacement can still knock the rider off.
-            if (!Contains(surface, local, 0f))
+            if (!Contains(surface, local, surface.SoftBorderPadding))
             {
-                if (!Contains(surface, local, surface.SoftBorderPadding) ||
-                    !TryGetClosestSurfaceLocal(surface, local, out var edge))
-                {
-                    FallOffSurface((uid, rider), surface);
-                    continue;
-                }
-
-                local = edge;
-                _transform.SetMapCoordinates((uid, riderXform),
-                    new MapCoordinates(LocalToWorld(local, current), current.MapId));
+                FallOffSurface((uid, rider), surface);
+                continue;
             }
 
             SetRiderLocalPosition((uid, rider), local);
-            if (_net.IsServer)
-                UpdateAutoExit(uid, rider, surface, current, local);
+            UpdateAutoExit(uid, rider, surface, local);
         }
 
         _riderBuffer.Clear();
@@ -208,6 +174,8 @@ public sealed partial class NWVehicleRideSurfaceSystem
         rider.Comp.ClimbDownCompleting = false;
         Dirty(rider);
         RemCompDeferred<NWVehicleRideSurfaceRiderComponent>(rider);
+        if (!TerminatingOrDeleted(rider.Owner) && HasComp<Robust.Shared.Physics.Components.PhysicsComponent>(rider.Owner))
+            _physics.RegenerateContacts(rider.Owner);
     }
 
     private void SetRiderLocalPosition(Entity<NWVehicleRideSurfaceRiderComponent> rider, System.Numerics.Vector2 local)

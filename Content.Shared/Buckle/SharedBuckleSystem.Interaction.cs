@@ -58,7 +58,7 @@ public abstract partial class SharedBuckleSystem
 
     private void OnStrapInteractHand(EntityUid uid, StrapComponent component, InteractHandEvent args)
     {
-        if (args.Handled)
+        if (args.Handled || HasComp<Content.Shared._NW.Vehicles.NWOpenVehicleComponent>(uid))
             return;
 
         if (!TryComp(args.User, out BuckleComponent? buckle))

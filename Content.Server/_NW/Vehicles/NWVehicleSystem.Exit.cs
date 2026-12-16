@@ -31,6 +31,11 @@ public sealed partial class NWVehicleSystem
         var facing = _transform.GetWorldRotation(ent).GetCardinalDir().ToIntVec();
         var forward = new Vector2(facing.X, facing.Y);
         var side = new Vector2(-forward.Y, forward.X) * (seat % 2 == 0 ? 1f : -1f);
+        if (seat == 2 && HasComp<NWOpenVehicleComponent>(ent))
+        {
+            side = -forward;
+            forward = new Vector2(-side.Y, side.X);
+        }
         var bounds = _lookup.GetWorldAABB(occupant);
         var clearance = MathF.Max(0.36f, MathF.Max(bounds.Width, bounds.Height) * 0.5f);
         var hull = _lookup.GetWorldAABB(ent);
@@ -65,6 +70,7 @@ public sealed partial class NWVehicleSystem
         foreach (var other in _lookup.GetEntitiesIntersecting(map, area))
         {
             if (other == vehicle || other == occupant || HasComp<MapGridComponent>(other) ||
+                HasComp<NWOpenVehicleComponent>(vehicle) && Transform(other).ParentUid == vehicle ||
                 !TryComp<PhysicsComponent>(other, out var body) || !body.CanCollide ||
                 !TryComp<FixturesComponent>(other, out var fixtures))
                 continue;

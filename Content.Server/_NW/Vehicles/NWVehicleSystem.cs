@@ -63,6 +63,7 @@ public sealed partial class NWVehicleSystem : EntitySystem
         InitializeImpact();
         InitializeCabins();
         InitializeInspection();
+        InitializeOpenVehicles();
         SubscribeLocalEvent<NWVehicleComponent, NWVehicleSetGearMessage>(OnSetGear);
         SubscribeLocalEvent<NWVehicleComponent, NWVehicleSetLightsMessage>(OnSetLights);
         SubscribeLocalEvent<NWVehicleComponent, NWVehicleTurretAimEvent>(OnMountedGunAim);
@@ -120,11 +121,24 @@ public sealed partial class NWVehicleSystem : EntitySystem
     {
         _actions.AddAction(pilot, ref ent.Comp.StartActionEntity, ent.Comp.StartAction, ent.Owner);
         _actions.AddAction(pilot, ref ent.Comp.StopActionEntity, ent.Comp.StopAction, ent.Owner);
+        if (TryComp<NWOpenVehicleComponent>(ent, out var open))
+        {
+            _actions.AddAction(pilot, ref open.IgnitionAction, "ActionNWVehicleIgnition", ent.Owner);
+            _actions.AddAction(pilot, ref open.GearAction, "ActionNWVehicleCabinGear", ent.Owner);
+            _actions.AddAction(pilot, ref open.LightsAction, "ActionNWVehicleCabinLights", ent.Owner);
+        }
         ResetDriverView(pilot);
     }
 
     private void RemovePilotAction(EntityUid pilot, NWVehicleComponent vehicle)
     {
+        if (TryComp<NWOpenVehicleComponent>(vehicle.Owner, out var open))
+        {
+            _actions.RemoveAction(pilot, open.IgnitionAction);
+            _actions.RemoveAction(pilot, open.GearAction);
+            _actions.RemoveAction(pilot, open.LightsAction);
+            open.IgnitionAction = open.GearAction = open.LightsAction = null;
+        }
         _actions.RemoveAction(pilot, vehicle.StartActionEntity);
         _actions.RemoveAction(pilot, vehicle.StopActionEntity);
         vehicle.StartActionEntity = null;
@@ -168,7 +182,10 @@ public sealed partial class NWVehicleSystem : EntitySystem
         ent.Comp.SeatOccupants[seatIndex] = occupant;
         if (seatIndex == ent.Comp.GunnerSeat)
             ent.Comp.Gunner = occupant;
-        HideOccupant(occupant);
+        if (HasComp<NWOpenVehicleComponent>(ent))
+            SetJeepSeat(ent, occupant, seatIndex);
+        else
+            HideOccupant(occupant);
 
         if (seatIndex == 0)
         {
@@ -191,6 +208,8 @@ public sealed partial class NWVehicleSystem : EntitySystem
                 _transform.SetCoordinates(occupant, exit);
 
             ent.Comp.SeatOccupants[seat] = null;
+            if (HasComp<NWOpenVehicleComponent>(ent) && !Terminating(ent.Owner))
+                SetJeepSeat(ent, occupant, seat);
         }
         if (ent.Comp.Gunner == occupant)
             ent.Comp.Gunner = null;
@@ -230,6 +249,8 @@ public sealed partial class NWVehicleSystem : EntitySystem
         {
             ent.Comp.SeatOccupants[currentSeat.Value] = null;
             ent.Comp.SeatOccupants[seatIndex] = user;
+            if (HasComp<NWOpenVehicleComponent>(ent))
+                SetJeepSeat(ent, user, seatIndex);
             if (currentSeat == ent.Comp.GunnerSeat || seatIndex == ent.Comp.GunnerSeat)
                 ent.Comp.Gunner = seatIndex == ent.Comp.GunnerSeat ? user : null;
 
@@ -251,10 +272,15 @@ public sealed partial class NWVehicleSystem : EntitySystem
             return;
         }
 
+        if (TryComp<NWOpenVehicleComponent>(ent, out var door))
+        {
+            door.Doors |= 1 << seatIndex;
+            Dirty(ent.Owner, door);
+        }
         var doAfter = new DoAfterArgs(
             EntityManager,
             user,
-            BoardingDuration,
+            HasComp<NWOpenVehicleComponent>(ent) ? 1f : BoardingDuration,
             new NWVehicleBoardDoAfterEvent(seatIndex),
             ent.Owner,
             target: ent.Owner)
@@ -283,7 +309,8 @@ public sealed partial class NWVehicleSystem : EntitySystem
 
         if (!IsValidSeat(ent.Comp, seatIndex) ||
             ent.Comp.SeatOccupants[seatIndex] != null ||
-            GetSeatIndex(ent.Comp, user) != null)
+            GetSeatIndex(ent.Comp, user) != null ||
+            TryComp<NWOpenVehicleComponent>(ent, out var open) && (open.Doors & (1 << seatIndex)) == 0)
         {
             UpdateUi(ent);
             return;
@@ -369,6 +396,7 @@ public sealed partial class NWVehicleSystem : EntitySystem
             var seatName = i switch
             {
                 0 => Loc.GetString("ground-vehicle-driver"),
+                1 when HasComp<NWOpenVehicleComponent>(ent) => Loc.GetString("nw-jeep-passenger"),
                 1 => Loc.GetString("nw-vehicle-seat-crew-chief"),
                 _ when i == vehicle.GunnerSeat => Loc.GetString("nw-vehicle-seat-gunner"),
                 _ => Loc.GetString("nw-vehicle-seat-passenger", ("number", i - 1)),

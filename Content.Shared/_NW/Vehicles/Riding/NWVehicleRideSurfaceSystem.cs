@@ -26,7 +26,7 @@ public sealed partial class NWVehicleRideSurfaceSystem : EntitySystem
     private const float TransformPositionEpsilon = 0.000001f;
     private const float TransformRotationEpsilon = 0.0001f;
     private const float ClimbDownExitOffset = 0.1f;
-    private const float ClimbOntoSurfaceInset = 0.2f;
+    private const float ClimbOntoSurfaceInset = 0.45f;
     private const float RiderLocalPositionEpsilon = 0.0001f;
 
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
@@ -39,6 +39,7 @@ public sealed partial class NWVehicleRideSurfaceSystem : EntitySystem
 
     private readonly Dictionary<EntityUid, RideSurfaceTransform> _lastTransforms = new();
     private readonly Dictionary<EntityUid, HashSet<EntityUid>> _ridersByVehicle = new();
+    private readonly HashSet<EntityUid> _justMounted = new();
     private readonly HashSet<EntityUid> _movedRiders = new();
     private readonly List<EntityUid> _riderBuffer = new();
 
@@ -117,7 +118,10 @@ public sealed partial class NWVehicleRideSurfaceSystem : EntitySystem
             _lastTransforms[uid] = current;
         }
 
-        ValidateRiders();
+        _justMounted.Clear();
+        // Clients predict walking and carry, never detach on a transient snapshot.
+        if (_net.IsServer)
+            ValidateRiders();
     }
 
     private void OnRideSurfaceShutdown(Entity<NWVehicleRideSurfaceComponent> ent, ref ComponentShutdown args)
@@ -129,7 +133,15 @@ public sealed partial class NWVehicleRideSurfaceSystem : EntitySystem
     private void OnRiderState(Entity<NWVehicleRideSurfaceRiderComponent> ent, ref AfterAutoHandleStateEvent args)
     {
         if (_net.IsClient && ent.Owner == _player.LocalEntity && ent.Comp.Vehicle.IsValid())
-            TrackRider(ent.Comp.Vehicle, ent.Owner);
+        {
+            if (!_ridersByVehicle.TryGetValue(ent.Comp.Vehicle, out var riders) || !riders.Contains(ent.Owner))
+            {
+                TrackRider(ent.Comp.Vehicle, ent.Owner);
+                _justMounted.Add(ent.Owner);
+                if (HasComp<PhysicsComponent>(ent.Owner))
+                    _physics.RegenerateContacts(ent.Owner);
+            }
+        }
     }
 
     private void OnRiderShutdown(Entity<NWVehicleRideSurfaceRiderComponent> ent, ref ComponentShutdown args)
@@ -141,7 +153,7 @@ public sealed partial class NWVehicleRideSurfaceSystem : EntitySystem
     {
         _lastTransforms.Remove(uid);
 
-        if (!_ridersByVehicle.TryGetValue(uid, out var riders))
+        if (_net.IsClient || !_ridersByVehicle.TryGetValue(uid, out var riders))
             return;
 
         _riderBuffer.Clear();

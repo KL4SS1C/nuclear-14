@@ -27,6 +27,7 @@ public sealed class NWVehicleOccupantProtectionSystem : EntitySystem
         if (!TryComp<BuckleComponent>(occupant, out var buckle) ||
             buckle.BuckledTo is not { } vehicle ||
             !HasComp<NWGroundVehicleComponent>(vehicle) ||
+            HasComp<NWOpenVehicleComponent>(vehicle) ||
             !HasComp<NWVehicleComponent>(vehicle) ||
             Terminating(vehicle))
             return;

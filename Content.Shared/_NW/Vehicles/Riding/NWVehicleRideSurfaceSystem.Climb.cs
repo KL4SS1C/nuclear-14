@@ -55,6 +55,9 @@ public sealed partial class NWVehicleRideSurfaceSystem
 
     private void OnClimbDoAfter(Entity<NWVehicleRideSurfaceComponent> ent, ref NWVehicleRideSurfaceClimbDoAfterEvent args)
     {
+        if (_net.IsClient)
+            return;
+
         if (args.Handled || args.Cancelled)
             return;
 
@@ -72,6 +75,9 @@ public sealed partial class NWVehicleRideSurfaceSystem
 
     private void OnClimbDownDoAfter(Entity<NWVehicleRideSurfaceComponent> ent, ref NWVehicleRideSurfaceClimbDownDoAfterEvent args)
     {
+        if (_net.IsClient)
+            return;
+
         if (args.Handled || args.Cancelled)
         {
             ClearClimbDownDoAfter(args.User, args.DoAfter.Id);
@@ -79,11 +85,11 @@ public sealed partial class NWVehicleRideSurfaceSystem
         }
 
         args.Handled = true;
-        if (TryComp(args.User, out NWVehicleRideSurfaceRiderComponent? rider) &&
-            rider.ClimbDownDoAfter == args.DoAfter.Id)
-        {
-            rider.ClimbDownCompleting = true;
-        }
+        if (!TryComp(args.User, out NWVehicleRideSurfaceRiderComponent? rider) ||
+            rider.Vehicle != ent.Owner || rider.ClimbDownDoAfter != args.DoAfter.Id)
+            return;
+
+        rider.ClimbDownCompleting = true;
 
         if (TryStopRiding(args.User, ent.Owner, ent.Comp))
             return;
@@ -171,19 +177,21 @@ public sealed partial class NWVehicleRideSurfaceSystem
             return false;
 
         var localPosition = WorldToLocal(targetPosition, current);
-        _transform.SetMapCoordinates((user, userXform), new MapCoordinates(targetPosition, current.MapId));
-
         var rider = EnsureComp<NWVehicleRideSurfaceRiderComponent>(user);
         if (rider.Vehicle != vehicle)
             UntrackRider(user, rider.Vehicle);
 
         rider.Vehicle = vehicle;
         rider.LocalPosition = localPosition;
+        rider.ExitAt = null;
+        rider.WaitForRelease = false;
         rider.AutoExit = false;
         rider.ClimbDownDoAfter = null;
         rider.ClimbDownCompleting = false;
         Dirty(user, rider);
         TrackRider(vehicle, user);
+        _justMounted.Add(user);
+        _transform.SetMapCoordinates((user, userXform), new MapCoordinates(targetPosition, current.MapId));
         // Drop existing side contacts now that the rider ignores this hull.
         _physics.RegenerateContacts(user);
 
@@ -212,16 +220,7 @@ public sealed partial class NWVehicleRideSurfaceSystem
             if (!Contains(surface, local, surface.SoftBorderPadding))
                 return false;
 
-            Vector2 targetPosition;
-            if (TryComp<NWVehicleRideSurfaceRiderComponent>(user, out var active) && active.AutoExit)
-            {
-                var edge = ExitDirection(user, surface, current, local);
-                if (edge == Vector2.Zero || edge != active.ExitEdge ||
-                    !TryGetClosestSurfaceLocal(surface, local, out var point))
-                    return false;
-                targetPosition = LocalToWorld(point + edge * (surface.SoftBorderPadding + ClimbDownExitOffset), current);
-            }
-            else if (!TryGetClimbDownPosition(surface, current, userMap.Position, out targetPosition))
+            if (!TryGetClimbDownPosition(surface, current, userMap.Position, out var targetPosition))
                 return false;
 
             if (!LandingClear(user, vehicle, current.MapId, targetPosition))

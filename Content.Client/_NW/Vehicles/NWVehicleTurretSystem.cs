@@ -38,6 +38,69 @@ public sealed class NWVehicleTurretSystem : EntitySystem
         _yaw.Remove(ent.Owner);
     }
 
+    private readonly List<EntityUid> _jeepFlashes = new();
+
+    private EntityUid GetVisual(EntityUid hull, NWVehicleTurretComponent turret)
+    {
+        if (_visuals.TryGetValue(hull, out var visual) && !TerminatingOrDeleted(visual))
+            return visual;
+
+        var origin = new EntityCoordinates(hull, Vector2.Zero);
+        visual = turret.Visual.Id == "NWJeepMountVisual"
+            ? SpawnAttachedTo(turret.Visual, origin)
+            : Spawn(turret.Visual, origin);
+        _visuals[hull] = visual;
+        _yaw[hull] = turret.WorldYaw;
+        return visual;
+    }
+
+    // Local to the rendered RSI, so the existing pivot, interpolation and eye
+    // transform are applied exactly once. The effect art starts at its left edge.
+    internal static Vector2 JeepFlashOffset(Direction frame)
+    {
+        var tip = frame switch
+        {
+            Direction.South => new Vector2(0, -21),
+            Direction.North => new Vector2(0, 25),
+            Direction.East => new Vector2(22, 2),
+            Direction.West => new Vector2(-22, 2),
+            Direction.SouthEast => new Vector2(16, -15),
+            Direction.SouthWest => new Vector2(-16, -15),
+            Direction.NorthEast => new Vector2(16, 19),
+            Direction.NorthWest => new Vector2(-16, 19),
+            _ => Vector2.Zero
+        };
+        return (-frame.ToAngle()).RotateVec(tip / 32f) - Vector2.UnitY * 0.5f;
+    }
+
+    public EntityUid SpawnJeepFlash(EntityUid hull, NWVehicleTurretComponent turret, string prototype)
+    {
+        var visual = GetVisual(hull, turret);
+        var frame = (_yaw[hull] + _eye.CurrentEye.Rotation).GetDir();
+        var flash = SpawnAttachedTo(prototype, new EntityCoordinates(visual, JeepFlashOffset(frame)));
+        _transform.SetLocalRotationNoLerp(flash, Angle.FromDegrees(-90));
+        _jeepFlashes.Add(flash);
+        return flash;
+    }
+
+    private void UpdateJeepFlashes()
+    {
+        for (var i = _jeepFlashes.Count - 1; i >= 0; i--)
+        {
+            var flash = _jeepFlashes[i];
+            if (TerminatingOrDeleted(flash))
+            {
+                _jeepFlashes.RemoveAt(i);
+                continue;
+            }
+
+            var visual = Transform(flash).ParentUid;
+            if (TerminatingOrDeleted(visual)) continue;
+            var frame = (_transform.GetWorldRotation(visual) + _eye.CurrentEye.Rotation).GetDir();
+            _transform.SetLocalPositionNoLerp(flash, JeepFlashOffset(frame));
+        }
+    }
+
     public override void FrameUpdate(float frameTime)
     {
         base.FrameUpdate(frameTime);
@@ -46,12 +109,7 @@ public sealed class NWVehicleTurretSystem : EntitySystem
         while (query.MoveNext(out var uid, out var turret))
         {
             if (!TryComp<SpriteComponent>(uid, out var hullSprite)) continue;
-            if (!_visuals.TryGetValue(uid, out var visual) || !Exists(visual))
-            {
-                visual = Spawn(turret.Visual, new EntityCoordinates(uid, Vector2.Zero));
-                _visuals[uid] = visual;
-                _yaw[uid] = turret.WorldYaw;
-            }
+            var visual = GetVisual(uid, turret);
             // Smooth packet arrivals over about 50 ms; never rotate the hull's sprite layers.
             var old = _yaw[uid];
             var difference = Math.Abs(Math.Atan2(Math.Sin(turret.WorldYaw.Theta - old.Theta),
@@ -64,6 +122,17 @@ public sealed class NWVehicleTurretSystem : EntitySystem
             // RMC's Humvee sheets use a different roof anchor in each hull direction.
             // Keep the anchor tied to the hull, not to the independently rotating gun.
             var localAnchor = Vector2.Zero;
+            if (turret.Visual.Id == "NWJeepMountVisual")
+            {
+                var pixels = GetRenderAlignedCardinalDir(hullRotation + eyeRotation) switch
+                {
+                    Direction.North => new Vector2(0,-8),
+                    Direction.East => new Vector2(-20,18),
+                    Direction.West => new Vector2(20,18),
+                    _ => new Vector2(0,24)
+                };
+                localAnchor = (-(hullRotation + eyeRotation)).RotateVec(pixels / 32f);
+            }
             if (turret.Visual.Id == "NWvehicleM60TurretVisual")
             {
                 var facing = GetRenderAlignedCardinalDir(hullRotation + eyeRotation);
@@ -92,6 +161,7 @@ public sealed class NWVehicleTurretSystem : EntitySystem
             };
             sprite.LayerSetOffset(1, (-dir.ToAngle()).RotateVec(offset / 32f));
         }
+        UpdateJeepFlashes();
     }
 
     // Match the four-direction sprite selection, including its diagonal boundary bias.
@@ -125,6 +195,7 @@ public sealed class NWVehicleTurretSystem : EntitySystem
     {
         foreach (var visual in _visuals.Values)
             if (Exists(visual)) QueueDel(visual);
+        _jeepFlashes.Clear();
         _visuals.Clear();
         _yaw.Clear();
         _nextAim = TimeSpan.Zero;

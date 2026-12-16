@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Burnt jeep wrecks, pixel-art military jeep drawn for CMU. CMU contributors, https://github.com/KL4SS1C/ColonialMarinesUniverse-for-import at 775820ba259ec827bfec864d15ef9a1185e431e6. NW subset, original frames unchanged.",
+  "size": {
+    "x": 96,
+    "y": 96
+  },
+  "states": [
+    {
+      "name": "jeep",
+      "directions": 4
+    }
+  ]
+}
