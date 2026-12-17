@@ -123,6 +123,11 @@ public sealed partial class NWVehicleSystem : EntitySystem
         _actions.AddAction(pilot, ref ent.Comp.StopActionEntity, ent.Comp.StopAction, ent.Owner);
         if (TryComp<NWOpenVehicleComponent>(ent, out var open))
         {
+            // The rendered seat shifts with facing. Follow the open hull's centre
+            // independently of buckle position, wheel animation and seat offsets.
+            if (TryComp<EyeComponent>(pilot, out var eye))
+                _eye.SetTarget(pilot, ent.Owner, eye);
+
             _actions.AddAction(pilot, ref open.IgnitionAction, "ActionNWVehicleIgnition", ent.Owner);
             _actions.AddAction(pilot, ref open.GearAction, "ActionNWVehicleCabinGear", ent.Owner);
             _actions.AddAction(pilot, ref open.LightsAction, "ActionNWVehicleCabinLights", ent.Owner);
@@ -134,6 +139,13 @@ public sealed partial class NWVehicleSystem : EntitySystem
     {
         if (TryComp<NWOpenVehicleComponent>(vehicle.Owner, out var open))
         {
+            // Do not steal the view back if another system took control.
+            if (TryComp<EyeComponent>(pilot, out var eye) && eye.Target == vehicle.Owner)
+            {
+                _eye.SetTarget(pilot, null, eye);
+                _eye.SetOffset(pilot, Vector2.Zero, eye);
+            }
+
             _actions.RemoveAction(pilot, open.IgnitionAction);
             _actions.RemoveAction(pilot, open.GearAction);
             _actions.RemoveAction(pilot, open.LightsAction);
