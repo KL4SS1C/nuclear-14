@@ -1,0 +1,10 @@
+# NW adaptation of Sirius Fallout. See CREDITS.txt.
+- type: entity
+  parent: N14JunkCoffeepot
+  id: NWCoffeePot
+  suffix: NW
+
+- type: entity
+  parent: RMCCoffeeCupFilled
+  id: NWCoffeeCupFilled
+  suffix: NW

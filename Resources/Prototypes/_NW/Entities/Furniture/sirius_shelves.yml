@@ -1,0 +1,335 @@
+# NW adaptation of Sirius Fallout. See CREDITS.txt.
+- type: entity
+  id: NWShelfMetalBase
+  parent: BaseStructure
+  abstract: true
+  description: A dusty old shelf.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    snapCardinals: false
+    netsync: false
+    layers:
+      - state: metalshelf
+  - type: Damageable
+    damageModifierSet: Metallic
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 30
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 2
+            max: 2
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Transform
+    anchored: true
+    noRot: false
+  - type: Physics
+    bodyType: Static
+  - type: Anchorable
+  - type: Rotatable
+    rotateWhileAnchored: true
+  - type: Pullable
+  - type: Storage
+    grid:
+    - 0,0,9,3
+    maxItemSize: Huge
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: InteractionOutline
+
+# Metal shelf
+
+- type: entity
+  id: NWShelfMetal
+  parent: NWShelfMetalBase
+  name: "metal shelf"
+  suffix: NW, empty
+  description: A set of shelves for organizing supplies.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelf
+
+- type: entity
+  id: NWShelfMetalCases
+  parent: NWShelfMetal
+  suffix: NW, cases
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelf_cases
+
+- type: entity
+  id: NWShelfMetalFilled1
+  parent: NWShelfMetal
+  suffix: NW, filled1
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelf_filled1
+
+- type: entity
+  id: NWShelfMetalFilled2
+  parent: NWShelfMetal
+  suffix: NW, filled2
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelf_filled2
+
+- type: entity
+  id: NWShelfMetalMetal
+  parent: NWShelfMetal
+  suffix: NW, metal
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelf_metal
+
+# Metal shelf alt
+
+- type: entity
+  id: NWShelfMetalAlt
+  parent: NWShelfMetalBase
+  name: "metal shelf (alternate)"
+  suffix: NW, empty
+  description: A set of shelves for organizing supplies.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelfalt
+
+- type: entity
+  id: NWShelfMetalAltCases
+  parent: NWShelfMetalAlt
+  suffix: NW, cases
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelfalt_cases
+
+- type: entity
+  id: NWShelfMetalAltBoxes
+  parent: NWShelfMetalAlt
+  suffix: NW, boxes
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelfalt_boxes
+
+- type: entity
+  id: NWShelfMetalAltMixed
+  parent: NWShelfMetalAlt
+  suffix: NW, mixed
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelfalt_mixed
+
+- type: entity
+  id: NWShelfMetalAltMetal
+  parent: NWShelfMetalAlt
+  suffix: NW, metal
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: metalshelfalt_metal
+
+# Wooden shelf (rotatable base)
+
+- type: entity
+  id: NWShelfWoodBase
+  parent: N14BookshelfDirty
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    snapCardinals: false
+    netsync: false
+  - type: Transform
+    anchored: true
+    noRot: false
+  - type: Rotatable
+    rotateWhileAnchored: true
+
+# Wooden shelf 1
+
+- type: entity
+  id: NWShelfWood1
+  parent: NWShelfWoodBase
+  name: "wooden shelf 1"
+  suffix: NW, cases
+  description: A set of shelves for organizing supplies.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_cases
+
+- type: entity
+  id: NWShelfWood1Boxes
+  parent: NWShelfWood1
+  suffix: NW, boxes
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_boxes
+
+- type: entity
+  id: NWShelfWood1Mix
+  parent: NWShelfWood1
+  suffix: NW, mix
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_mix
+
+- type: entity
+  id: NWShelfWood1Metal
+  parent: NWShelfWood1
+  suffix: NW, metal
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_metal
+
+# Wooden shelf 2
+
+- type: entity
+  id: NWShelfWood2
+  parent: NWShelfWoodBase
+  name: "wooden shelf 2"
+  suffix: NW, empty
+  description: A set of shelves for organizing supplies.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_small
+
+- type: entity
+  id: NWShelfWood2Boxes
+  parent: NWShelfWood2
+  suffix: NW, boxes
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_small_boxes
+
+- type: entity
+  id: NWShelfWood2Cases
+  parent: NWShelfWood2
+  suffix: NW, cases
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_small_cases
+
+- type: entity
+  id: NWShelfWood2Metal
+  parent: NWShelfWood2
+  suffix: NW, metal
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_small_metal
+
+# Wooden shelf 3
+
+- type: entity
+  id: NWShelfWood3
+  parent: NWShelfWoodBase
+  name: "wooden shelf 3"
+  suffix: NW, empty
+  description: A set of shelves for organizing supplies.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf
+
+- type: entity
+  id: NWShelfWood3Alt
+  parent: NWShelfWood3
+  suffix: NW, smallalt
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_smallalt
+
+- type: entity
+  id: NWShelfWood3AltBoxes
+  parent: NWShelfWood3
+  suffix: NW, smallalt, boxes
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_smallalt_boxes
+
+- type: entity
+  id: NWShelfWood3AltCases
+  parent: NWShelfWood3
+  suffix: NW, smallalt, cases
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_smallalt_cases
+
+- type: entity
+  id: NWShelfWood3AltMetal
+  parent: NWShelfWood3
+  suffix: NW, smallalt, metal
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/sirius_shelves.rsi
+    layers:
+      - state: woodenshelf_smallalt_metal
+
+- type: entity
+  parent: N14ShelfMetal
+  id: NWShelfMetalShort
+  suffix: NW
+
+- type: entity
+  parent: N14ShelfMetalMeds
+  id: NWShelfMedical
+  suffix: NW
+
+- type: entity
+  parent: N14ShelfWoodAlt
+  id: NWShelfWoodAlt
+  suffix: NW

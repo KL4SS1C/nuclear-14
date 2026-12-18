@@ -1,0 +1,28 @@
+# NW adaptation of Sirius Fallout. See CREDITS.txt.
+- type: entity
+  name: Enclave Entrenchment Manual
+  suffix: NW, random
+  parent: N14Magazine
+  id: NWMagazineEnclaveEntrenchmentManual
+  description: "A training manual for the Enclave"
+  components:
+  - type: Sprite
+    sprite: _NW/Objects/Misc/enclave_manual.rsi
+    layers:
+    - state: magazine_enclaveentrenchmentmanual
+  - type: RandomMetadata
+    nameSegments:
+    - NWEnclaveManualTitle
+    - NWEnclaveManualEdition
+
+- type: dataset
+  id: NWEnclaveManualTitle
+  values:
+  - nw-sirius-manual
+
+- type: dataset
+  id: NWEnclaveManualEdition
+  values:
+  - nw-sirius-manual-1
+  - nw-sirius-manual-2
+  - nw-sirius-manual-3

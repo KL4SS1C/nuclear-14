@@ -1,0 +1,12 @@
+# NW adaptation of Sirius Fallout. See CREDITS.txt.
+- type: entity
+  parent: N14SignBase
+  id: NWFlagWallRedneck
+  name: Redneck flag
+  suffix: NW, wall
+  description: A worn, stained banner with several holes in the fabric.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Wallmounts/redneck_flag.rsi
+    snapCardinals: false
+    state: redneckflag

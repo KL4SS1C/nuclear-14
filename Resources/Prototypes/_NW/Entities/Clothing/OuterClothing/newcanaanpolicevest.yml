@@ -1,0 +1,21 @@
+# NW adaptation of Sirius Fallout. See CREDITS.txt.
+- type: entity
+  parent: N14ClothingOuterPoliceVest
+  id: NWClothingOuterNewCanaanPoliceVest
+  suffix: NW
+  name: New Canaanite Police Vest
+  description: A pre-war police vest refitted by New Canaan, with some leather reinforcement, a sturdy belt and New Canaan's emblem stitched onto the back.
+  components:
+  - type: Sprite
+    sprite: _NW/Clothing/OuterClothing/newcanaanpolicevest.rsi
+  - type: Clothing
+    sprite: _NW/Clothing/OuterClothing/newcanaanpolicevest.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.75
+        Slash: 0.8
+        Piercing: 0.75
+        Heat: 0.8
+  - type: ExplosionResistance
+    damageCoefficient: 0.85

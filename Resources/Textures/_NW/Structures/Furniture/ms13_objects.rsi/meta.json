@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from MS13 by Peptide90",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "coffee"
+    },
+    {
+      "name": "coffee_cup"
+    },
+    {
+      "name": "medicalbedred"
+    },
+    {
+      "name": "medicalbedtan"
+    },
+    {
+      "name": "privacyscreen"
+    },
+    {
+      "name": "rollerbed_down"
+    },
+    {
+      "name": "rollerbed_up"
+    }
+  ]
+}

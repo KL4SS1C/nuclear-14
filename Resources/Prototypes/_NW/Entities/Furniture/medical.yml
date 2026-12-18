@@ -1,0 +1,157 @@
+# NW adaptation of Sirius Fallout. See CREDITS.txt.
+- type: entity
+  id: NWMedicalBedRed
+  parent: N14Bed
+  name: medical bed
+  suffix: NW, red
+  description: A medical bed.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/ms13_objects.rsi
+    state: medicalbedred
+    noRot: true
+    offset: "0,-0.125"
+  - type: Transform
+    anchored: true
+    noRot: true
+  - type: Construction
+    graph: N14Bed
+    node: bed
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.22,0.45,0.22"
+        density: 60
+        mask:
+        - MachineMask
+        layer:
+        - MidImpassable
+
+- type: entity
+  id: NWMedicalBedTan
+  parent: NWMedicalBedRed
+  name: medical bed
+  suffix: NW, tan
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/ms13_objects.rsi
+    state: medicalbedtan
+    noRot: true
+    offset: "0,-0.125"
+
+- type: entity
+  id: NWPrivacyScreen
+  suffix: NW
+  parent: BaseStructure
+  name: privacy screen
+  description: A folding privacy screen.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/ms13_objects.rsi
+    state: privacyscreen
+    drawdepth: Mobs
+  - type: Transform
+    anchored: false
+    noRot: true
+  - type: Physics
+    bodyType: Dynamic
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 100
+        mask:
+        - MachineMask
+        layer:
+        - MidImpassable
+  - type: Pullable
+  - type: Anchorable
+  - type: Occluder
+  - type: InteractionOutline
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 60
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+
+- type: entity
+  id: NWRollerBed
+  suffix: NW
+  parent: [BaseItem, BaseFoldable]
+  name: rollerbed
+  description: A rollerbed used to carry patients.
+  components:
+  - type: Transform
+    noRot: true
+  - type: Item
+    size: Normal
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/ms13_objects.rsi
+    noRot: true
+    layers:
+    - state: rollerbed_up
+      map: ["unfoldedLayer"]
+    - state: rollerbed_down
+      map: ["foldedLayer"]
+      visible: false
+  - type: MovedByPressure
+  - type: DamageOnHighSpeedImpact
+    soundHit:
+      collection: MetalThud
+  - type: InteractionOutline
+  - type: Physics
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 80
+        mask:
+        - MobMask
+  - type: Damageable
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Pullable
+  - type: Strap
+    position: Down
+    rotation: -90
+    buckleOffset: "0,0.15"
+    buckleOnInteractHand: False
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.FoldedVisuals.State:
+        foldedLayer:
+          True: { visible: true }
+          False: { visible: false }
+        unfoldedLayer:
+          True: { visible: false }
+          False: { visible: true }
+  - type: StaticPrice
+    price: 20
+
+- type: entity
+  parent: NWRollerBed
+  id: NWRollerBedFolded
+  suffix: NW, folded
+  components:
+  - type: Foldable
+    folded: true
+  - type: Strap
+    enabled: False

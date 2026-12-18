@@ -1,0 +1,94 @@
+# NW adaptation of Sirius Fallout. See CREDITS.txt.
+- type: entity
+  id: NWCoffeeMachine
+  suffix: NW
+  parent: BaseStructure
+  name: coffee machine
+  description: Insert an empty cup or one with only coffee to refill it. Click with an empty hand to retrieve it.
+  components:
+  - type: NWCoffeeDispenser
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/ms13_objects.rsi
+    layers:
+    - state: coffee
+      map: ["coffee"]
+  - type: Appearance
+  - type: ItemMapper
+    sprite: _NW/Structures/Furniture/ms13_objects.rsi
+    containerWhitelist: [cup_slot]
+    mapLayers:
+      coffee_cup:
+        whitelist:
+          components: [Drink]
+          tags: [DrinkGlass, DrinkCan, DrinkBottle]
+  - type: ItemSlots
+    slots:
+      cup_slot:
+        name: nw-sirius-vessel
+        ejectOnInteract: true
+        whitelist:
+          components: [Drink]
+          tags:
+          - DrinkGlass
+          - DrinkCan
+          - DrinkBottle
+  - type: ContainerContainer
+    containers:
+      cup_slot: !type:ContainerSlot
+  - type: Transform
+    anchored: true
+    noRot: true
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        density: 60
+        mask:
+        - MachineMask
+        layer:
+        - MidImpassable
+  - type: InteractionOutline
+  - type: Anchorable
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 1
+            max: 2
+
+- type: entity
+  parent: N14KitchenGrill
+  id: NWMetalStove
+  suffix: NW, stove
+  name: metal stove
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/metal_stove.rsi
+    layers:
+    - state: stove_cooking # need to get this to require fuel not power
+    - map: ["enum.EntityHeaterVisuals.Setting"]
+      color: "#b7aca0" # Keep the active grill readable without washing it out to flat white.
+      shader: unshaded
+      visible: false
+  - type: GenericVisualizer
+    visuals:
+      enum.EntityHeaterVisuals.Setting:
+        enum.EntityHeaterVisuals.Setting:
+          Off: { visible: false }
+          Low: { visible: true, state: stove_fire2 }
+          Medium: { visible: true, state: stove_fire3 }
+          High: { visible: true, state: stove_fire5 }

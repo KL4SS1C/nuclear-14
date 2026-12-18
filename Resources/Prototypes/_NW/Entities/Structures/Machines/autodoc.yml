@@ -1,0 +1,23 @@
+# NW adaptation of Sirius Fallout. See CREDITS.txt.
+- type: entity
+  id: NWAutodoc
+  parent: Autodoc
+  name: Auto-Doc
+  suffix: NW
+  description: An automated surgical unit with a recessed treatment chamber.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Machines/autodoc.rsi
+    drawdepth: Mobs
+    noRot: true
+    offset: 0, 0.5
+    layers:
+    - state: autodoc_off
+      map: ["siriusPower"]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        siriusPower:
+          True: { state: autodoc_on }
+          False: { state: autodoc_off }

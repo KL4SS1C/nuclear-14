@@ -18,7 +18,8 @@
   description: Stairs leading to the floor above.
   components:
   - type: MZHighGround
-    heightCurve: [0.5, 1.05]
+    # Reach the upper floor after a quarter tile, then provide a level landing.
+    heightCurve: [0.5, 1.0, 1.0, 1.0, 1.0]
     stick: true
 
 - type: entity
