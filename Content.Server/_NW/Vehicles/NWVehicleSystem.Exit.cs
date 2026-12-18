@@ -71,6 +71,8 @@ public sealed partial class NWVehicleSystem
         {
             if (other == vehicle || other == occupant || HasComp<MapGridComponent>(other) ||
                 HasComp<NWOpenVehicleComponent>(vehicle) && Transform(other).ParentUid == vehicle ||
+                HasComp<NWPickupBedComponent>(vehicle) &&
+                TryComp<BuckleComponent>(other, out var passenger) && passenger.BuckledTo == vehicle ||
                 !TryComp<PhysicsComponent>(other, out var body) || !body.CanCollide ||
                 !TryComp<FixturesComponent>(other, out var fixtures))
                 continue;

@@ -1,0 +1,17 @@
+- type: entity
+  id: NWSignMamaDolces
+  parent: N14SignMamaDolces
+  name: Mama Dolce's sign
+  suffix: NW, mapping
+
+- type: entity
+  id: NWSignMassFusion
+  parent: N14SignMassFusion
+  name: Mass Fusion sign
+  suffix: NW, mapping
+
+- type: entity
+  id: NWSignRedRocket
+  parent: N14SignRedRocket
+  name: Red Rocket sign
+  suffix: NW, mapping

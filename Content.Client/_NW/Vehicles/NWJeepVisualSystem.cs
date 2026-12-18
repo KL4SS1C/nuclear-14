@@ -87,6 +87,23 @@ public sealed class NWJeepVisualSystem : EntitySystem
                 if (sprite.LayerMapTryGet(key, out var layer))
                     _sprites.LayerSetVisible((overlay, sprite), layer, vehicle.LightsEnabled);
         }
+        var beds = EntityQueryEnumerator<NWPickupBedComponent, TransformComponent>();
+        while (beds.MoveNext(out var truck, out _, out var transform))
+        {
+            var screen = _transform.GetWorldRotation(truck) + _eye.CurrentEye.Rotation;
+            var direction = screen.GetCardinalDir();
+            var children = transform.ChildEnumerator;
+            while (children.MoveNext(out var passenger))
+            {
+                if (!TryComp<BuckleComponent>(passenger, out var buckle) || buckle.BuckledTo != truck ||
+                    !TryComp<SpriteComponent>(passenger, out var sprite))
+                    continue;
+
+                PlaceInBed(truck, passenger, sprite, Transform(passenger).LocalPosition.X > 0,
+                    direction, screen - direction.ToAngle());
+            }
+        }
+
         foreach (var id in _saved.Keys.ToArray())
         {
             if (_seen.Contains(id)) continue;
@@ -118,6 +135,38 @@ public sealed class NWJeepVisualSystem : EntitySystem
             Direction.West => rear ? new Vector2(29,11) : new Vector2(8,driver ? -8 : 6),
             _ => rear ? new Vector2(0,30) : new Vector2(driver ? 10 : -10,6)
         };
+        var cut = dir == Direction.South ? 3 : dir == Direction.North ? 4 : 2;
+        PlaceSprite(hull, id, sprite, dir, residual, pixels, rear ? null : pixels.Y - cut);
+    }
+
+    private void PlaceInBed(EntityUid hull, EntityUid id, SpriteComponent sprite, bool left,
+        Direction direction, Angle residual)
+    {
+        // The bed is behind the cab. The near bench sits lower in profile.
+        // Coordinates are pixels relative to the centre of each 96x96 pickup frame.
+        var (x, y, lip, facing) = direction switch
+        {
+            Direction.East => left
+                ? (-22, 5, -9, Direction.South)
+                : (-34, -1, -9, Direction.North),
+            Direction.West => left
+                ? (34, -1, -9, Direction.North)
+                : (22, 5, -9, Direction.South),
+            // The animated pickup3 body is centered, unlike the pickup1 inventory icon.
+            // Keep the two benches level. The cab roof obscures the lower body facing south.
+            Direction.North => left
+                ? (-14, -19, -30, Direction.East)
+                : (14, -19, -30, Direction.West),
+            _ => left
+                ? (13, 29, 25, Direction.West)
+                : (-13, 29, 25, Direction.East),
+        };
+        PlaceSprite(hull, id, sprite, facing, residual, new Vector2(x, y), lip);
+    }
+
+    private void PlaceSprite(EntityUid hull, EntityUid id, SpriteComponent sprite, Direction dir,
+        Angle residual, Vector2 pixels, float? clipY)
+    {
         _seen.Add(id);
         _saved.TryAdd(id, (sprite.Offset, sprite.Rotation, sprite.NoRotation, sprite.EnableDirectionOverride, sprite.DirectionOverride));
         sprite.NoRotation = true;
@@ -128,13 +177,12 @@ public sealed class NWJeepVisualSystem : EntitySystem
         var centre = _transform.GetWorldPosition(hull);
         var actual = eye.RotateVec(_transform.GetWorldPosition(id) - centre);
         _sprites.SetOffset((id,sprite), _saved[id].Offset + residual.RotateVec(pixels/32f) - actual);
-        if (rear)
+        if (clipY == null)
         {
             if (_lines.Remove(id)) _sprites.RemovePostShader(sprite, Clip);
             return;
         }
-        var cut = dir == Direction.South ? 3 : dir == Direction.North ? 4 : 2;
-        _lines[id] = centre + (-eye).RotateVec(_saved[id].Offset + residual.RotateVec((pixels - new Vector2(0,cut))/32f));
+        _lines[id] = centre + (-eye).RotateVec(_saved[id].Offset + residual.RotateVec(new Vector2(pixels.X, clipY.Value)/32f));
         if (!_sprites.TryGetPostShader(sprite, Clip, out _))
         {
             var shader = _protos.Index<ShaderPrototype>("NWJeepClip").InstanceUnique();

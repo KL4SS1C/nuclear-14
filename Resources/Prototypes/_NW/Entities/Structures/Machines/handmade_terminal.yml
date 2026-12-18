@@ -1,0 +1,6 @@
+- type: entity
+  id: NWComputerTerminalHandmade
+  parent: N14ComputerTerminalHandmade
+  name: terminal
+  suffix: NW, handmade
+  description: A homemade terminal assembled from salvaged computer parts.

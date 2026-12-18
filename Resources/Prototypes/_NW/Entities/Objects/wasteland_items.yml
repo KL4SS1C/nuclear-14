@@ -1,0 +1,20 @@
+- type: entity
+  id: NWFoodEggsBenedict
+  parent: N14CookedFoodMealEggsbenedict
+  name: eggs Benedict
+  suffix: NW, breakfast
+  description: A poached egg on a toasted bun with bacon and a rich hollandaise sauce.
+
+- type: entity
+  id: NWFoodRawIguana
+  parent: N14FoodMeatIguana
+  name: raw iguana bits
+  suffix: NW, raw
+  description: Chunks of raw iguana meat threaded onto a skewer. Cook before eating.
+
+- type: entity
+  id: NWWeaponSMG9mmInfiltrator
+  parent: N14WeaponSMG9mminfiltrator
+  name: Infiltrator
+  suffix: NW, 9mm
+  description: A pre-War 9mm submachine gun with an integral suppressor.

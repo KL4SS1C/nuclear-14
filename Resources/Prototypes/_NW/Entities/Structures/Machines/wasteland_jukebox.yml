@@ -1,0 +1,27 @@
+- type: entity
+  id: NWJukebox
+  suffix: NW
+  parent: Jukebox
+  name: jukebox
+  description: An old jukebox.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/ms13_equipment.rsi
+    layers:
+    - state: "jukebox_off"
+      map: ["enum.JukeboxVisualLayers.Base"]
+  - type: Jukebox
+    onState: jukebox_on
+    offState: jukebox_off
+    selectState: jukebox_on
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.3,-0.4,0.3,0.4"
+        density: 200
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer

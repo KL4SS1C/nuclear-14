@@ -1,0 +1,32 @@
+- type: entity
+  id: NWWoodBarricade1
+  parent: Barricade
+  name: wooden barricade
+  suffix: NW, 1
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/barricades_wood.rsi
+    state: barricade1
+    noRot: false
+
+- type: entity
+  id: NWWoodBarricade2
+  parent: Barricade
+  name: wooden barricade
+  suffix: NW, 2
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/barricades_wood.rsi
+    state: barricade2
+    noRot: false
+
+- type: entity
+  id: NWWoodBarricade3
+  parent: Barricade
+  name: wooden barricade
+  suffix: NW, 3
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/barricades_wood.rsi
+    state: barricade3
+    noRot: false

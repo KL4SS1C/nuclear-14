@@ -58,7 +58,8 @@ public abstract partial class SharedBuckleSystem
 
     private void OnStrapInteractHand(EntityUid uid, StrapComponent component, InteractHandEvent args)
     {
-        if (args.Handled || HasComp<Content.Shared._NW.Vehicles.NWOpenVehicleComponent>(uid))
+        if (args.Handled || HasComp<Content.Shared._NW.Vehicles.NWOpenVehicleComponent>(uid) ||
+            HasComp<Content.Shared._NW.Vehicles.NWPickupBedComponent>(uid))
             return;
 
         if (!TryComp(args.User, out BuckleComponent? buckle))
@@ -102,6 +103,9 @@ public abstract partial class SharedBuckleSystem
 
     private void AddStrapVerbs(EntityUid uid, StrapComponent component, GetVerbsEvent<InteractionVerb> args)
     {
+        if (HasComp<Content.Shared._NW.Vehicles.NWPickupBedComponent>(uid))
+            return; // The bed has two named places, not a generic buckle slot.
+
         if (args.Hands == null || !args.CanAccess || !args.CanInteract || !component.Enabled)
             return;
 

@@ -1,0 +1,39 @@
+- type: entity
+  id: NWBigCouch1
+  parent: SeatBase
+  name: large couch
+  suffix: NW, 1
+  description: A battered couch with deep cushions and worn brown upholstery.
+  components:
+  - type: Transform
+    anchored: true
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/64x32_furniture.rsi
+    state: couch1
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.95,-0.45,0.95,0.45"
+        density: 100
+        mask: [TableMask]
+        layer: [TableLayer]
+
+- type: entity
+  id: NWBigCouch2
+  parent: NWBigCouch1
+  name: large couch
+  suffix: NW, 2
+  components:
+  - type: Sprite
+    state: couch2
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.78,-0.42,0.78,0.42"
+        density: 100
+        mask: [TableMask]
+        layer: [TableLayer]

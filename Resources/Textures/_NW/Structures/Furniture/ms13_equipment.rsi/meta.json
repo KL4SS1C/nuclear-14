@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from MS13 by Peptide90",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "jukebox_off"
+    },
+    {
+      "name": "jukebox_on"
+    },
+    {
+      "name": "medicaltrolley"
+    },
+    {
+      "name": "oxygenstand"
+    },
+    {
+      "name": "oxygenstand_bottle"
+    },
+    {
+      "name": "oxygenstand_maskoff"
+    },
+    {
+      "name": "oxygenstand_maskon"
+    }
+  ]
+}

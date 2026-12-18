@@ -1,5 +1,6 @@
 using Content.Client.Rotation;
 using Content.Shared.Vehicles;
+using Content.Shared._NW.Vehicles;
 using Content.Shared.Buckle;
 using Content.Shared.Buckle.Components;
 using Content.Shared.Movement.Systems;
@@ -32,12 +33,17 @@ internal sealed class BuckleSystem : SharedBuckleSystem
         }
     }
 
-     /// <summary>
+     // These vehicles draw occupants between the body and foreground, even when facing north.
+    private bool UsesExteriorSeats(EntityUid uid) =>
+        HasComp<NWPickupBedComponent>(uid) || HasComp<NWOpenVehicleComponent>(uid);
+
+    /// <summary>
     /// Is the strap entity already rotated north? Lower the draw depth of the buckled entity.
     /// </summary>
     private void OnBuckledEvent(Entity<BuckleComponent> ent, ref BuckledEvent args)
     {
-        if (!TryComp<SpriteComponent>(args.Strap, out var strapSprite) ||
+        if (UsesExteriorSeats(args.Strap.Owner) ||
+            !TryComp<SpriteComponent>(args.Strap, out var strapSprite) ||
             !TryComp<SpriteComponent>(ent.Owner, out var buckledSprite))
             return;
 
@@ -72,7 +78,7 @@ internal sealed class BuckleSystem : SharedBuckleSystem
         // This code is garbage, it doesn't work with rotated viewports. I need to finally get around to reworking
         // sprite rendering for entity layers & direction dependent sorting.
 
-        if (args.NewRotation == args.OldRotation)
+        if (args.NewRotation == args.OldRotation || UsesExteriorSeats(uid))
             return;
 
         if (!TryComp<SpriteComponent>(uid, out var strapSprite))

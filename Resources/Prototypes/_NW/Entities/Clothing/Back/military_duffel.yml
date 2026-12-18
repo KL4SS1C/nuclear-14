@@ -1,0 +1,14 @@
+- type: entity
+  id: NWMilitaryDuffel
+  parent: N14ClothingBackpackDuffelMilitary
+  name: military duffel bag
+  suffix: NW, olive
+  description: A roomy olive drab duffel with reinforced straps for carrying field gear.
+  components:
+  - type: Sprite
+    sprite: _NW/Clothing/Back/Duffels/military.rsi
+    state: icon
+  - type: Item
+    sprite: _NW/Clothing/Back/Duffels/military.rsi
+  - type: Clothing
+    sprite: _NW/Clothing/Back/Duffels/military.rsi

@@ -169,7 +169,8 @@ public abstract partial class SharedBuckleSystem
         // #Misfits Fix — skip position-drift check for mountable straps.
         // The mount system manages rider positioning with direction-dependent
         // offsets that intentionally deviate from BuckleOffset.
-        if (HasComp<MountableComponent>(strapUid) || HasComp<Content.Shared._NW.Vehicles.NWOpenVehicleComponent>(strapUid))
+        if (HasComp<MountableComponent>(strapUid) || HasComp<Content.Shared._NW.Vehicles.NWOpenVehicleComponent>(strapUid) ||
+            HasComp<Content.Shared._NW.Vehicles.NWPickupBedComponent>(strapUid))
             return;
 
         var delta = (xform.LocalPosition - strapComp.BuckleOffset).LengthSquared();
@@ -195,7 +196,8 @@ public abstract partial class SharedBuckleSystem
 
     private void OnBucklePreventCollide(EntityUid uid, BuckleComponent component, ref PreventCollideEvent args)
     {
-        if (args.OtherEntity == component.BuckledTo && (component.DontCollide || HasComp<Content.Shared._NW.Vehicles.NWOpenVehicleComponent>(args.OtherEntity)))
+        if (args.OtherEntity == component.BuckledTo && (component.DontCollide || HasComp<Content.Shared._NW.Vehicles.NWOpenVehicleComponent>(args.OtherEntity) ||
+            HasComp<Content.Shared._NW.Vehicles.NWPickupBedComponent>(args.OtherEntity)))
             args.Cancelled = true;
     }
 

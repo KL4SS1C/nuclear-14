@@ -1,0 +1,192 @@
+# Sprite layer 1 is the entire animated car. NW pauses it on frame zero when stationary.
+
+- type: entity
+  id: NWvehicleHighwayman
+  parent: NWvehicleGroundBase
+  name: Highwayman
+  description: A pre-War sedan with a roomy four-seat cabin and a battered chrome grille.
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PolygonShape
+          vertices:
+          - "-0.61,-1.22"
+          - "0.61,-1.22"
+          - "0.61,1.22"
+          - "-0.61,1.22"
+        density: 181.403
+        hard: true
+        mask: [LargeMobMask, BulletImpassable]
+        layer: [LargeMobLayer, Impassable]
+  - type: Icon
+    sprite: _NW/Vehicles/highwayman.rsi
+    state: highwayman1
+  - type: Sprite
+    sprite: _NW/Vehicles/highwayman.rsi
+    offset: 0,0
+    layers:
+    - state: highwayman1
+      visible: false
+    - state: highwayman3
+  - type: NWGroundVehicle
+    wreckPrototype: NWvehicleHighwaymanWreck
+  - type: NWVehicleCabin
+    interiorPath: /Maps/_NW/Vehicles/standard_car.yml
+    entryPoints:
+    - -1.5,1.5
+    - -1.5,0.5
+    - -1.5,1
+
+- type: entity
+  id: NWvehicleHighwaymanWreck
+  parent: NWvehicleHumveeWreck
+  name: wrecked Highwayman
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PolygonShape
+          vertices:
+          - "-0.61,-1.22"
+          - "0.61,-1.22"
+          - "0.61,1.22"
+          - "-0.61,1.22"
+        density: 181.403
+        hard: true
+        mask: [LargeMobMask, BulletImpassable]
+        layer: [LargeMobLayer, Impassable]
+  - type: Sprite
+    sprite: _NW/Vehicles/highwayman.rsi
+    layers:
+    - state: highwayman1
+      color: "#85776F"
+    - sprite: _NW/Vehicles/humvee.rsi
+      state: damaged_frame
+
+- type: entity
+  id: NWvehicleRedneckPickup
+  parent: NWvehicleCivilianTruck
+  name: red pickup truck
+  description: A red pickup with a two-seat cab and room for two passengers in the open bed.
+  components:
+  - type: NWPickupBed
+  - type: NWVehicle
+    seatCount: 4
+  - type: Strap
+    size: 200
+    position: Stand
+    buckleOnInteractHand: false
+    allowOthersToUnbuckle: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PolygonShape
+          vertices:
+          - "-0.66,-1.22"
+          - "0.66,-1.22"
+          - "0.66,1.22"
+          - "-0.66,1.22"
+        density: 167.66
+        hard: true
+        mask: [LargeMobMask, BulletImpassable]
+        layer: [LargeMobLayer, Impassable]
+  - type: Icon
+    sprite: _NW/Vehicles/pickup.rsi
+    state: pickup1
+  - type: Sprite
+    sprite: _NW/Vehicles/pickup.rsi
+    drawdepth: Objects
+    offset: 0,0
+    layers:
+    - state: pickup1
+      visible: false
+    - state: pickup3
+  - type: NWGroundVehicle
+    wreckPrototype: NWvehicleRedneckPickupWreck
+
+- type: entity
+  id: NWvehicleRedneckPickupWreck
+  parent: NWvehicleHumveeWreck
+  name: wrecked red pickup truck
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PolygonShape
+          vertices:
+          - "-0.66,-1.22"
+          - "0.66,-1.22"
+          - "0.66,1.22"
+          - "-0.66,1.22"
+        density: 167.66
+        hard: true
+        mask: [LargeMobMask, BulletImpassable]
+        layer: [LargeMobLayer, Impassable]
+  - type: Sprite
+    sprite: _NW/Vehicles/pickup.rsi
+    layers:
+    - state: pickup1
+      color: "#85776F"
+    - sprite: _NW/Vehicles/humvee.rsi
+      state: damaged_frame
+
+- type: entity
+  id: NWvehicleHumveeBoS
+  parent: NWvehicleHumvee
+  name: Brotherhood of Steel Humvee
+  description: A four-seat military Humvee bearing the insignia of the Brotherhood of Steel.
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PolygonShape
+          vertices:
+          - "-0.81,-1.13"
+          - "0.81,-1.13"
+          - "0.81,1.13"
+          - "-0.81,1.13"
+        density: 147.493
+        hard: true
+        mask: [LargeMobMask, BulletImpassable]
+        layer: [LargeMobLayer, Impassable]
+  - type: Icon
+    sprite: _NW/Vehicles/MWBoS_HMMWV1.rsi
+    state: MWBoS_HMMWV_Metall1
+  - type: Sprite
+    sprite: _NW/Vehicles/MWBoS_HMMWV1.rsi
+    offset: 0,0
+    layers:
+    - state: MWBoS_HMMWV_Metall1
+      visible: false
+    - state: MWBoS_HMMWV_Metall12
+  - type: ItemMapper
+    sprite: _NW/Vehicles/humvee.rsi
+  - type: NWGroundVehicle
+    wreckPrototype: NWvehicleHumveeBoSWreck
+
+- type: entity
+  id: NWvehicleHumveeBoSWreck
+  parent: NWvehicleHumveeWreck
+  name: wrecked Brotherhood of Steel Humvee
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PolygonShape
+          vertices:
+          - "-0.81,-1.13"
+          - "0.81,-1.13"
+          - "0.81,1.13"
+          - "-0.81,1.13"
+        density: 147.493
+        hard: true
+        mask: [LargeMobMask, BulletImpassable]
+        layer: [LargeMobLayer, Impassable]
+  - type: Sprite
+    sprite: _NW/Vehicles/MWBoS_HMMWV1.rsi
+    layers:
+    - state: MWBoS_HMMWV_Metall1
+      color: "#85776F"
+    - sprite: _NW/Vehicles/humvee.rsi
+      state: damaged_frame

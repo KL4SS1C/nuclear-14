@@ -64,6 +64,7 @@ public sealed partial class NWVehicleSystem : EntitySystem
         InitializeCabins();
         InitializeInspection();
         InitializeOpenVehicles();
+        SubscribeLocalEvent<NWPickupBedComponent, Content.Shared.Verbs.GetVerbsEvent<Content.Shared.Verbs.InteractionVerb>>(OnPickupBedVerbs);
         SubscribeLocalEvent<NWVehicleComponent, NWVehicleSetGearMessage>(OnSetGear);
         SubscribeLocalEvent<NWVehicleComponent, NWVehicleSetLightsMessage>(OnSetLights);
         SubscribeLocalEvent<NWVehicleComponent, NWVehicleTurretAimEvent>(OnMountedGunAim);
@@ -196,6 +197,8 @@ public sealed partial class NWVehicleSystem : EntitySystem
             ent.Comp.Gunner = occupant;
         if (HasComp<NWOpenVehicleComponent>(ent))
             SetJeepSeat(ent, occupant, seatIndex);
+        else if (HasComp<NWPickupBedComponent>(ent))
+            _transform.SetLocalPosition(occupant, new Vector2(seatIndex == 2 ? 0.30f : -0.30f, 0.62f));
         else
             HideOccupant(occupant);
 

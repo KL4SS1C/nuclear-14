@@ -1,0 +1,121 @@
+- type: entity
+  id: NWMedicalTrolley
+  suffix: NW
+  parent: [BaseStructureDynamic, StructureWheeled]
+  name: medical trolley
+  description: A wheeled medical trolley with a work surface.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/ms13_equipment.rsi
+    state: medicaltrolley
+    noRot: true
+  - type: Transform
+    anchored: false
+    noRot: true
+  - type: Physics
+    bodyType: Dynamic
+  - type: PlaceableSurface
+  - type: Pullable
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.35,-0.3,0.35,0.3"
+        density: 55
+        mask:
+        - TableMask
+        layer:
+        - TableLayer
+        - BulletImpassable
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Storage
+    grid:
+    - 0,0,6,3
+    maxItemSize: Huge
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+
+- type: entity
+  id: NWOxygenStand
+  suffix: NW
+  parent: BaseStructure
+  name: oxygen stand
+  description: A portable stand for a gas cylinder. Click with an empty hand to remove the cylinder.
+  components:
+  - type: Sprite
+    sprite: _NW/Structures/Furniture/ms13_equipment.rsi
+    noRot: true
+    layers:
+    - state: oxygenstand
+  - type: Appearance
+  - type: ItemMapper
+    sprite: _NW/Structures/Furniture/ms13_equipment.rsi
+    containerWhitelist: [tank_slot]
+    mapLayers:
+      oxygenstand_bottle:
+        whitelist:
+          components: [GasTank]
+      oxygenstand_maskoff:
+        minCount: 0
+        maxCount: 0
+        whitelist:
+          components: [GasTank]
+      oxygenstand_maskon:
+        whitelist:
+          components: [GasTank]
+  - type: ItemSlots
+    slots:
+      tank_slot:
+        name: nw-oxygen-tank-slot
+        ejectOnInteract: true
+        whitelist:
+          components:
+          - GasTank
+  - type: ContainerContainer
+    containers:
+      tank_slot: !type:ContainerSlot
+  - type: Transform
+    anchored: false
+    noRot: true
+  - type: Physics
+    bodyType: Dynamic
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.12,-0.45,0.12,0.45"
+        density: 50
+        mask:
+        - MachineMask
+        layer:
+        - LowImpassable
+  - type: InteractionOutline
+  - type: Pullable
+  - type: Anchorable
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 60
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
