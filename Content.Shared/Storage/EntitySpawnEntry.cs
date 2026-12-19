@@ -1,7 +1,7 @@
 ﻿using System.Linq;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared._NW.Compatibility.Robust298;
 
 namespace Content.Shared.Storage;
 

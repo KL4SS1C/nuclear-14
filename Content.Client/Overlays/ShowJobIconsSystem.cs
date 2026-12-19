@@ -4,6 +4,7 @@ using Content.Shared.Overlays;
 using Content.Shared.PDA;
 using Content.Shared.StatusIcon;
 using Content.Shared.StatusIcon.Components;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Overlays;

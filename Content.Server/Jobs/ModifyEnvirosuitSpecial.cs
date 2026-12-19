@@ -16,7 +16,7 @@ public sealed partial class ModifyEnvirosuitSpecial : JobSpecial
     [DataField(required: true)]
     public int Charges { get; private set; }
 
-    [ValidatePrototypeId<SpeciesPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<SpeciesPrototype>]
     private const string Species = "Plasmaman";
 
     private const string Slot = "jumpsuit";

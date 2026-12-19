@@ -5,6 +5,7 @@ using Content.Shared.Administration;
 using Content.Shared.Body.Components;
 using Content.Shared.Body.Part;
 using Robust.Shared.Console;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 

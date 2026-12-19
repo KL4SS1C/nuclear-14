@@ -9,7 +9,7 @@ using Robust.Shared.Serialization.Markdown.Value;
 using Robust.Shared.Serialization.TypeSerializers.Interfaces;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Generic;
 
-namespace Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary
+namespace Content.Shared._NW.Compatibility.Robust298.Dictionary
 {
     [Obsolete("Use ProtoId instead")]
     public sealed class PrototypeIdDictionarySerializer<TValue, TPrototype> :

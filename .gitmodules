@@ -1,4 +1,4 @@
 [submodule "RobustToolbox"]
 	path = RobustToolbox
 	url = https://github.com/KL4SS1C/RobustToolbox.git
-	branch = NW-298.0.1
+	branch = NW-298.0.2

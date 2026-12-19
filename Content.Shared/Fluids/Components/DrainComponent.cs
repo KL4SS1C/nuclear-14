@@ -17,7 +17,7 @@ public sealed partial class DrainComponent : Component
 {
     public const string SolutionName = "drainBuffer";
 
-    [ValidatePrototypeId<TagPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<TagPrototype>]
     public const string PlungerTag = "Plunger";
 
     [ViewVariables]

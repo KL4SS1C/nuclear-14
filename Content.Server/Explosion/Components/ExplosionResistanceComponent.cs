@@ -1,6 +1,6 @@
 using Content.Server.Explosion.EntitySystems;
 using Content.Shared.Explosion;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
+using Content.Shared._NW.Compatibility.Robust298.Dictionary;
 
 namespace Content.Server.Explosion.Components;
 

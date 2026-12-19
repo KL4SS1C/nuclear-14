@@ -1,5 +1,6 @@
 using System.Text;
 using Content.Shared.GameTicking;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Language.Systems;

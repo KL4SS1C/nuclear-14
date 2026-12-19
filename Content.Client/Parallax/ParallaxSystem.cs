@@ -4,6 +4,7 @@ using Content.Client.Parallax.Managers;
 using Content.Shared.Parallax;
 using Robust.Client.Graphics;
 using Robust.Shared.Map;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Parallax;

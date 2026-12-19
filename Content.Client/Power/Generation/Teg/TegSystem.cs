@@ -1,5 +1,6 @@
 ﻿using Content.Client.Examine;
 using Robust.Shared.Map;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Power.Generation.Teg;

@@ -9,7 +9,7 @@ public sealed class HarpyVisualsSystem : EntitySystem
     [Dependency] private readonly TagSystem _tagSystem = default!;
     [Dependency] private readonly SharedHumanoidAppearanceSystem _humanoidSystem = default!;
 
-    [ValidatePrototypeId<TagPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<TagPrototype>]
     private const string HarpyWingsTag = "HidesHarpyWings";
 
     public override void Initialize()

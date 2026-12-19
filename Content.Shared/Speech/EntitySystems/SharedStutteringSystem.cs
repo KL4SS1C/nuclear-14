@@ -4,7 +4,7 @@ namespace Content.Shared.Speech.EntitySystems;
 
 public abstract class SharedStutteringSystem : EntitySystem
 {
-    [ValidatePrototypeId<StatusEffectPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<StatusEffectPrototype>]
     public const string StutterKey = "Stutter";
 
     [Dependency] private readonly StatusEffectsSystem _statusEffectsSystem = default!;

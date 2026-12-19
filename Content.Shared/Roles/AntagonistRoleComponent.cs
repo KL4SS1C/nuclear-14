@@ -1,5 +1,5 @@
 using JetBrains.Annotations;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared._NW.Compatibility.Robust298;
 
 namespace Content.Shared.Roles;
 

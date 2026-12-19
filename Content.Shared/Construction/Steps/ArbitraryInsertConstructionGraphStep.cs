@@ -2,7 +2,7 @@
 using Content.Shared.Tag; // Corvax-Change
 using Robust.Shared.Prototypes; // Corvax-Change
 using Robust.Shared.Utility;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype; // Corvax-Change
+using Content.Shared._NW.Compatibility.Robust298; // Corvax-Change
 
 namespace Content.Shared.Construction.Steps
 {

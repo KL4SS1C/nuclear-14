@@ -1,7 +1,7 @@
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.EntityEffects;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Set;
+using Content.Shared._NW.Compatibility.Robust298.Dictionary;
+using Content.Shared._NW.Compatibility.Robust298.Set;
 
 namespace Content.Shared.Chemistry.Reaction;
 

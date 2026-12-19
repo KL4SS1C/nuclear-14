@@ -1,7 +1,7 @@
 using Content.Shared.StoreDiscount;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Set;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
+using Content.Shared._NW.Compatibility.Robust298.Set;
+using Content.Shared._NW.Compatibility.Robust298.Dictionary;
 using Content.Shared.FixedPoint;
 
 namespace Content.Shared.Store;

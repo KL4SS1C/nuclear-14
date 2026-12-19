@@ -16,7 +16,7 @@ public sealed class SlurredSystem : SharedSlurredSystem
 
 
 
-    [ValidatePrototypeId<StatusEffectPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<StatusEffectPrototype>]
     private const string SlurKey = "SlurredSpeech";
 
     public override void Initialize()

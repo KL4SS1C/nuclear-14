@@ -2,8 +2,8 @@ using Content.Server._Goobstation.StationRadio.Systems;
 using Content.Server.Radio.EntitySystems;
 using Content.Shared.Chat;
 using Content.Shared.Radio;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List;
+using Content.Shared._NW.Compatibility.Robust298;
+using Content.Shared._NW.Compatibility.Robust298.List;
 
 namespace Content.Server.Radio.Components;
 

@@ -1,7 +1,7 @@
 using System;
 using Robust.Shared.Prototypes;
 
-namespace Robust.Shared.Serialization.Manager.Attributes;
+namespace Content.Shared._NW.Compatibility.Robust298;
 
 /// <summary>
 ///     This attribute should be used on static string or string collection fields to validate that they correspond to

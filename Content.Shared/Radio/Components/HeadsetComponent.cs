@@ -1,6 +1,6 @@
 using Content.Shared.Inventory;
 using Content.Shared.Radio;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Set;
+using Content.Shared._NW.Compatibility.Robust298.Set;
 
 namespace Content.Shared.Radio.Components;
 

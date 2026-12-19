@@ -3,7 +3,7 @@ using Content.Shared.Examine;
 using Content.Shared.Stacks;
 using Robust.Shared.Localization;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared._NW.Compatibility.Robust298;
 
 namespace Content.Shared.Construction.Steps
 {

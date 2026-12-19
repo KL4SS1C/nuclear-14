@@ -1,5 +1,6 @@
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Interactable.Components

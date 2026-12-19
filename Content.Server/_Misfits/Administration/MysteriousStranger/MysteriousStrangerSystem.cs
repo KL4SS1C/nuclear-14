@@ -12,6 +12,7 @@ using Content.Shared.Mind;
 using Content.Shared.Verbs;
 using Robust.Server.GameObjects;
 using Robust.Shared.Player;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Server._Misfits.Administration.MysteriousStranger;

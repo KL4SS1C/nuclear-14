@@ -7,7 +7,7 @@ using Content.Shared._NC.CameraFollow.EntitySystems;
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared._NW.Compatibility.Robust298;
 
 namespace Content.Shared._NC.CameraFollow.Components;
 /// <summary>

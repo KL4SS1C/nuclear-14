@@ -2,7 +2,7 @@
 // I will do that at some point, for now I just want the funny surgery to work lol.
 using Robust.Shared.GameStates;
 using Content.Shared.Humanoid.Markings;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared._NW.Compatibility.Robust298;
 
 namespace Content.Shared._Shitmed.Body.Organ;
 

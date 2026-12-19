@@ -1,6 +1,6 @@
 using Content.Shared.DeviceNetwork;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List;
+using Content.Shared._NW.Compatibility.Robust298;
+using Content.Shared._NW.Compatibility.Robust298.List;
 
 namespace Content.Server.SurveillanceCamera;
 

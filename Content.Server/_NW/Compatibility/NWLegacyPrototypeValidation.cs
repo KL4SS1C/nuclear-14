@@ -1,5 +1,5 @@
 using System.Reflection;
-using Robust.Shared.Serialization.Manager.Attributes;
+using Content.Shared._NW.Compatibility.Robust298;
 
 namespace Content.Server._NW.Compatibility;
 

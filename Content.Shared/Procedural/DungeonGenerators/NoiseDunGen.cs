@@ -1,8 +1,8 @@
 using Content.Shared.Maps;
 using Robust.Shared.Noise;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List;
+using Content.Shared._NW.Compatibility.Robust298;
+using Content.Shared._NW.Compatibility.Robust298.List;
 
 namespace Content.Shared.Procedural.DungeonGenerators;
 

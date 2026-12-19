@@ -22,6 +22,7 @@ using Robust.Shared.Configuration;
 using Robust.Shared.GameObjects.Components.Localization;
 using Robust.Shared.Network;
 using Robust.Shared.Player;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 using Content.Shared.Shadowkin;
 using Robust.Shared.Serialization.Manager;

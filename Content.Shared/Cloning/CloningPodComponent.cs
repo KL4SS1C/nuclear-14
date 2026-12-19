@@ -4,6 +4,7 @@ using Content.Shared.Materials;
 using Content.Shared.Random;
 using Robust.Shared.Audio;
 using Robust.Shared.Containers;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 

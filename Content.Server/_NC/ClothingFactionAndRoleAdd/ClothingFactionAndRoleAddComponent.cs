@@ -1,6 +1,6 @@
 using Content.Shared.Roles;
 using Content.Shared.NPC.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared._NW.Compatibility.Robust298;
 
 
 namespace Content.Server._NC.ClothingFactionAndRoleAdd

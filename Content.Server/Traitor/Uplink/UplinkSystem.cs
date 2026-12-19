@@ -8,6 +8,7 @@ using Content.Shared.Inventory;
 using Content.Shared.PDA;
 using Content.Shared.Store;
 using Content.Shared.Store.Components;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Server.Traitor.Uplink;

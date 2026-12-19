@@ -3,8 +3,8 @@ using Content.Shared.Tag;
 using Content.Shared.Tools;
 using Robust.Shared.Containers;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
+using Content.Shared._NW.Compatibility.Robust298;
+using Content.Shared._NW.Compatibility.Robust298.Dictionary;
 
 namespace Content.Server.Mech.Components;
 

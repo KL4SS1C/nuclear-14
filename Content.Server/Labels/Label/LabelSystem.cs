@@ -24,7 +24,7 @@ namespace Content.Server.Labels
         [Dependency] private readonly TagSystem _tagSystem = default!;
 
         public const string ContainerName = "paper_label";
-        [ValidatePrototypeId<TagPrototype>]
+        [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<TagPrototype>]
         private const string PreventTag = "PreventLabel";
 
         public override void Initialize()

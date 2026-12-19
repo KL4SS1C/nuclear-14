@@ -6,7 +6,7 @@ using Robust.Shared.Serialization.Markdown.Value;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Generic;
 using Robust.Shared.Serialization.TypeSerializers.Interfaces;
 
-namespace Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype
+namespace Content.Shared._NW.Compatibility.Robust298
 {
     public sealed partial class AbstractPrototypeIdSerializer<TPrototype> : PrototypeIdSerializer<TPrototype>
         where TPrototype : class, IPrototype, IInheritingPrototype

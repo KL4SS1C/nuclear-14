@@ -59,7 +59,7 @@ public sealed partial class BorgSystem : SharedBorgSystem
     [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
 
 
-    [ValidatePrototypeId<JobPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<JobPrototype>]
     public const string BorgJobId = "Borg";
 
     /// <inheritdoc/>

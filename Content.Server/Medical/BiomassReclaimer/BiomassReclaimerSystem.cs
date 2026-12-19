@@ -53,7 +53,7 @@ namespace Content.Server.Medical.BiomassReclaimer
         [Dependency] private readonly SharedMindSystem _minds = default!;
         [Dependency] private readonly SharedSpecialSystem _special = default!;
 
-        [ValidatePrototypeId<MaterialPrototype>]
+        [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<MaterialPrototype>]
         public const string BiomassPrototype = "Biomass";
 
         public override void Update(float frameTime)

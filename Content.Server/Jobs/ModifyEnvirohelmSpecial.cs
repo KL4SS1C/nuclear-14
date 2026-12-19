@@ -5,6 +5,7 @@ using Content.Shared.Inventory;
 using Content.Shared.Roles;
 using Content.Shared.Tag;
 using JetBrains.Annotations;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Server.Jobs;
