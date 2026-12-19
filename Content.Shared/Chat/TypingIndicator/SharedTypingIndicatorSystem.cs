@@ -10,7 +10,7 @@ public abstract class SharedTypingIndicatorSystem : EntitySystem
     /// <summary>
     ///     Default ID of <see cref="TypingIndicatorPrototype"/>
     /// </summary>
-    [ValidatePrototypeId<TypingIndicatorPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<TypingIndicatorPrototype>]
     public const string InitialIndicatorId = "default";
 
     public override void Initialize()

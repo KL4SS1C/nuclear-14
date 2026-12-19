@@ -8,6 +8,7 @@ using Robust.Client.UserInterface.Controllers;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Mapping;

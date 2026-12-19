@@ -9,6 +9,7 @@ using Content.Shared.Mind.Components;
 using Content.Shared.Roles;
 using Content.Shared.Verbs;
 using Robust.Shared.Player;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 

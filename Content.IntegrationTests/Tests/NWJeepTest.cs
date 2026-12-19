@@ -29,20 +29,20 @@ public sealed class NWJeepTest
             var vehicle = em.GetComponent<NWVehicleComponent>(hull);
             Assert.That(vehicle.IgnitionLockCode,Is.Not.Null);
             var hand = new InteractHandEvent(driver,hull);
-            em.EventBus.RaiseLocalEvent(hull,ref hand);
+            em.EventBus.RaiseLocalEvent(hull, hand);
             Assert.That(hand.Handled,Is.True);
             rear = em.SpawnEntity("MobHuman",new EntityCoordinates(outside.Grid,0,1.42f));
             for (var pass=0; pass<2; pass++)
             {
                 var gate = new InteractHandEvent(rear,hull);
-                em.EventBus.RaiseLocalEvent(hull,ref gate);
+                em.EventBus.RaiseLocalEvent(hull, gate);
                 Assert.That(gate.Handled,Is.True);
             }
             Assert.That(em.GetComponent<NWOpenVehicleComponent>(hull).Doors & 4,Is.EqualTo(4));
             var left = new NWVehicleSelectSeatMessage(0) { Actor = driver };
             var right = new NWVehicleSelectSeatMessage(1) { Actor = rider };
-            em.EventBus.RaiseLocalEvent(hull,ref left);
-            em.EventBus.RaiseLocalEvent(hull,ref right);
+            em.EventBus.RaiseLocalEvent(hull, left);
+            em.EventBus.RaiseLocalEvent(hull, right);
         });
         await pair.RunTicksSync(360);
         await server.WaitPost(() =>
@@ -55,7 +55,7 @@ public sealed class NWJeepTest
             Assert.That(em.System<Content.Shared.Weapons.Ranged.Systems.SharedGunSystem>().TryGetGun(rear,out var mount,out _),Is.True);
             Assert.That(mount,Is.EqualTo(hull));
             var start = new NWVehicleStartActionEvent { Performer = driver };
-            em.EventBus.RaiseLocalEvent(hull,ref start);
+            em.EventBus.RaiseLocalEvent(hull, start);
             Assert.That(vehicle.State,Is.EqualTo(NWVehicleState.Starting));
         });
         await pair.RunTicksSync(215);

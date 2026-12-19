@@ -3,7 +3,7 @@ using Content.Server.Worldgen.Systems.Debris;
 using Content.Server.Worldgen.Tools;
 using Content.Shared.Maps;
 using Content.Shared.Storage;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
+using Content.Shared._NW.Compatibility.Robust298.Dictionary;
 
 namespace Content.Server.Worldgen.Components.Debris;
 

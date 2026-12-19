@@ -4,10 +4,10 @@ namespace Content.Shared.Humanoid
 {
     public static class HairStyles
     {
-        [ValidatePrototypeId<MarkingPrototype>]
+        [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<MarkingPrototype>]
         public const string DefaultHairStyle = "HairBald";
 
-        [ValidatePrototypeId<MarkingPrototype>]
+        [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<MarkingPrototype>]
         public const string DefaultFacialHairStyle = "FacialHairShaved";
 
         public static readonly IReadOnlyList<Color> RealisticHairColors = new List<Color>

@@ -1,4 +1,5 @@
 using Robust.Shared.Audio;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Announcements.Prototypes;

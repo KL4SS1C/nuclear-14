@@ -3,7 +3,7 @@ using Content.Shared.Damage.Prototypes;
 using Content.Shared.FixedPoint;
 using JetBrains.Annotations;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
+using Content.Shared._NW.Compatibility.Robust298.Dictionary;
 using Robust.Shared.Utility;
 using Robust.Shared.Serialization;
 

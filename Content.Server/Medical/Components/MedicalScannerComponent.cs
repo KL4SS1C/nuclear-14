@@ -1,7 +1,7 @@
 using Content.Shared.Construction.Prototypes;
 using Content.Shared.MedicalScanner;
 using Robust.Shared.Containers;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared._NW.Compatibility.Robust298;
 
 namespace Content.Server.Medical.Components
 {

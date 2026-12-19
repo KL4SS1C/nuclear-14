@@ -47,7 +47,7 @@ public abstract partial class SharedDoorSystem : EntitySystem
     [Dependency] private readonly SharedPowerReceiverSystem _powerReceiver = default!;
 
 
-    [ValidatePrototypeId<TagPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<TagPrototype>]
     public const string DoorBumpTag = "DoorBumpOpener";
 
     /// <summary>

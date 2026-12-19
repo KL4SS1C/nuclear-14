@@ -1,7 +1,7 @@
 using Content.Server.Radio.EntitySystems;
 using Content.Shared.Chat;
 using Content.Shared.Radio;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Set;
+using Content.Shared._NW.Compatibility.Robust298.Set;
 
 namespace Content.Server.Radio.Components;
 

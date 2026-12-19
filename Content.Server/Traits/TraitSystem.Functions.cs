@@ -4,7 +4,7 @@ using JetBrains.Annotations;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Manager;
 using Content.Shared.Implants;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Set;
+using Content.Shared._NW.Compatibility.Robust298.Set;
 using Content.Shared.Actions;
 using Content.Server.Abilities.Psionics;
 using Content.Shared.Psionics;

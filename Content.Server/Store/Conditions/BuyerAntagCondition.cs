@@ -1,7 +1,7 @@
 using Content.Shared.Mind;
 using Content.Shared.Roles;
 using Content.Shared.Store;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Set;
+using Content.Shared._NW.Compatibility.Robust298.Set;
 
 namespace Content.Server.Store.Conditions;
 

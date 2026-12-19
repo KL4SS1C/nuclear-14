@@ -2,7 +2,7 @@ using Content.Shared.Access;
 using Content.Shared.Maps;
 using Content.Shared.Whitelist;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List;
+using Content.Shared._NW.Compatibility.Robust298.List;
 
 namespace Content.Shared.Random;
 

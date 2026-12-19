@@ -36,6 +36,7 @@ using Robust.Shared.Containers;
 using Robust.Shared.Player;
 using System.Linq;
 using Content.Server.Administration.Logs;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 using Content.Shared.Stacks;

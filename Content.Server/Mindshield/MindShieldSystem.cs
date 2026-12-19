@@ -22,7 +22,7 @@ public sealed class MindShieldSystem : EntitySystem
     [Dependency] private readonly TagSystem _tag = default!;
     [Dependency] private readonly PopupSystem _popupSystem = default!;
 
-    [ValidatePrototypeId<TagPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<TagPrototype>]
     public const string MindShieldTag = "MindShield";
 
     public override void Initialize()

@@ -13,7 +13,7 @@ using Robust.Shared.Serialization.Markdown.Value;
 using Robust.Shared.Serialization.TypeSerializers.Interfaces;
 using Robust.Shared.Utility;
 
-namespace Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype
+namespace Content.Shared._NW.Compatibility.Robust298
 {
     [Obsolete("Use a hashset of ProtoId instead")]
     [TypeSerializer]

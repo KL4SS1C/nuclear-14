@@ -14,7 +14,7 @@ namespace Content.Server.Electrocution
         public string Description => Loc.GetString("electrocute-command-description");
         public string Help => $"{Command} <uid> <seconds> <damage>";
 
-        [ValidatePrototypeId<StatusEffectPrototype>]
+        [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<StatusEffectPrototype>]
         public const string ElectrocutionStatusEffect = "Electrocution";
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)

@@ -1,6 +1,6 @@
 using Robust.Shared.GameStates;
 using Content.Shared.Humanoid;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Whistle;

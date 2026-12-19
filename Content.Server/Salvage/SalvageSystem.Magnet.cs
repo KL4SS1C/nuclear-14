@@ -14,7 +14,7 @@ namespace Content.Server.Salvage;
 
 public sealed partial class SalvageSystem
 {
-    [ValidatePrototypeId<RadioChannelPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<RadioChannelPrototype>]
     private const string MagnetChannel = "Supply";
 
     private EntityQuery<SalvageMobRestrictionsComponent> _salvMobQuery;

@@ -2,7 +2,7 @@ using Content.Shared.Decals;
 using Content.Shared.Maps;
 using Robust.Shared.Noise;
 using Robust.Shared.Serialization;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List;
+using Content.Shared._NW.Compatibility.Robust298.List;
 
 namespace Content.Shared.Parallax.Biomes.Layers;
 

@@ -1,6 +1,6 @@
 using Content.Server.Objectives.Systems;
 using Content.Shared.Roles;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List;
+using Content.Shared._NW.Compatibility.Robust298.List;
 
 /// <summary>
 /// Requires that the player not have a certain job to have this objective.

@@ -17,6 +17,7 @@ using Content.Shared.IdentityManagement;
 using Content.Shared.Movement.Events;
 using Content.Shared.Resist;
 using Robust.Shared.Containers;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Server.Resist;

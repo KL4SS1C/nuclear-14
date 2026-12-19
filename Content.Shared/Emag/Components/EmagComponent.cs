@@ -1,7 +1,7 @@
 using Content.Shared.Emag.Systems;
 using Content.Shared.Tag;
 using Robust.Shared.GameStates;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Serialization;
 
 namespace Content.Shared.Emag.Components;

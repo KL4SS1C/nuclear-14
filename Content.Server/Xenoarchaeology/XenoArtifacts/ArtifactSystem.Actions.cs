@@ -1,6 +1,7 @@
 ﻿using Content.Server.Actions;
 using Content.Server.Popups;
 using Content.Shared.Xenoarchaeology.XenoArtifacts;
+using Content.Shared._NW.Compatibility.Robust298;
 using Robust.Shared.Prototypes;
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts;

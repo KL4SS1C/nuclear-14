@@ -9,7 +9,7 @@ using Robust.Shared.Serialization.Markdown.Value;
 using Robust.Shared.Serialization.TypeSerializers.Interfaces;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Generic;
 
-namespace Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List
+namespace Content.Shared._NW.Compatibility.Robust298.List
 {
     [Obsolete("Use ProtoId instead")]
     public sealed partial class PrototypeIdListSerializer<T> : ITypeValidator<List<string>, SequenceDataNode> where T : class, IPrototype

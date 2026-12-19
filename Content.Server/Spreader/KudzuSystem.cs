@@ -14,7 +14,7 @@ public sealed class KudzuSystem : EntitySystem
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly DamageableSystem _damageable = default!;
 
-    [ValidatePrototypeId<EdgeSpreaderPrototype>]
+    [Content.Shared._NW.Compatibility.Robust298.ValidatePrototypeId<EdgeSpreaderPrototype>]
     private const string KudzuGroup = "Kudzu";
 
     /// <inheritdoc/>
