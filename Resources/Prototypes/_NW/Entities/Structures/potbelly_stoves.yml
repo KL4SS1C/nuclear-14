@@ -1,0 +1,127 @@
+# Adapted from Sirius Fallout, Decoration/bonfire.yml. See NW_Stoves/CREDITS.txt.
+- type: entity
+  abstract: true
+  parent: BaseStructure
+  id: NWBasePotbellyStove
+  name: potbelly stove
+  description: A wood-burning stove. Add fuel and use a lit match or lighter to start a fire.
+  components:
+  - type: InteractionOutline
+  - type: Appearance
+  - type: Campfire
+    fuelRequired: true
+    maxFuel: 15
+    fuelPerWood: 1
+    burnDuration: 60
+  - type: PointLight
+    enabled: false
+    radius: 5
+    energy: 3
+    color: "#FFC90C"
+  - type: AmbientSound
+    enabled: false
+    volume: -5
+    range: 5
+    sound:
+      path: /Audio/Ambience/Objects/fireplace.ogg
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+      - trigger:
+          !type:DamageTrigger
+          damage: 80
+        behaviors:
+        - !type:DoActsBehavior
+          acts: [ "Destruction" ]
+  - type: BonfireHeater
+  - type: SolutionHeater
+    heatPerSecond: 160
+    requireHot: true
+  - type: ItemPlacer
+    maxEntities: 4
+    whitelist:
+      components:
+      - FitsInDispenser
+      - Temperature
+  - type: PlaceableSurface
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.2,-0.2,0.2,0.2"
+        mask:
+        - TabletopMachineMask
+        layer:
+        - Impassable
+        - MidImpassable
+        - LowImpassable
+        hard: true
+  - type: StepTrigger
+    requiredTriggeredSpeed: 0
+    intersectRatio: 0.2
+  - type: TileEntityEffect
+    effects:
+    - !type:FlammableReaction
+      multiplier: 1.5
+      multiplierOnExisting: 0.5
+    - !type:Ignite
+  - type: UserInterface
+    interfaces:
+      enum.SmokeSignalUiKey.Key:
+        type: SmokeSignalBoundUserInterface
+  - type: SmokeSignal
+    cooldown: 300
+    maxMessageLength: 128
+    targetDepartment: Tribe
+  - type: GenericVisualizer
+    visuals:
+      enum.CampfireVisuals.Lit:
+        fireOverlay:
+          True: { visible: true }
+          False: { visible: false }
+
+- type: entity
+  parent: NWBasePotbellyStove
+  id: NWPotbellyStove
+  suffix: NW, square
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: _NW/Structures/Furniture/potbelly_stoves.rsi
+    layers:
+    - state: potbelly
+    - state: potbelly_fire3
+      map: ["fireOverlay"]
+      visible: false
+      shader: unshaded
+
+- type: entity
+  parent: NWBasePotbellyStove
+  id: NWPotbellyStove2
+  suffix: NW, round
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: _NW/Structures/Furniture/potbelly_stoves.rsi
+    layers:
+    - state: potbelly2
+    - state: potbelly_fire3
+      map: ["fireOverlay"]
+      visible: false
+      shader: unshaded
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.35,-0.35,0.35,0.35"
+        mask:
+        - TabletopMachineMask
+        layer:
+        - Impassable
+        - MidImpassable
+        - LowImpassable
+        hard: true
