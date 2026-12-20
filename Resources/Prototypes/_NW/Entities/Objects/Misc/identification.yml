@@ -1,0 +1,16 @@
+- type: entity
+  parent: N14IDPassportBlank
+  id: NWIDEnclaveRemnant
+  name: holotag
+  description: An ID holotag worn by the Enclave troopers.
+  suffix: Remnant
+  components:
+  - type: Sprite
+    sprite: _NW/Objects/Misc/identification.rsi
+    state: enclave_remnant
+  - type: IdCard
+    nameLocId: n14-id-holotag-name
+    fullNameLocId: n14-id-holotag-full-name
+  - type: Tag
+    tags:
+    - IdCardEnclaveRemnant

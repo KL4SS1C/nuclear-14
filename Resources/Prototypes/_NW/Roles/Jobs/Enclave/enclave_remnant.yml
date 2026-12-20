@@ -39,7 +39,7 @@
     shoes: N14ClothingBootsLeather
     belt: NWClothingBeltEnclaveWebbing
     ears: N14ClothingHeadsetEnclave
-    id: N14IDEnclaveTrooper
+    id: NWIDEnclaveRemnant
   satchel: N14ClothingBackpackSatchelMilitaryFilled
   duffelbag: N14ClothingBackpackDuffelMilitaryFilled
   storage:
