@@ -11,10 +11,3 @@
   name: raw iguana bits
   suffix: NW, raw
   description: Chunks of raw iguana meat threaded onto a skewer. Cook before eating.
-
-- type: entity
-  id: NWWeaponSMG9mmInfiltrator
-  parent: N14WeaponSMG9mminfiltrator
-  name: Infiltrator
-  suffix: NW, 9mm
-  description: A pre-War 9mm submachine gun with an integral suppressor.
