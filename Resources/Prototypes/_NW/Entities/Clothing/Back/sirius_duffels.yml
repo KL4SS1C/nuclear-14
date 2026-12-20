@@ -1,0 +1,59 @@
+- type: entity
+  id: NWBoSDuffel
+  parent: N14ClothingBackpackDuffel
+  name: Brotherhood duffel bag
+  suffix: NW, BoS
+  description: A charcoal duffel bag for Brotherhood field gear.
+  components:
+  - type: Sprite
+    sprite: _NW/Clothing/Back/Duffels/bos.rsi
+    state: icon
+  - type: Item
+    sprite: _NW/Clothing/Back/Duffels/bos.rsi
+  - type: Clothing
+    sprite: _NW/Clothing/Back/Duffels/bos.rsi
+
+- type: entity
+  id: NWNCRDuffel
+  parent: N14ClothingBackpackDuffel
+  name: NCR duffel bag
+  suffix: NW, NCR
+  description: A brown canvas duffel bag issued to NCR troops.
+  components:
+  - type: Sprite
+    sprite: _NW/Clothing/Back/Duffels/ncr.rsi
+    state: icon
+  - type: Item
+    sprite: _NW/Clothing/Back/Duffels/ncr.rsi
+  - type: Clothing
+    sprite: _NW/Clothing/Back/Duffels/ncr.rsi
+
+- type: entity
+  id: NWEngineeringDuffel
+  parent: N14ClothingBackpackDuffel
+  name: engineering duffel bag
+  suffix: NW, Engineering
+  description: A light blue duffel bag for tools and spare parts.
+  components:
+  - type: Sprite
+    sprite: _NW/Clothing/Back/Duffels/engi.rsi
+    state: icon
+  - type: Item
+    sprite: _NW/Clothing/Back/Duffels/engi.rsi
+  - type: Clothing
+    sprite: _NW/Clothing/Back/Duffels/engi.rsi
+
+- type: entity
+  id: NWMedicalDuffel
+  parent: N14ClothingBackpackDuffel
+  name: medical duffel bag
+  suffix: NW, Medical
+  description: A red duffel bag for medical supplies.
+  components:
+  - type: Sprite
+    sprite: _NW/Clothing/Back/Duffels/med.rsi
+    state: icon
+  - type: Item
+    sprite: _NW/Clothing/Back/Duffels/med.rsi
+  - type: Clothing
+    sprite: _NW/Clothing/Back/Duffels/med.rsi

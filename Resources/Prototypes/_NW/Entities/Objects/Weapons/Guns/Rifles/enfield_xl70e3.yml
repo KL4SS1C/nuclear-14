@@ -1,0 +1,45 @@
+- type: entity
+  id: NWEnfieldXL70E3
+  parent: N14WeaponRifle556EM2
+  name: Enfield XL70E3
+  suffix: NW, 5.56mm
+  description: A bullpup rifle fed by long 5.56mm magazines.
+  components:
+  - type: Sprite
+    sprite: _NW/Objects/Weapons/Guns/Rifles/enfieldxl70e3.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-0
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Item
+    sprite: _NW/Objects/Weapons/Guns/Rifles/enfieldxl70e3.rsi
+  - type: Clothing
+    sprite: _NW/Objects/Weapons/Guns/Rifles/enfieldxl70e3.rsi
+  - type: Gun
+    minAngle: 24
+    maxAngle: 42
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 5.5
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    - SemiAuto
+  - type: GunDamageBonus
+    bonusDamage:
+      types:
+        Piercing: 3
+
+- type: entity
+  id: NWEnfieldXL70E3NoStock
+  parent: NWEnfieldXL70E3
+  name: Enfield XL70E3 (no stock)
+  suffix: NW, 5.56mm
+  description: An XL70E3 without its stock. It takes longer to steady between shots.
+  components:
+  - type: Gun
+    minAngle: 32
+    maxAngle: 52
+    angleIncrease: 5
+    angleDecay: 12
