@@ -1,0 +1,103 @@
+- type: entity
+  name: scrap katana
+  parent: N14Machete
+  id: NWScrapKatana
+  suffix: NW, scrap
+  description: A katana fashioned from scrap metal.
+  components:
+  - type: Construction
+    graph: NWScrapKatanaGraph
+    node: scrapkatana
+  - type: Clothing
+    sprite: _NW/Sirius/scrap_katana.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Sprite
+    sprite: _NW/Sirius/scrap_katana.rsi
+    state: icon
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 35
+        Piercing: 10
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 34
+        Piercing: 6
+    soundHit:
+        path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _NW/Sirius/scrap_katana.rsi
+  - type: StaticPrice
+    price: 30
+
+- type: entity
+  parent: BaseHealingItem
+  id: NWSnakebiteTourniquet
+  suffix: NW
+  name: snakebite tourniquet
+  description: A treated binding packed with ground buffalo gourd for venomous bites and severe bleeding.
+  components:
+  - type: Sprite
+    sprite: _Nuclear14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: tourniquet
+  - type: Healing
+    damageContainers:
+    - Biological
+    damage:
+      types:
+        Poison: -10
+      groups:
+        Brute: 2.5
+    bloodlossModifier: -10
+    delay: 1.5
+    healingBeginSound:
+      path: "/Audio/Items/Medical/brutepack_begin.ogg"
+    healingEndSound:
+      path: "/Audio/Items/Medical/brutepack_end.ogg"
+  - type: Stack
+    stackType: NWSnakebiteTourniquet
+    count: 1
+
+- type: stack
+  id: NWSnakebiteTourniquet
+  name: snakebite tourniquet
+  icon:
+    sprite: _Nuclear14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: tourniquet
+  spawn: NWSnakebiteTourniquet
+  maxCount: 5
+  itemSize: 1
+
+- type: constructionGraph
+  id: NWScrapKatanaGraph
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: scrapkatana
+      steps:
+      - material: N14Scrap
+        amount: 5
+      - material: Steel
+        amount: 8
+        doAfter: 8
+  - node: scrapkatana
+    entity: NWScrapKatana
+
+- type: construction
+  name: scrap katana
+  id: NWScrapKatanaCraft
+  graph: NWScrapKatanaGraph
+  startNode: start
+  targetNode: scrapkatana
+  category: construction-category-weapons
+  description: A katana fashioned from scrap metal.
+  hide: false
+  icon:
+    sprite: _NW/Sirius/scrap_katana.rsi
+    state: icon
+  objectType: Item

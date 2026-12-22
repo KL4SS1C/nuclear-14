@@ -1,0 +1,9 @@
+- files: ["noosed.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from SS13 Roguetown"
+  source: "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/main/sound/foley/noosed.ogg"
+
+- files: ["noose_idle.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from SS13 Roguetown"
+  source: "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/main/sound/foley/noosed_idle.ogg"

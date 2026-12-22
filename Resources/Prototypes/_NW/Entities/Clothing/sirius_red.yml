@@ -1,0 +1,38 @@
+- type: entity
+  parent: MisfitsClothingHeadRedBandana
+  id: NWClothingHeadRedBandana
+  name: red bandana
+  suffix: NW, head
+  components:
+  - type: Sprite
+    sprite: _NW/Sirius/bandana.rsi
+  - type: Clothing
+    sprite: _NW/Sirius/bandana.rsi
+
+- type: entity
+  parent: N14ClothingMaskRedMask
+  id: NWClothingMaskRedBandana
+  name: red bandana
+  suffix: NW, mask
+  components:
+  - type: Sprite
+    sprite: _NW/Sirius/red_mask.rsi
+  - type: Clothing
+    sprite: _NW/Sirius/red_mask.rsi
+  - type: Item
+    sprite: _NW/Sirius/red_mask.rsi
+
+- type: entity
+  parent: ClothingNeckRedScarf
+  id: NWClothingNeckRedScarf
+  name: red scarf
+  suffix: NW, neck
+  components:
+  - type: Sprite
+    sprite: _NW/Sirius/red_scarf.rsi
+  - type: Clothing
+    sprite: _NW/Sirius/red_scarf.rsi
+  - type: Item
+    sprite: _NW/Sirius/red_scarf.rsi
+  - type: ToggleableClothing
+    clothingPrototype: NWClothingMaskRedBandana

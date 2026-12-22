@@ -1,0 +1,29 @@
+- type: entity
+  parent: N14FloraTreeBald
+  id: NWDeadTree1
+  name: dead tree
+  suffix: NW, 1
+
+- type: entity
+  parent: N14FloraTreeDead1
+  id: NWDeadTree2
+  name: dead tree
+  suffix: NW, 2
+
+- type: entity
+  parent: N14FloraTreeDead2
+  id: NWDeadTree3
+  name: dead tree
+  suffix: NW, 3
+
+- type: entity
+  parent: ForgeDeadTree1
+  id: NWDeadTree4
+  name: dead tree
+  suffix: NW, 4
+
+- type: entity
+  parent: ForgeDeadTree2
+  id: NWDeadTree5
+  name: dead tree
+  suffix: NW, 5

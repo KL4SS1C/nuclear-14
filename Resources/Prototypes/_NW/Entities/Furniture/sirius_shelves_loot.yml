@@ -1,0 +1,654 @@
+# Additional NW shelf variants. Original shelves stay empty.
+# MisfitsShelfMetalMilitaryRations
+- type: entity
+  id: NWShelfMetalCasesFilledMilitaryRations
+  parent: NWShelfMetalCases
+  suffix: NW, cases, Filled, Military Rations
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14FoodTinC1
+      amount: 4
+    - id: N14FoodTinC2
+      amount: 4
+    - id: N14FoodTinC3
+      amount: 4
+    - id: N14FoodTinK
+      amount: 4
+    - id: N14FoodTinKCracker
+      amount: 4
+    - id: DrinkMREFlask
+      amount: 5
+    - id: DrinkFlaskOld
+      amount: 5
+
+# MisfitsShelfMetalCookSuppliesRandom
+- type: entity
+  id: NWShelfMetalFilled1FilledCookSuppliesRandom
+  parent: NWShelfMetalFilled1
+  suffix: NW, filled1, Filled, Cook Supplies, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14FoodCondimentBottleVinegar
+      prob: 0.5
+    - id: N14FoodCondimentBottleEnzyme
+      prob: 0.5
+    - id: N14ReagentContainerOliveoil
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+
+# MisfitsShelfMetalCookWare
+- type: entity
+  id: NWShelfMetalFilled2FilledCookWare
+  parent: NWShelfMetalFilled2
+  suffix: NW, filled2, Filled, Cook Ware
+  components:
+  - type: StorageFill
+    contents:
+    - id: BoxBeaker
+    - id: FoodBowlBig
+      amount: 3
+    - id: FoodPlate
+      amount: 3
+    - id: FoodPlateSmall
+      amount: 3
+    - id: N14RollingPin
+    - id: KitchenKnife
+    - id: FoodPlateTin
+      amount: 2
+    - id: FoodKebabSkewer
+      amount: 2
+
+# MisfitsShelfMetalIngotsRandom
+- type: entity
+  id: NWShelfMetalMetalFilledIngotsRandom
+  parent: NWShelfMetalMetal
+  suffix: NW, metal, Filled, Ingots, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14IngotAluminum5
+      prob: 0.4
+    - id: N14IngotCopper5
+      prob: 0.4
+    - id: N14IngotGold5
+      prob: 0.4
+    - id: N14IngotBrass5
+      prob: 0.4
+    - id: N14IngotLead5
+      prob: 0.4
+    - id: N14IngotIron5
+      prob: 0.4
+    - id: N14IngotSilver5
+      prob: 0.4
+
+# MisfitsShelfMetalMaterialsRandom
+- type: entity
+  id: NWShelfMetalAltCasesFilledMaterialsRandom
+  parent: NWShelfMetalAltCases
+  suffix: NW, cases, Filled, Materials, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14MaterialCircuitry10
+      prob: 0.4
+    - id: N14MaterialLeather10
+      prob: 0.4
+    - id: N14MaterialThread10
+      prob: 0.4
+    - id: MaterialCardboard10
+      prob: 0.4
+    - id: MaterialCloth15
+      prob: 0.4
+    - id: MaterialWoodPlank15
+      prob: 0.4
+    - id: SheetGlass15
+      prob: 0.4
+    - id: SheetPlastic15
+      prob: 0.4
+    - id: SheetSteel15
+      prob: 0.4
+
+# MisfitsShelfMetalCookSuppliesRandom
+- type: entity
+  id: NWShelfMetalAltBoxesFilledCookSuppliesRandom
+  parent: NWShelfMetalAltBoxes
+  suffix: NW, boxes, Filled, Cook Supplies, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14FoodCondimentBottleVinegar
+      prob: 0.5
+    - id: N14FoodCondimentBottleEnzyme
+      prob: 0.5
+    - id: N14ReagentContainerOliveoil
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+
+# MisfitsShelfMetalCookWare2
+- type: entity
+  id: NWShelfMetalAltMixedFilledCookWare2
+  parent: NWShelfMetalAltMixed
+  suffix: NW, mixed, Filled, Cook Ware 2
+  components:
+  - type: StorageFill
+    contents:
+    - id: FoodBowlBig
+      amount: 5
+    - id: FoodPlate
+      amount: 3
+    - id: FoodPlateSmall
+      amount: 3
+    - id: N14RollingPin
+    - id: KitchenKnife
+    - id: FoodPlateTin
+      amount: 3
+    - id: FoodKebabSkewer
+      amount: 4
+
+# MisfitsShelfMetalScrapRandom
+- type: entity
+  id: NWShelfMetalAltMetalFilledScrapRandom
+  parent: NWShelfMetalAltMetal
+  suffix: NW, metal, Filled, Scrap, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14Scrap10
+      prob: 0.4
+    - id: N14ScrapGold5
+      prob: 0.4
+    - id: N14ScrapBrass5
+      prob: 0.4
+    - id: N14ScrapCopper10
+      prob: 0.4
+    - id: N14ScrapLead5
+      prob: 0.4
+    - id: N14ScrapSteel10
+      prob: 0.4
+    - id: N14ScrapElectronic10
+      prob: 0.4
+
+# MisfitsShelfMetalMaterialsRandom
+- type: entity
+  id: NWShelfWood1FilledMaterialsRandom
+  parent: NWShelfWood1
+  suffix: NW, cases, Filled, Materials, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14MaterialCircuitry10
+      prob: 0.4
+    - id: N14MaterialLeather10
+      prob: 0.4
+    - id: N14MaterialThread10
+      prob: 0.4
+    - id: MaterialCardboard10
+      prob: 0.4
+    - id: MaterialCloth15
+      prob: 0.4
+    - id: MaterialWoodPlank15
+      prob: 0.4
+    - id: SheetGlass15
+      prob: 0.4
+    - id: SheetPlastic15
+      prob: 0.4
+    - id: SheetSteel15
+      prob: 0.4
+
+# MisfitsShelfMetalCookSuppliesRandom
+- type: entity
+  id: NWShelfWood1BoxesFilledCookSuppliesRandom
+  parent: NWShelfWood1Boxes
+  suffix: NW, boxes, Filled, Cook Supplies, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14FoodCondimentBottleVinegar
+      prob: 0.5
+    - id: N14FoodCondimentBottleEnzyme
+      prob: 0.5
+    - id: N14ReagentContainerOliveoil
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+
+# MisfitsShelfMetalMaterialsRandom
+- type: entity
+  id: NWShelfWood1MixFilledMaterialsRandom
+  parent: NWShelfWood1Mix
+  suffix: NW, mix, Filled, Materials, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14MaterialCircuitry10
+      prob: 0.4
+    - id: N14MaterialLeather10
+      prob: 0.4
+    - id: N14MaterialThread10
+      prob: 0.4
+    - id: MaterialCardboard10
+      prob: 0.4
+    - id: MaterialCloth15
+      prob: 0.4
+    - id: MaterialWoodPlank15
+      prob: 0.4
+    - id: SheetGlass15
+      prob: 0.4
+    - id: SheetPlastic15
+      prob: 0.4
+    - id: SheetSteel15
+      prob: 0.4
+
+# MisfitsShelfMetalScrapRandom
+- type: entity
+  id: NWShelfWood1MetalFilledScrapRandom
+  parent: NWShelfWood1Metal
+  suffix: NW, metal, Filled, Scrap, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14Scrap10
+      prob: 0.4
+    - id: N14ScrapGold5
+      prob: 0.4
+    - id: N14ScrapBrass5
+      prob: 0.4
+    - id: N14ScrapCopper10
+      prob: 0.4
+    - id: N14ScrapLead5
+      prob: 0.4
+    - id: N14ScrapSteel10
+      prob: 0.4
+    - id: N14ScrapElectronic10
+      prob: 0.4
+
+# MisfitsShelfMetalCookSuppliesRandom
+- type: entity
+  id: NWShelfWood2BoxesFilledCookSuppliesRandom
+  parent: NWShelfWood2Boxes
+  suffix: NW, boxes, Filled, Cook Supplies, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14FoodCondimentBottleVinegar
+      prob: 0.5
+    - id: N14FoodCondimentBottleEnzyme
+      prob: 0.5
+    - id: N14ReagentContainerOliveoil
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+
+# MisfitsShelfMetalMilitaryRations
+- type: entity
+  id: NWShelfWood2CasesFilledMilitaryRations
+  parent: NWShelfWood2Cases
+  suffix: NW, cases, Filled, Military Rations
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14FoodTinC1
+      amount: 4
+    - id: N14FoodTinC2
+      amount: 4
+    - id: N14FoodTinC3
+      amount: 4
+    - id: N14FoodTinK
+      amount: 4
+    - id: N14FoodTinKCracker
+      amount: 4
+    - id: DrinkMREFlask
+      amount: 5
+    - id: DrinkFlaskOld
+      amount: 5
+
+# MisfitsShelfMetalIngotsRandom
+- type: entity
+  id: NWShelfWood2MetalFilledIngotsRandom
+  parent: NWShelfWood2Metal
+  suffix: NW, metal, Filled, Ingots, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14IngotAluminum5
+      prob: 0.4
+    - id: N14IngotCopper5
+      prob: 0.4
+    - id: N14IngotGold5
+      prob: 0.4
+    - id: N14IngotBrass5
+      prob: 0.4
+    - id: N14IngotLead5
+      prob: 0.4
+    - id: N14IngotIron5
+      prob: 0.4
+    - id: N14IngotSilver5
+      prob: 0.4
+
+# MisfitsShelfMetalCookSuppliesRandom
+- type: entity
+  id: NWShelfWood3AltBoxesFilledCookSuppliesRandom
+  parent: NWShelfWood3AltBoxes
+  suffix: NW, smallalt, boxes, Filled, Cook Supplies, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerFlour
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14ReagentContainerRice
+      prob: 0.5
+    - id: N14FoodCondimentBottleVinegar
+      prob: 0.5
+    - id: N14FoodCondimentBottleEnzyme
+      prob: 0.5
+    - id: N14ReagentContainerOliveoil
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerSugar
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14ReagentContainerCornmeal
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketSalt
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketPepper
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+    - id: N14FoodCondimentPacketProtein
+      prob: 0.5
+
+# MisfitsShelfMetalMaterialsRandom
+- type: entity
+  id: NWShelfWood3AltCasesFilledMaterialsRandom
+  parent: NWShelfWood3AltCases
+  suffix: NW, smallalt, cases, Filled, Materials, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14MaterialCircuitry10
+      prob: 0.4
+    - id: N14MaterialLeather10
+      prob: 0.4
+    - id: N14MaterialThread10
+      prob: 0.4
+    - id: MaterialCardboard10
+      prob: 0.4
+    - id: MaterialCloth15
+      prob: 0.4
+    - id: MaterialWoodPlank15
+      prob: 0.4
+    - id: SheetGlass15
+      prob: 0.4
+    - id: SheetPlastic15
+      prob: 0.4
+    - id: SheetSteel15
+      prob: 0.4
+
+# MisfitsShelfMetalScrapRandom
+- type: entity
+  id: NWShelfWood3AltMetalFilledScrapRandom
+  parent: NWShelfWood3AltMetal
+  suffix: NW, smallalt, metal, Filled, Scrap, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14Scrap10
+      prob: 0.4
+    - id: N14ScrapGold5
+      prob: 0.4
+    - id: N14ScrapBrass5
+      prob: 0.4
+    - id: N14ScrapCopper10
+      prob: 0.4
+    - id: N14ScrapLead5
+      prob: 0.4
+    - id: N14ScrapSteel10
+      prob: 0.4
+    - id: N14ScrapElectronic10
+      prob: 0.4
+
+# MisfitsShelfMetalMedsMedicalTopical
+- type: entity
+  id: NWShelfMedicalFilledMedsMedicalTopical
+  parent: NWShelfMedical
+  suffix: NW, Filled, Medical, Topical, Random
+  components:
+  - type: StorageFill
+    contents:
+    - id: N14Ointment10
+      prob: 0.5
+    - id: N14Ointment10
+      prob: 0.5
+    - id: N14Ointment10
+      prob: 0.5
+    - id: N14Ointment10
+      prob: 0.5
+    - id: N14CleanGauze10
+      prob: 0.5
+    - id: N14CleanGauze10
+      prob: 0.5
+    - id: N14CleanGauze10
+      prob: 0.5
+    - id: N14CleanGauze10
+      prob: 0.5
+    - id: N14CleanGauze10
+      prob: 0.5
+    - id: Bloodpack
+      prob: 0.5
+    - id: Bloodpack
+      prob: 0.5
+    - id: Bloodpack
+      prob: 0.5
+    - id: Bloodpack
+      prob: 0.5
+    - id: Brutepack
+      prob: 0.5
+    - id: Brutepack
+      prob: 0.5
+    - id: N14AloeSalve
+      prob: 0.5
+    - id: N14AloeSalve
+      prob: 0.5
+    - id: N14AloeSalve
+      prob: 0.5
+    - id: N14AloeSalve
+      prob: 0.5

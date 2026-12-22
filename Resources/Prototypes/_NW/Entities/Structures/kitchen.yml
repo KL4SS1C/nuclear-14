@@ -8,6 +8,7 @@
   components:
   - type: NWCoffeeDispenser
   - type: Sprite
+    drawdepth: SmallObjects
     sprite: _NW/Structures/Furniture/ms13_objects.rsi
     layers:
     - state: coffee

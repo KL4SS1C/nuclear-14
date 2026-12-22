@@ -1,0 +1,141 @@
+- type: entity
+  parent: N14KitchenGrill
+  id: NWBarrelGrill
+  suffix: NW, grill
+  name: barrel grill
+  components:
+  - type: Sprite
+    sprite: _NW/Sirius/barrel_grill.rsi
+    layers:
+    - state: barrel_grill # need to get this to require fuel not power
+    - map: ["enum.EntityHeaterVisuals.Setting"]
+      color: "#b7aca0" # Keep the active grill readable without washing it out to flat white.
+      shader: unshaded
+      visible: false
+  - type: GenericVisualizer
+    visuals:
+      enum.EntityHeaterVisuals.Setting:
+        enum.EntityHeaterVisuals.Setting:
+          Off: { visible: false }
+          Low: { visible: true, state: barrel_fire1 }
+          Medium: { visible: true, state: barrel_fire2 }
+          High: { visible: true, state: barrel_fire3 }
+
+- type: entity
+  id: NWDeadPlant
+  suffix: NW
+  parent: BaseStructure
+  name: dead plant
+  description: A long-dead potted plant.
+  components:
+  - type: Sprite
+    drawdepth: SmallObjects
+    sprite: _NW/Sirius/tabletop.rsi
+    state: deadplant
+  - type: Transform
+    anchored: false
+  - type: NWRandomDirection
+  - type: Physics
+    bodyType: Static
+    canCollide: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.2,-0.2,0.2,0.2"
+        density: 30
+        hard: false
+        mask:
+        - ItemMask
+        layer:
+        - LowImpassable
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 25
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Pullable
+  - type: Anchorable
+
+- type: entity
+  id: NWMicroscope
+  suffix: NW
+  parent: BaseStructure
+  name: microscope
+  description: An old laboratory microscope.
+  components:
+  - type: Sprite
+    drawdepth: SmallObjects
+    sprite: _NW/Sirius/tabletop.rsi
+    state: microscope
+  - type: Transform
+    anchored: false
+    noRot: true
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.2,-0.18,0.2,0.18"
+        density: 40
+        mask:
+        - MachineMask
+        layer:
+        - LowImpassable
+  - type: Pullable
+  - type: Anchorable
+  - type: InteractionOutline
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 25
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+
+- type: entity
+  id: NWGallows
+  suffix: NW, rope
+  parent: BaseStructure
+  name: gallows
+  description: A wooden gallows with a hanging noose. Whoever is strapped in can be sent to meet their maker.
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: _NW/Sirius/gallows.rsi
+    offset: "0.0,0.5"
+    state: gallows
+    drawdepth: OverMobs
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.2,-0.45,0,-0.15"
+        density: 60
+        mask:
+        - MachineMask
+        layer:
+        - MidImpassable
+        - LowImpassable
+  - type: Strap
+    position: Stand
+    buckleOffset: "0.2,0.5"
+    unbuckleDoafterTime: 3
+    buckleSound:
+      path: /Audio/_NW/Gallows/noosed.ogg
+    unbuckleSound:
+      path: /Audio/Effects/silence.ogg
+  - type: NoSelfUnbuckle
+  - type: NWGallows
