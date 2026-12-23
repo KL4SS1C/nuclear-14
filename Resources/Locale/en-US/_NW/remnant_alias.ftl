@@ -1,0 +1,13 @@
+nw-remnant-alias-menu = Cover identity
+nw-remnant-alias-blues = Old World Blues
+nw-remnant-alias-shadow = Shadow From The Past
+nw-remnant-alias-current = This is your current cover identity.
+nw-remnant-alias-select = Show this job title to outsiders inspecting your ID.
+nw-remnant-alias-changed = Your cover identity is now { $title }.
+nw-remnant-alias-wastelander = Wastelander
+nw-remnant-alias-mercenary = Mercenary
+nw-remnant-alias-merchant = Merchant
+nw-remnant-alias-raider = Raider
+nw-remnant-alias-uncover = Uncover identity
+nw-remnant-alias-reveal = Let everyone see the job title on your ID.
+nw-remnant-alias-visible = Your job title is now visible to everyone inspecting your ID.

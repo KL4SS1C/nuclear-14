@@ -1,4 +1,6 @@
 using Content.Shared.Access.Components;
+using Content.Shared._NW.Remnants;
+using Robust.Shared.Network;
 using Content.Shared.Examine;
 using Content.Shared._Misfits.Pets;
 using Content.Shared.Inventory;
@@ -13,6 +15,8 @@ public sealed class IdExaminableSystem : EntitySystem
     [Dependency] private readonly ExamineSystemShared _examineSystem = default!;
     [Dependency] private readonly InventorySystem _inventorySystem = default!;
 
+    [Dependency] private readonly INetManager _network = default!;
+
     public override void Initialize()
     {
         base.Initialize();
@@ -22,13 +26,17 @@ public sealed class IdExaminableSystem : EntitySystem
     private void OnGetExamineVerbs(EntityUid uid, IdExaminableComponent component, GetVerbsEvent<ExamineVerb> args)
     {
         var detailsRange = _examineSystem.IsInDetailsRange(args.User, uid);
-        var info = GetMessage(uid);
 
         var verb = new ExamineVerb()
         {
             Act = () =>
             {
-                var markup = FormattedMessage.FromMarkup(info);
+                // Only the server knows both roles. Never predict the unmasked job.
+                if ((_network.IsClient && !IsClientSide(uid)) ||
+                    !_examineSystem.IsInDetailsRange(args.User, uid))
+                    return;
+
+                var markup = FormattedMessage.FromMarkup(GetMessage(uid, args.User));
                 _examineSystem.SendExamineTooltip(args.User, uid, markup, false, false);
             },
             Text = Loc.GetString("id-examinable-component-verb-text"),
@@ -41,12 +49,12 @@ public sealed class IdExaminableSystem : EntitySystem
         args.Verbs.Add(verb);
     }
 
-    public string GetMessage(EntityUid uid)
+    public string GetMessage(EntityUid uid, EntityUid? viewer = null)
     {
-        return GetInfo(uid) ?? Loc.GetString("id-examinable-component-verb-no-id");
+        return GetInfo(uid, viewer) ?? Loc.GetString("id-examinable-component-verb-no-id");
     }
 
-    public string? GetInfo(EntityUid uid)
+    public string? GetInfo(EntityUid uid, EntityUid? viewer = null)
     {
         if (_inventorySystem.TryGetSlotEntity(uid, "id", out var idUid))
         {
@@ -60,20 +68,28 @@ public sealed class IdExaminableSystem : EntitySystem
             if (EntityManager.TryGetComponent(idUid, out PdaComponent? pda) &&
                 TryComp<IdCardComponent>(pda.ContainedId, out var id))
             {
-                return GetNameAndJob(id);
+                return GetNameAndJob(id, uid, viewer);
             }
             // ID Card
             if (EntityManager.TryGetComponent(idUid, out id))
             {
-                return GetNameAndJob(id);
+                return GetNameAndJob(id, uid, viewer);
             }
         }
         return null;
     }
 
-    private string GetNameAndJob(IdCardComponent id)
+    private string GetNameAndJob(IdCardComponent id, EntityUid wearer, EntityUid? viewer)
     {
-        var jobSuffix = string.IsNullOrWhiteSpace(id.LocalizedJobTitle) ? string.Empty : $" ({id.LocalizedJobTitle})";
+        var title = id.LocalizedJobTitle;
+        if (viewer is { } observer && observer != wearer)
+        {
+            var query = new NWInspectJobEvent(observer);
+            RaiseLocalEvent(wearer, ref query);
+            title = query.Alias ?? title;
+        }
+
+        var jobSuffix = string.IsNullOrWhiteSpace(title) ? string.Empty : $" ({title})";
 
         var val = string.IsNullOrWhiteSpace(id.FullName)
             ? Loc.GetString(id.NameLocId,
