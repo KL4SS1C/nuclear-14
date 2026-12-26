@@ -103,8 +103,6 @@ public sealed class SharedLoadoutSystem : EntitySystem
             if (!loadout.Selected)
                 continue;
 
-            var slot = "";
-
             // Ignore loadouts that don't exist
             if (!_prototype.TryIndex<LoadoutPrototype>(loadout.LoadoutName, out var loadoutProto))
                 continue;
@@ -146,6 +144,8 @@ public sealed class SharedLoadoutSystem : EntitySystem
                     continue;
                 }
 
+                var slot = "";
+
                 allLoadouts.Add((item, loadout, i));
                 if (i == 0 && loadout.CustomHeirloom == true) // Only the first item can be an heirloom
                     heirlooms.Add((item, loadout));
@@ -162,17 +162,30 @@ public sealed class SharedLoadoutSystem : EntitySystem
                         if (!clothingComp.Slots.HasFlag(curSlot.SlotFlags) || deleted)
                             continue;
 
-                        slot = curSlot.Name;
-
                         // If the loadout is exclusive delete the equipped item
                         if (loadoutProto.Exclusive)
                         {
+                            slot = curSlot.Name;
+
                             // Get the item in the slot
                             if (!_inventory.TryGetSlotEntity(uid, curSlot.Name, out var slotItem))
                                 continue;
 
                             EntityManager.DeleteEntity(slotItem.Value);
                             deleted = true;
+                        }
+                        else
+                        {
+                            // Prefer the first matching slot that is actually empty
+                            if (!_inventory.TryGetSlotEntity(uid, curSlot.Name, out _))
+                            {
+                                slot = curSlot.Name;
+                                break;
+                            }
+
+                            // Fallback to any matching slot if all matching slots are currently occupied
+                            if (string.IsNullOrEmpty(slot))
+                                slot = curSlot.Name;
                         }
                     }
                 }
