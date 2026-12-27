@@ -1,0 +1,187 @@
+- type: damageModifierSet
+  id: NWSandbag
+  coefficients:
+    Heat: 1.15
+    Shock: 1.15
+    Cold: 1.15
+    Caustic: 1.15
+    Slash: 17
+
+- type: damageModifierSet
+  id: NWHesco
+  coefficients:
+    Heat: 1.5
+    Shock: 1.15
+    Cold: 1.15
+    Caustic: 1.15
+
+- type: entity
+  id: NWBaseSandbagFortification
+  abstract: true
+  parent: BaseStructure
+  components:
+  - type: Climbable
+  - type: Appearance
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.49,-0.55,0.49,-0.45"
+        mask: [FullTileMask]
+        layer: [TableLayer, BulletImpassable]
+
+- type: entity
+  id: NWBarricadeSandbag
+  parent: NWBaseSandbagFortification
+  name: sandbag barricade
+  suffix: NW
+  description: A low barricade of packed sand. Provides partial cover from the front.
+  components:
+  - type: Sprite
+    drawdepth: WallTops
+    noRot: true
+    sprite: _NW/Structures/Sandbags/barricade.rsi
+    layers:
+    - sprite: _NW/Structures/Sandbags/sandbag_cracks.rsi
+      state: DamageOverlay_0
+  - type: NWSandbagCover
+  - type: DamageVisuals
+    thresholds: [4, 8, 12]
+    damageDivisor: 28.125
+    trackAllDamage: true
+    damageOverlay:
+      sprite: _NW/Structures/Sandbags/sandbag_cracks.rsi
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: NWSandbag
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 1300
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: Construction
+    graph: NWBarricadeSandbag
+    node: finished
+
+- type: entity
+  id: NWBarricadeSandbagSoro
+  parent: NWBaseSandbagFortification
+  name: brown sandbag barricade
+  suffix: NW
+  description: A low barricade of packed sand. Provides partial cover from the front.
+  components:
+  - type: Sprite
+    drawdepth: WallTops
+    noRot: true
+    sprite: _NW/Structures/Sandbags/barricade.rsi
+    color: "#a98c7c"
+    layers:
+    - sprite: _NW/Structures/Sandbags/sandbag_cracks.rsi
+      state: DamageOverlay_0
+  - type: NWSandbagCover
+  - type: DamageVisuals
+    thresholds: [4, 8, 12]
+    damageDivisor: 28.125
+    trackAllDamage: true
+    damageOverlay:
+      sprite: _NW/Structures/Sandbags/sandbag_cracks.rsi
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: NWSandbag
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 1300
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: Construction
+    graph: NWBarricadeSandbagSoro
+    node: finished
+
+- type: entity
+  id: NWBarricadeSandbagWire
+  parent: NWBaseSandbagFortification
+  name: wired sandbag barricade
+  suffix: NW
+  description: A low barricade of packed sand. Provides partial cover from the front.
+  components:
+  - type: Sprite
+    drawdepth: WallTops
+    noRot: true
+    sprite: _NW/Structures/Sandbags/barricade.rsi
+    layers:
+    - sprite: _NW/Structures/Sandbags/sandbag_cracks.rsi
+      state: DamageOverlay_0
+    - state: sandbag_wire
+  - type: NWSandbagCover
+  - type: DamageVisuals
+    thresholds: [4, 8, 12]
+    damageDivisor: 28.125
+    trackAllDamage: true
+    damageOverlay:
+      sprite: _NW/Structures/Sandbags/sandbag_cracks.rsi
+  - type: StepTrigger
+    intersectRatio: 0.05
+    requiredTriggeredSpeed: 0
+  - type: TriggerOnStepTrigger
+  - type: DamageUserOnTrigger
+    damage:
+      types:
+        Slash: 10
+    targetPart: Legs
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.49,-0.55,0.49,-0.45"
+        mask: [FullTileMask]
+        layer: [TableLayer, BulletImpassable]
+      wire:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.49,-0.58,0.49,-0.34"
+        hard: false
+        layer: [LowImpassable]
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: NWSandbag
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 1300
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: Construction
+    graph: NWBarricadeSandbagWire
+    node: finished
+
+- type: entity
+  id: NWBarricadeHesco
+  parent: NWBaseSandbagFortification
+  name: HESCO barricade
+  suffix: NW
+  description: A reinforced basket filled with sand. Blocks incoming fire from both sides.
+  components:
+  - type: Sprite
+    drawdepth: WallTops
+    noRot: true
+    sprite: _NW/Structures/Sandbags/barricade.rsi
+    color: "#a98c7c"
+    state: hesco
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: NWHesco
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 500
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [Destruction]
+  - type: Construction
+    graph: NWBarricadeHesco
+    node: finished
+

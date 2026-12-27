@@ -3735,6 +3735,8 @@ namespace Content.Client.Lobby.UI
                 }
             }
 
+            UpdateNWLoadoutAliases();
+
             // Set the remove unusable button's label to have the correct amount of unusable loadouts
             LoadoutsRemoveUnusableButton.Text = Loc.GetString("humanoid-profile-editor-loadouts-remove-unusable-button",
                 ("count", _loadouts
@@ -4023,6 +4025,13 @@ namespace Content.Client.Lobby.UI
                         preference.CustomDescription,
                         preference.CustomColorTint,
                         preference.CustomHeirloom);
+                    // A legacy profile can contain both IDs. Clear the hidden twin on edit.
+                    if (_nwLoadoutAliases.TryGetValue(selector.Loadout.ID, out var twin) &&
+                        Profile?.LoadoutPreferences.Any(p => p.LoadoutName == twin.Loadout.ID && p.Selected) == true)
+                    {
+                        Profile = Profile.WithLoadoutPreference(twin.Loadout.ID, false);
+                        twin.Preference = new LoadoutPreference(twin.Loadout.ID);
+                    }
                     IsDirty = true;
                     UpdateLoadoutPreferences();
                     SetProfile(Profile, CharacterSlot);

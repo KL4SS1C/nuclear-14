@@ -1,0 +1,103 @@
+- type: stack
+  id: NWSandbagEmpty
+  name: empty sandbags
+  spawn: NWSandbagEmpty
+  maxCount: 50
+  icon: { sprite: _NW/Objects/Misc/sandbags.rsi, state: sandbag_stack }
+
+- type: entity
+  id: NWSandbagEmpty
+  parent: BaseItem
+  name: empty sandbags
+  suffix: NW, 1
+  description: Fill with sand through the construction menu.
+  components:
+  - type: Sprite
+    sprite: _NW/Objects/Misc/sandbags.rsi
+    state: sandbag_stack
+  - type: Item
+    size: Small
+    sprite: _NW/Objects/Misc/sandbags.rsi
+    heldPrefix: stack
+  - type: Stack
+    stackType: NWSandbagEmpty
+    count: 1
+
+- type: entity
+  id: NWSandbagEmpty10
+  parent: NWSandbagEmpty
+  suffix: NW, 10
+  components:
+  - type: Stack
+    count: 10
+
+- type: entity
+  id: NWSandbagEmpty25
+  parent: NWSandbagEmpty
+  suffix: NW, 25
+  components:
+  - type: Stack
+    count: 25
+
+- type: entity
+  id: NWSandbagEmpty50
+  parent: NWSandbagEmpty
+  suffix: NW, 50
+  components:
+  - type: Stack
+    count: 50
+
+- type: stack
+  id: NWSandbagFull
+  name: filled sandbags
+  spawn: NWSandbagFull
+  maxCount: 50
+  icon: { sprite: _NW/Objects/Misc/sandbags.rsi, state: sandbag_pile }
+
+- type: entity
+  id: NWSandbagFull
+  parent: BaseItem
+  name: filled sandbags
+  suffix: NW, 1
+  description: Use five filled bags to construct a barricade from the construction menu.
+  components:
+  - type: Sprite
+    sprite: _NW/Objects/Misc/sandbags.rsi
+    state: sandbag_pile
+  - type: Item
+    size: Huge
+    sprite: _NW/Objects/Misc/sandbags.rsi
+    heldPrefix: pile
+  - type: Stack
+    stackType: NWSandbagFull
+    count: 1
+
+- type: entity
+  id: NWSandbagFull5
+  parent: NWSandbagFull
+  suffix: NW, 5
+  components:
+  - type: Stack
+    count: 5
+
+- type: entity
+  id: NWSandbagFull25
+  parent: NWSandbagFull
+  suffix: NW, 25
+  components:
+  - type: Stack
+    count: 25
+
+- type: entity
+  id: NWSandbagFull50
+  parent: NWSandbagFull
+  suffix: NW, 50
+  components:
+  - type: Stack
+    count: 50
+
+# The existing MisfitsEntrenchingTool spawns this literal ID when digging.
+- type: entity
+  id: CMSandbagEmpty
+  parent: NWSandbagEmpty
+  categories: [ HideSpawnMenu ]

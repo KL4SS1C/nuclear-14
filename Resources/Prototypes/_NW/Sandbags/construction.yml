@@ -1,0 +1,229 @@
+- type: construction
+  id: NWSandbagEmpty
+  name: empty sandbags
+  description: Prepare bags for field fortifications.
+  graph: NWSandbagEmpty
+  startNode: start
+  targetNode: finished
+  category: construction-category-structures
+  icon:
+    sprite: _NW/Objects/Misc/sandbags.rsi
+    state: sandbag_stack
+  objectType: Item
+  hide: false
+
+- type: constructionGraph
+  id: NWSandbagEmpty
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Thread
+        amount: 1
+        doAfter: 1
+  - node: finished
+    entity: NWSandbagEmpty
+
+- type: construction
+  id: NWSandbagFull
+  name: filled sandbags
+  description: Prepare bags for field fortifications.
+  graph: NWSandbagFull
+  startNode: start
+  targetNode: finished
+  category: construction-category-structures
+  icon:
+    sprite: _NW/Objects/Misc/sandbags.rsi
+    state: sandbag_pile
+  objectType: Item
+  hide: false
+
+- type: constructionGraph
+  id: NWSandbagFull
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: NWSandbagEmpty
+        amount: 1
+        doAfter: 1
+      - material: N14Sand
+        amount: 1
+        doAfter: 1
+  - node: finished
+    entity: NWSandbagFull
+
+- type: construction
+  id: NWBarricadeSandbag
+  name: sandbag barricade
+  description: Build a climbable field fortification. Use a shovel to dismantle it.
+  graph: NWBarricadeSandbag
+  startNode: start
+  targetNode: finished
+  category: construction-category-structures
+  icon:
+    sprite: _NW/Structures/Sandbags/barricade.rsi
+    state: sandbag
+  objectType: Structure
+  hide: false
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  canRotate: true
+
+- type: constructionGraph
+  id: NWBarricadeSandbag
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: NWSandbagFull
+        amount: 5
+        doAfter: 2
+  - node: finished
+    entity: NWBarricadeSandbag
+    edges:
+    - to: start
+      steps:
+      - tool: Digging
+        doAfter: 3
+      completed:
+      - !type:SpawnPrototype
+        prototype: NWSandbagFull
+        amount: 5
+      - !type:DeleteEntity
+
+- type: construction
+  id: NWBarricadeSandbagSoro
+  name: brown sandbag barricade
+  description: Build a climbable field fortification. Use a shovel to dismantle it.
+  graph: NWBarricadeSandbagSoro
+  startNode: start
+  targetNode: finished
+  category: construction-category-structures
+  icon:
+    sprite: _NW/Structures/Sandbags/barricade.rsi
+    state: sandbag
+  objectType: Structure
+  hide: false
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  canRotate: true
+
+- type: constructionGraph
+  id: NWBarricadeSandbagSoro
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: NWSandbagFull
+        amount: 5
+        doAfter: 2
+  - node: finished
+    entity: NWBarricadeSandbagSoro
+    edges:
+    - to: start
+      steps:
+      - tool: Digging
+        doAfter: 3
+      completed:
+      - !type:SpawnPrototype
+        prototype: NWSandbagFull
+        amount: 5
+      - !type:DeleteEntity
+
+- type: construction
+  id: NWBarricadeSandbagWire
+  name: wired sandbag barricade
+  description: Build a climbable field fortification. Use a shovel to dismantle it.
+  graph: NWBarricadeSandbagWire
+  startNode: start
+  targetNode: finished
+  category: construction-category-structures
+  icon:
+    sprite: _NW/Structures/Sandbags/barricade.rsi
+    state: sandbag
+  objectType: Structure
+  hide: false
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  canRotate: true
+
+- type: constructionGraph
+  id: NWBarricadeSandbagWire
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: NWSandbagFull
+        amount: 5
+        doAfter: 2
+      - material: MetalRod
+        amount: 2
+        doAfter: 1
+  - node: finished
+    entity: NWBarricadeSandbagWire
+    edges:
+    - to: start
+      steps:
+      - tool: Digging
+        doAfter: 3
+      completed:
+      - !type:SpawnPrototype
+        prototype: NWSandbagFull
+        amount: 5
+      - !type:DeleteEntity
+
+- type: construction
+  id: NWBarricadeHesco
+  name: HESCO barricade
+  description: Build a climbable field fortification. Use a shovel to dismantle it.
+  graph: NWBarricadeHesco
+  startNode: start
+  targetNode: finished
+  category: construction-category-structures
+  icon:
+    sprite: _NW/Structures/Sandbags/barricade.rsi
+    state: hesco
+  objectType: Structure
+  hide: false
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  canRotate: true
+
+- type: constructionGraph
+  id: NWBarricadeHesco
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: NWSandbagFull
+        amount: 5
+        doAfter: 2
+      - material: Steel
+        amount: 3
+        doAfter: 1
+  - node: finished
+    entity: NWBarricadeHesco
+    edges:
+    - to: start
+      steps:
+      - tool: Digging
+        doAfter: 3
+      completed:
+      - !type:SpawnPrototype
+        prototype: NWSandbagFull
+        amount: 5
+      - !type:DeleteEntity
+
