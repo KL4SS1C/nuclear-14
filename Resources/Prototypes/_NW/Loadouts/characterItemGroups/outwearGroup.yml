@@ -1,5 +1,6 @@
 - type: characterItemGroup
   id: NWLoadoutOuter
+  maxItems: 1
   items:
     - type: loadout
       id: NWLoadoutOuterMarkedMenCombatTribalArmor

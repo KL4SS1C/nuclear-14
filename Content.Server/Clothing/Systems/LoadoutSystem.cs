@@ -57,14 +57,12 @@ public sealed class LoadoutSystem : EntitySystem
         "belt",         // tool belts, holsters
     };
 
-
     public override void Initialize()
     {
         _sawmill = _log.GetSawmill("loadouts");
 
         SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnPlayerSpawnComplete);
     }
-
 
     private void OnPlayerSpawnComplete(PlayerSpawnCompleteEvent ev)
     {
@@ -83,7 +81,6 @@ public sealed class LoadoutSystem : EntitySystem
             jobProto: job,
             player: ev.Player.UserId); // #Cythisiax Edited - pass player for Patreon tier enforcement
     }
-
 
     /// Equips every loadout, then puts whatever extras it can in inventories
     public void ApplyCharacterLoadout(
@@ -109,19 +106,37 @@ public sealed class LoadoutSystem : EntitySystem
         // any empty hand → leave on the ground (existing behavior, items already spawned at
         // player coords by SharedLoadoutSystem). deleteFailed is honored only after every fallback
         // is exhausted.
-        // # #Misfits Removed - replaced with cascading fallback below.
-        // if (_inventory.TryGetSlotEntity(uid, "back", out var item) &&
-        //     EntityManager.TryGetComponent<StorageComponent>(item, out var inventory))
-        //     foreach (var loadout in failedLoadouts)
-        //         if ((!EntityManager.TryGetComponent<ItemComponent>(loadout, out var itemComp)
-        //                 || !_storage.CanInsert(item.Value, loadout, out _, inventory, itemComp)
-        //                 || !_storage.Insert(item.Value, loadout, out _, playSound: false))
-        //             && deleteFailed)
-        //             EntityManager.QueueDeleteEntity(loadout);
         foreach (var loadout in failedLoadouts)
         {
             if (!Exists(loadout) || Deleted(loadout))
                 continue;
+
+            // Find the exact suitStorage slot name on this entity and try equipping into it
+            if (TryComp<ClothingComponent>(loadout, out var clothing)
+                && clothing.Slots.HasFlag(SlotFlags.SUITSTORAGE)
+                && _inventory.TryGetSlots(uid, out var slots))
+            {
+                var equippedSuitStorage = false;
+                foreach (var slotDef in slots)
+                {
+                    if (!slotDef.SlotFlags.HasFlag(SlotFlags.SUITSTORAGE))
+                        continue;
+
+                    if (_inventory.TryEquip(uid, loadout, slotDef.Name, silent: true, force: true))
+                    {
+                        equippedSuitStorage = true;
+                        break;
+                    }
+                    else
+                    {
+                        _inventory.CanEquip(uid, loadout, slotDef.Name, out var reason);
+                        _sawmill.Warning($"Failed to equip {ToPrettyString(loadout)} into {slotDef.Name}: {reason}");
+                    }
+                }
+
+                if (equippedSuitStorage)
+                    continue;
+            }
 
             if (TryStashInWornStorage(uid, loadout))
                 continue;
