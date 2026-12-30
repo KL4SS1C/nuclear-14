@@ -8,6 +8,7 @@
   id: NWLoadoutHeadDeputy
   category: FactionMinorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -21,6 +22,7 @@
   id: NWLoadoutHeadSheriff
   category: FactionMinorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -35,6 +37,7 @@
   id: NWLoadoutUniversalHeadHatCaravanRailwayman
   category: FactionMinorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -49,6 +52,7 @@
   id: NWLoadoutUniversalHeadHatCaravanBoss
   category: FactionMinorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -63,6 +67,7 @@
   id: NWLoadoutUniversalHeadHatCaravanEmployee
   category: FactionMinorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -77,6 +82,7 @@
   id: NWLoadoutUniversalHeadHatMountie
   category: FactionMinorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -90,6 +96,7 @@
   id: NWLoadoutUniversalHeadHatTownGuard
   category: FactionMinorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -103,6 +110,7 @@
   id: NWLoadoutUniversalHeadHatVancouver
   category: FactionMinorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead

@@ -7,6 +7,7 @@
   id: NWLoadoutHandsGlovesDriver
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -27,6 +28,7 @@
   id: NWLoadoutHandsBlackBiker
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -43,6 +45,7 @@
   id: NWLoadoutHandsBrownBiker
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -59,6 +62,7 @@
   id: NWLoadoutHandsMountie
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterDepartmentRequirement
         inverted: true
@@ -79,6 +83,7 @@
   id: NWLoadoutHandsCombat
   category: Hands
   cost: 1
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -98,6 +103,7 @@
   id: NWLoadoutHandsNitrile
   category: Hands
   cost: 1
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -114,6 +120,7 @@
   id: NWLoadoutHandsNitrilePurple
   category: Hands
   cost: 1
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -130,6 +137,7 @@
   id: NWLoadoutHandsPatrol
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterDepartmentRequirement
         inverted: true
@@ -150,6 +158,7 @@
   id: NWLoadoutHandsGlovesCloth
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -170,6 +179,7 @@
   id: NWLoadoutHandsGlovesLeather
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -186,6 +196,7 @@
   id: NWLoadoutHandsGlovesFur
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -206,6 +217,7 @@
   id: NWLoadoutHandsGlovesBlackLeather
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands

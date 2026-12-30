@@ -1,19 +1,24 @@
-# Outer
-# All items in this section are restricted to the NCR Military Police
+# Neck
+# All items in this section are restricted to the New California Republic.
 # Items may provide additional protection or serve a cosmetic purpose.
-# Armor / Coats / Other
+# Cloaks / Mantles / Scarves / Other
 
-# MARK: Armor
+# MARK: Cloaks
 
-# MARK: Coats
+# MARK: Mantles
+
+# MARK: Scarves
+
+# MARK: Other
+
 - type: loadout
   id: NWLoadoutClothingNeckNCRMPCoat
-  category: FactionMajorOuter
+  category: FactionMajorNeck
   cost: 4
   exclusive: true
   requirements:
   - !type:CharacterItemGroupRequirement
-    group: NWLoadoutOuter
+    group: NWLoadoutNeck
   - !type:CharacterJobRequirement
     jobs:
     - NCRMilitaryPoliceCaptain
@@ -22,5 +27,3 @@
     min: 72000 # 20 hours veterancy unlock
   items:
   - N14ClothingNeckNCRMPCoat
-
-# MARK: Other

@@ -52,7 +52,7 @@
 - type: entity
   parent: N14ClothingOuterBase
   id: N14ClothingOuterJacketLettermanRed
-  name: letterman jacket
+  name: red letterman jacket
   description: A red letterman jacket.
   components:
   - type: Sprite
@@ -65,6 +65,7 @@
 - type: entity
   parent: N14ClothingOuterBase
   id: N14ClothingOuterJacketLettermanBrown
+  name: brown letterman jacket
   description: A brown letterman jacket.
   components:
   - type: Sprite

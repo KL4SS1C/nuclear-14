@@ -89,6 +89,7 @@
   id: NWClothingEyesGlassesHipsterVault
   category: FactionMinorHead
   cost: 2
+  exclusive: true
   requirements:
    - !type:CharacterPlaytimeRequirement
       tracker: VaultDweller

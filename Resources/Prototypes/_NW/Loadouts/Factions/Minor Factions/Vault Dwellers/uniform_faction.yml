@@ -10,6 +10,7 @@
   id: NWLoadoutUniversalUniformJumpsuitVault
   category: FactionMinorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform

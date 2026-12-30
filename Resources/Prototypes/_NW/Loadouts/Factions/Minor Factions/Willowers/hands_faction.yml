@@ -7,6 +7,7 @@
   id: NWLoadoutHandsTribal
   category: Hands
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands
@@ -23,6 +24,7 @@
   id: NWGoliathFistLeader # Shared with Legion Centurion
   category: Hands
   cost: 4
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHands

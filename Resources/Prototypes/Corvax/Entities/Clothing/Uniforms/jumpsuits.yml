@@ -155,6 +155,8 @@
 - type: entity
   parent: N14ClothingUniformBase
   id: N14ClothingUniformJumpsuitNCRMP
+  name: NCRMP jumpsuit
+  description: A uniform worn by NCRMP Investigators.
   components:
   - type: Sprite
     sprite: _Nuclear14/Clothing/Uniforms/FalloutSuits/NCRmp.rsi

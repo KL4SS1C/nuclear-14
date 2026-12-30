@@ -1,0 +1,1 @@
+ent-NWScrapKatanaCraft = scrap katana

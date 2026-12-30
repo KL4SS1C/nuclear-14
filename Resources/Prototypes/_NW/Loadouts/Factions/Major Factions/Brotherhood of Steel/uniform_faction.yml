@@ -9,6 +9,7 @@
   id: NWLoadoutUniversalUniformJumpskirtBOSBlack
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -23,6 +24,7 @@
   id: NWLoadoutUniversalUniformJumpskirtBOSGold
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -37,6 +39,7 @@
   id: NWLoadoutUniversalUniformJumpskirtBOSSilver
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -73,6 +76,7 @@
   id: NWLoadoutUniversalUniformBosRecon
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -87,6 +91,7 @@
   id: NWLoadoutUniversalUniformJumpsuitBOSBlack
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -101,6 +106,7 @@
   id: NWLoadoutUniversalUniformJumpsuitBOSGreen
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -115,6 +121,7 @@
   id: NWLoadoutUniversalUniformJumpsuitBOSRed
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -129,6 +136,7 @@
   id: NWLoadoutUniversalUniformJumpsuitBOSScribe
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -143,6 +151,7 @@
   id: NWLoadoutUniversalUniformJumpsuitBOSSilver
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -157,6 +166,7 @@
   id: NWLoadoutUniversalUniformJumpsuitBOSWashingtonFieldScribe
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform

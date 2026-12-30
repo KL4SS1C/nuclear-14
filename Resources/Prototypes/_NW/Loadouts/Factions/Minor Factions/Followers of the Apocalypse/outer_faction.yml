@@ -10,6 +10,7 @@
   id: NWClothingOuterCoatFollowerLab
   category: FactionMinorOuter
   cost: 1
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter
@@ -26,6 +27,7 @@
   id: NWLoadoutOuterCoatFollowersArmoredCheap
   category: FactionMinorOuter
   cost: 1
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter
@@ -45,6 +47,7 @@
   id: NWLoadoutOuterCoatFollowersArmored
   category: FactionMinorOuter
   cost: 4
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter

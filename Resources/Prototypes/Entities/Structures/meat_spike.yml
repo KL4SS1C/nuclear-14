@@ -53,7 +53,7 @@
           Bloody: { state: spikebloody }
   - type: Construction
     graph: MeatSpike
-    node: MeatSpike
+    node: MeatSpikeEnd
   # - type: GuideHelp
     # guides:
     # - Chef

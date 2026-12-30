@@ -2750,9 +2750,6 @@
         - id: N14FoodYumyumdeviledeggs
           prob: 0.07
           orGroup: Rubbish
-        - id: N14FoodPacketTrash
-          prob: 0.07
-          orGroup: Rubbish
         - id: N14FoodTinCanTrash
           prob: 0.07
           orGroup: Rubbish

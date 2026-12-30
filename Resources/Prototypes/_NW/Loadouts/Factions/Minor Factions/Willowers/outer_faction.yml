@@ -8,6 +8,7 @@
   id: NWLoadoutOuterTribalArmor
   category: FactionMinorOuter
   cost: 1
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter

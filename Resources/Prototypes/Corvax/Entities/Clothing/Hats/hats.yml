@@ -30,6 +30,8 @@
 - type: entity
   parent: ClothingHeadBase
   id: N14ClothingHeadHatNCRMPBeret
+  name: NCRMP beret
+  description: An olive beret worn by NCRMP Captains.
   components:
   - type: Sprite
     sprite: _Nuclear14/Clothing/Head/FalloutHats/ncrberetofficer.rsi
@@ -39,6 +41,8 @@
 - type: entity
   parent: ClothingHeadBase
   id: N14ClothingHeadHatNCRMPCap
+  name: NCRMP sidecap
+  description: A brown sidecap worn by NCRMP Investigators
   components:
   - type: Sprite
     sprite: _Nuclear14/Clothing/Head/FalloutHats/ncrsidecap.rsi

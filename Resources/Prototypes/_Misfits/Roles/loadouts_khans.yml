@@ -1,13 +1,13 @@
-- type: loadout
-  id: MisfitsLoadoutShoesPeltBoots
-  category: Shoes
-  cost: 2
-  exclusive: true
-  requirements:
-    - !type:CharacterItemGroupRequirement
-      group: N14LoadoutShoes
-    - !type:CharacterDepartmentRequirement
-      departments:
-        - GreatKhans
-  items:
-    - MisfitsMilitaryPeltBoots
+# - type: loadout
+#   id: MisfitsLoadoutShoesPeltBoots
+#   category: Shoes
+#   cost: 2
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterItemGroupRequirement
+#       group: N14LoadoutShoes
+#     - !type:CharacterDepartmentRequirement
+#       departments:
+#         - GreatKhans
+#   items:
+#     - MisfitsMilitaryPeltBoots

@@ -10,6 +10,7 @@
   id: NWClothingOuterTownCoat
   category: FactionMinorOuter
   cost: 1
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter
@@ -26,6 +27,7 @@
   id: NWClothingOuterTownMediumCoat
   category: FactionMinorOuter
   cost: 1
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter

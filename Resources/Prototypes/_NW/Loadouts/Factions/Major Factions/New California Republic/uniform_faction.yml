@@ -82,6 +82,7 @@
   id: NWLoadoutUniversalOfficerUniformNCRDesert
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -95,6 +96,7 @@
   id: NWLoadoutUniversalOfficerUniformNCRSnow
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -108,6 +110,7 @@
   id: NWLoadoutUniversalUniformNCRDesert
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -121,6 +124,7 @@
   id: NWLoadoutUniversalUniformNCRSnow
   category: FactionMajorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform

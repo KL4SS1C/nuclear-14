@@ -8,6 +8,7 @@
   id: NWLoadoutHeadNCRSidecap
   category: FactionMajorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -36,6 +37,7 @@
   id: NWLoadoutHeadNCRBeretOfficer
   category: FactionMajorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -53,6 +55,7 @@
   id: NWLoadoutHeadNCRBeretMedic
   category: FactionMajorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -66,6 +69,7 @@
   id: NWLoadoutHeadNCRBeretQM
   category: FactionMajorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead
@@ -85,6 +89,7 @@
   id: NWLoadoutHeadNCRSlouch
   category: FactionMajorHead
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutHead

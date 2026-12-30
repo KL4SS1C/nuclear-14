@@ -139,6 +139,7 @@ loadout-name-MisfitsLoadoutOuterWhiteLegsArmor = white legs tribal armor
 
 # Shoes
 loadout-name-ClothingShoesBootsLaceupVault = laceup shoes
+loadout-name-MisfitsLoadoutShoesPeltBoots = tall pelt boots
 loadout-name-N14LoadoutShoesBlack = black shoes
 loadout-name-N14LoadoutShoesBrown = brown shoes
 loadout-name-N14LoadoutBootsBlack = black boots
