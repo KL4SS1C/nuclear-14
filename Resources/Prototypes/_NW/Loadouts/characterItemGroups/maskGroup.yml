@@ -38,8 +38,6 @@
     - type: loadout
       id: NWClothingMaskBat
     - type: loadout
-      id: NWClothingMaskBat
-    - type: loadout
       id: NWClothingMaskFox
     - type: loadout
       id: NWClothingMaskBee

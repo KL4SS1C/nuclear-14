@@ -9,6 +9,7 @@
   id: NWClothingMaskGasMinerVault
   category: FactionMinorMask
   cost: 2
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutMask

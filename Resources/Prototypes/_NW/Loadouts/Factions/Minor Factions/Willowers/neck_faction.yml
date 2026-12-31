@@ -25,6 +25,7 @@
   id: NWLoadoutUniversalNeckCloakYaoguai
   category: FactionMinorNeck
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutNeck
@@ -38,6 +39,7 @@
   id: NWLoadoutUniversalNeckTribalCloak
   category: FactionMinorNeck
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutNeck
@@ -51,6 +53,7 @@
   id: NWLoadoutUniversalNeckTribalCloakBr
   category: FactionMinorNeck
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutNeck

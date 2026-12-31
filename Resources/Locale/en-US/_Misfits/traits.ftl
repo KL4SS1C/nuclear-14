@@ -3,6 +3,11 @@
 trait-name-FiremanCarry = Fireman Carry
 trait-description-FiremanCarry = You can pick people up and drag them without losing speed.
 
+trait-name-MisfitsPetEyebotOSI = OSI Eyebot
+trait-description-MisfitsPetEyebotOSI = 
+    You start with a small, OSI-issued eyebot companion. A loyal little machine to accompany you through the wasteland.
+    (The trait creates a ghost role for another player. There is no guarantee that someone takes it.)
+
 trait-name-N14PetDogCompanion = Dog Companion
 trait-description-N14PetDogCompanion =
     You have a loyal dog companion that follows and obeys you.

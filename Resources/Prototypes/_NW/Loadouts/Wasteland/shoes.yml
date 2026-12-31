@@ -7,6 +7,7 @@
   id: NWLoadoutShoesJamrock
   category: Shoes
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutShoes
@@ -26,6 +27,7 @@
   id: NWLoadoutShoesLeatherBoots
   category: Shoes
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutShoes
@@ -80,6 +82,7 @@
   id: NWLoadoutUniversalBootsCombatMK2
   category: Shoes
   cost: 5
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutShoes
@@ -96,6 +99,7 @@
   id: NWLoadoutUniversalBootsFire
   category: Shoes
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutShoes
@@ -112,6 +116,7 @@
   id: NWLoadoutShoesBlack
   category: Shoes
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutShoes
@@ -128,6 +133,7 @@
   id: NWLoadoutShoesRags
   category: Shoes
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutShoes
@@ -148,6 +154,7 @@
   id: NWLoadoutBootsCowboy
   category: Shoes
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutShoes
@@ -164,6 +171,7 @@
   id: NWLoadoutBootsBlack
   category: Shoes
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutShoes
@@ -180,6 +188,7 @@
   id: NWClothingBootsCombat
   category: Shoes
   cost: 2 # Corvax-Change
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutShoes

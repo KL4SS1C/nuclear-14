@@ -8,6 +8,7 @@
   id: NWLoadoutUniversalUniformJumpskirtRDFormal
   category: Dresses
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -239,6 +240,7 @@
   id: NWLoadoutUniversalUniformJumpsuitCaravanShirt
   category: Jumpsuits
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -404,6 +406,7 @@
   id: NWLoadoutUniversalUniformJumpsuitCaravanOveralls
   category: Jumpsuits
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -418,6 +421,7 @@
   id: NWLoadoutUniversalUniformJumpsuitFudd
   category: Jumpsuits
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -434,6 +438,7 @@
   id: NWLoadoutUniversalUniformJumpsuitMilUniform
   category: Jumpsuits
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -676,6 +681,7 @@
   id: NWLoadoutUniversalUniformJumpsuitCaravanSuit
   category: Suits
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -705,6 +711,7 @@
   id: NWLoadoutUniversalUniformJumpsuitRDFormal
   category: Suits
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform

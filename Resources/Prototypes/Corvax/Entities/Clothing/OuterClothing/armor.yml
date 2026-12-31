@@ -555,6 +555,8 @@
 - type: entity
   parent: N14ClothingOuterBase
   id: N14ClothingOuterRangerCoyote
+  name: ranger patrol armor set "Coyote"
+  description: A ranger patrol armor set with a dark brown leather coat worn over it. The set provides good protection.
   components:
   - type: Sprite
     sprite: Corvax/Clothing/OuterClothing/Armor/RangerAltArmor.rsi
@@ -577,6 +579,8 @@
 - type: entity
   parent: N14ClothingOuterBase
   id: N14ClothingOuterRangerScorpion
+  name: ranger patrol armor set "Scorpion"
+  description: A ranger patrol armor set. The set provides good protection.
   components:
   - type: Sprite
     sprite: Corvax/Clothing/OuterClothing/Armor/RangerScorpionArmor.rsi
@@ -598,6 +602,7 @@
 - type: entity
   parent: N14ClothingOuterNCRCombatArmor
   id: N14ClothingOuterRangerArmorOld
+  name: ranger standard armor
   components:
   - type: Sprite
     sprite: Corvax/Clothing/OuterClothing/Armor/RangerStandartArmor.rsi

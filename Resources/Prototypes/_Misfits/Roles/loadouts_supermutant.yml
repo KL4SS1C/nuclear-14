@@ -1,202 +1,202 @@
 # #Misfits Add - Lobby loadouts for SuperMutantWearable-tagged clothing.
 # These entries allow mutant players to pick species-fitted gear in the lobby.
 
-- type: loadout
-  id: ClothingSuperMutantTribalGloves
-  category: Hands
-  cost: 2
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - ClothingSuperMutantTribalGloves
+# - type: loadout
+#   id: ClothingSuperMutantTribalGloves
+#   category: Hands
+#   cost: 2
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - SuperMutant
+#         - Nightkin
+#         - SuperMutantGladiator
+#         - SuperMutantRanger
+#         - SuperMutantTrooper
+#         - SuperMutantNCRRanger
+#         - SuperMutantNCRTrooper
+#         - SuperMutantTribal
+#         - SuperMutantFollowerDoctor
+#   items:
+#     - ClothingSuperMutantTribalGloves
 
-- type: loadout
-  id: ClothingSuperMutantZootBoot
-  category: Shoes
-  cost: 2
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - ClothingSuperMutantZootBoot
+# # - type: loadout
+# #   id: ClothingSuperMutantZootBoot
+# #   category: Shoes
+# #   cost: 2
+# #   exclusive: true
+# #   requirements:
+# #     - !type:CharacterJobRequirement
+# #       jobs:
+# #         - SuperMutant
+# #         - Nightkin
+# #         - SuperMutantGladiator
+# #         - SuperMutantRanger
+# #         - SuperMutantTrooper
+# #         - SuperMutantNCRRanger
+# #         - SuperMutantNCRTrooper
+# #         - SuperMutantTribal
+# #         - SuperMutantFollowerDoctor
+# #   items:
+# #     - ClothingSuperMutantZootBoot
 
-- type: loadout
-  id: MisfitsLoadoutSuperMutantLeatherBoots
-  category: Shoes
-  cost: 0
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - ClothingSuperMutantLeatherBoots
+# - type: loadout
+#   id: MisfitsLoadoutSuperMutantLeatherBoots
+#   category: Shoes
+#   cost: 0
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - SuperMutant
+#         - Nightkin
+#         - SuperMutantGladiator
+#         - SuperMutantRanger
+#         - SuperMutantTrooper
+#         - SuperMutantNCRRanger
+#         - SuperMutantNCRTrooper
+#         - SuperMutantTribal
+#         - SuperMutantFollowerDoctor
+#   items:
+#     - ClothingSuperMutantLeatherBoots
 
-- type: loadout
-  id: MisfitsLoadoutSuperMutantGladiatorBoots
-  category: Shoes
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - ClothingSuperMutantGladiatorBoots
+# - type: loadout
+#   id: MisfitsLoadoutSuperMutantGladiatorBoots
+#   category: Shoes
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - SuperMutant
+#         - Nightkin
+#         - SuperMutantGladiator
+#         - SuperMutantRanger
+#         - SuperMutantTrooper
+#         - SuperMutantNCRRanger
+#         - SuperMutantNCRTrooper
+#         - SuperMutantTribal
+#         - SuperMutantFollowerDoctor
+#   items:
+#     - ClothingSuperMutantGladiatorBoots
 
-- type: loadout
-  id: MisfitsLoadoutSuperMutantNeckGuard
-  category: Accessories
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - ClothingSuperMutantNeck
+# - type: loadout
+#   id: MisfitsLoadoutSuperMutantNeckGuard
+#   category: Accessories
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - SuperMutant
+#         - Nightkin
+#         - SuperMutantGladiator
+#         - SuperMutantRanger
+#         - SuperMutantTrooper
+#         - SuperMutantNCRRanger
+#         - SuperMutantNCRTrooper
+#         - SuperMutantTribal
+#         - SuperMutantFollowerDoctor
+#   items:
+#     - ClothingSuperMutantNeck
 
-- type: loadout
-  id: MisfitsLoadoutSuperMutantNeckTrinket
-  category: Accessories
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - ClothingSuperMutantNeckTrinket
+# - type: loadout
+#   id: MisfitsLoadoutSuperMutantNeckTrinket
+#   category: Accessories
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - SuperMutant
+#         - Nightkin
+#         - SuperMutantGladiator
+#         - SuperMutantRanger
+#         - SuperMutantTrooper
+#         - SuperMutantNCRRanger
+#         - SuperMutantNCRTrooper
+#         - SuperMutantTribal
+#         - SuperMutantFollowerDoctor
+#   items:
+#     - ClothingSuperMutantNeckTrinket
 
-- type: loadout
-  id: MisfitsLoadoutSuperMutantNeckCapeTribal
-  category: Accessories
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - ClothingSuperMutantNeckCapeTribal
+# - type: loadout
+#   id: MisfitsLoadoutSuperMutantNeckCapeTribal
+#   category: Accessories
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - SuperMutant
+#         - Nightkin
+#         - SuperMutantGladiator
+#         - SuperMutantRanger
+#         - SuperMutantTrooper
+#         - SuperMutantNCRRanger
+#         - SuperMutantNCRTrooper
+#         - SuperMutantTribal
+#         - SuperMutantFollowerDoctor
+#   items:
+#     - ClothingSuperMutantNeckCapeTribal
 
-- type: loadout
-  id: MisfitsLoadoutSuperMutantScavengedGloves
-  category: Hands
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - ClothingSuperMutantScavengedGloves
+# - type: loadout
+#   id: MisfitsLoadoutSuperMutantScavengedGloves
+#   category: Hands
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - SuperMutant
+#         - Nightkin
+#         - SuperMutantGladiator
+#         - SuperMutantRanger
+#         - SuperMutantTrooper
+#         - SuperMutantNCRRanger
+#         - SuperMutantNCRTrooper
+#         - SuperMutantTribal
+#         - SuperMutantFollowerDoctor
+#   items:
+#     - ClothingSuperMutantScavengedGloves
 
-- type: loadout
-  id: MisfitsLoadoutSuperMutantBlackGloves
-  category: Hands
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - SupermutantBlackGloves
+# - type: loadout
+#   id: MisfitsLoadoutSuperMutantBlackGloves
+#   category: Hands
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - SuperMutant
+#         - Nightkin
+#         - SuperMutantGladiator
+#         - SuperMutantRanger
+#         - SuperMutantTrooper
+#         - SuperMutantNCRRanger
+#         - SuperMutantNCRTrooper
+#         - SuperMutantTribal
+#         - SuperMutantFollowerDoctor
+#   items:
+#     - SupermutantBlackGloves
 
-- type: loadout
-  id: MisfitsLoadoutSuperMutantScavengedBoots
-  category: Shoes
-  cost: 1
-  exclusive: true
-  requirements:
-    - !type:CharacterJobRequirement
-      jobs:
-        - SuperMutant
-        - Nightkin
-        - SuperMutantGladiator
-        - SuperMutantRanger
-        - SuperMutantTrooper
-        - SuperMutantNCRRanger
-        - SuperMutantNCRTrooper
-        - SuperMutantTribal
-        - SuperMutantFollowerDoctor
-  items:
-    - ClothingSuperMutantScavengedBoots
+# - type: loadout
+#   id: MisfitsLoadoutSuperMutantScavengedBoots
+#   category: Shoes
+#   cost: 1
+#   exclusive: true
+#   requirements:
+#     - !type:CharacterJobRequirement
+#       jobs:
+#         - SuperMutant
+#         - Nightkin
+#         - SuperMutantGladiator
+#         - SuperMutantRanger
+#         - SuperMutantTrooper
+#         - SuperMutantNCRRanger
+#         - SuperMutantNCRTrooper
+#         - SuperMutantTribal
+#         - SuperMutantFollowerDoctor
+#   items:
+#     - ClothingSuperMutantScavengedBoots

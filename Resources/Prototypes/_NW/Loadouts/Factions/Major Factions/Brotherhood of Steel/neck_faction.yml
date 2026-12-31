@@ -8,6 +8,7 @@
   id: NWLoadoutUniversalNeckCloakBrotherhoodWashington
   category: FactionMajorNeck
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutNeck
@@ -24,6 +25,7 @@
   id: NWLoadoutUniversalNeckMantleBrotherhoodWashington
   category: FactionMajorNeck
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutNeck

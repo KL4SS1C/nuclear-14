@@ -29,6 +29,7 @@
   id: NWLoadoutUniversalNeckCloakDarkCloak
   category: Cloaks
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutNeck
@@ -45,6 +46,7 @@
   id: NWLoadoutUniversalNeckCloakLeather
   category: Cloaks
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutNeck
@@ -340,6 +342,7 @@
   id: NWLoadoutUniversalNeckShawl
   category: OtherNeck
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutNeck
@@ -368,7 +371,6 @@
   id: NWClothingNeckCrucifixColor
   category: OtherNeck
   cost: 2
-  exclusive: true
   customColorTint: true
   requirements:
    - !type:CharacterItemGroupRequirement
@@ -385,6 +387,7 @@
   id: NWLoadoutUniversalNeckMantleLeather
   category: OtherNeck
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutNeck

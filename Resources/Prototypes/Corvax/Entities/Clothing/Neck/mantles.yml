@@ -23,6 +23,8 @@
 - type: entity
   parent: ClothingNeckBase
   id: N14ClothingNeckNCRMPCoat
+  name: NCRMP coat
+  description: A brown coat used by NCRMP Captains.
   components:
   - type: Sprite
     sprite: Corvax/Clothing/Neck/NCRMPСoatNect.rsi

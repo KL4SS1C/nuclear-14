@@ -7,6 +7,7 @@
   id: NWClothingShoesBootsLaceupVault
   category: Shoes
   cost: 2
+  exclusive: true
   requirements:
     - !type:CharacterDepartmentTimeRequirement
       department: Vault 

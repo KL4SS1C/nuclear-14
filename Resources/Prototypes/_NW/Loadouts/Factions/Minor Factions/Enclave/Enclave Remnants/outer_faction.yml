@@ -8,6 +8,7 @@
   id: NWLoadoutOuterEnclaveReconArmor
   category: FactionMinorOuter
   cost: 6
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter
@@ -24,6 +25,7 @@
   id: NWLoadoutOuterEnclaveZuluReconArmor
   category: FactionMinorOuter
   cost: 6
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter
@@ -40,6 +42,7 @@
   id: NWLoadoutOuterEnclaveNovemberReconArmor
   category: FactionMinorOuter
   cost: 6
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter

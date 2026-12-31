@@ -10,6 +10,7 @@
   id: NWLoadoutUniversalUniformJumpsuitRCMP
   category: FactionMinorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -23,6 +24,7 @@
   id: NWLoadoutUniversalUniformJumpsuitTownGuard
   category: FactionMinorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -36,6 +38,7 @@
   id: NWLoadoutUniversalUniformJumpsuitTownGuardLight
   category: FactionMinorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform
@@ -49,6 +52,7 @@
   id: NWLoadoutUniversalUniformJumpsuitVancouver
   category: FactionMinorUniform
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutUniform

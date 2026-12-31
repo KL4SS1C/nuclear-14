@@ -7,6 +7,7 @@
   id: NWVaultLoadoutHandsGlovesDriver
   category: Hands
   cost: 3
+  exclusive: true
   requirements:
     - !type:CharacterDepartmentTimeRequirement
       department: Vault 

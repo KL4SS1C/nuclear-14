@@ -75,6 +75,7 @@
   id: NWLoadoutUniversalOuterNCRCorrectional
   category: FactionMajorOuter
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter
@@ -89,6 +90,7 @@
   id: NWLoadoutUniversalOuterNCRDressJacket
   category: FactionMajorOuter
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter
@@ -115,6 +117,7 @@
   id: NWLoadoutUniversalOuterNCRQuartermaster
   category: FactionMajorOuter
   cost: 0
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutOuter

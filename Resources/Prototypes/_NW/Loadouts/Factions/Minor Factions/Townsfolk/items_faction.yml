@@ -7,6 +7,7 @@
   id: NWLoadoutClothingBeltMountie
   category: Belts
   cost: 1
+  exclusive: true
   requirements:
     - !type:CharacterItemGroupRequirement
       group: NWLoadoutBelts
